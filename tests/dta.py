@@ -1,4 +1,4 @@
-"""Small Stata .dta files, release 118, with value labels, for tests."""
+"""Small Stata .dta files, release 118 or 115, with value labels, for tests."""
 
 import csv
 import struct
@@ -8,6 +8,8 @@ from pathlib import Path
 DOUBLE, LONG = 65526, 65528
 DOT_LONG = 2_147_483_621
 DOT_DOUBLE = 0x7FE0_0000_0000_0000
+OLD_TYPES = {DOUBLE: 255, LONG: 253}
+"""Release 115's codes for the numeric types, whose cells it writes as 118 does."""
 
 
 def _missing(cell: str) -> int:
@@ -41,15 +43,19 @@ def _code(code: str) -> int:
     return DOT_LONG + _missing(code) if code.startswith(".") else int(code)
 
 
-def _table(name: str, labels: Mapping[str, str]) -> bytes:
+def _table(labels: Mapping[str, str]) -> bytes:
     texts = [label.encode() + b"\0" for label in labels.values()]
     starts = [sum(len(t) for t in texts[:i]) for i in range(len(texts))]
-    body = (
+    return (
         struct.pack("<ii", len(texts), sum(len(t) for t in texts))
         + struct.pack(f"<{len(texts)}i", *starts)
         + struct.pack(f"<{len(texts)}i", *(_code(c) for c in labels))
         + b"".join(texts)
     )
+
+
+def _lbl(name: str, labels: Mapping[str, str]) -> bytes:
+    body = _table(labels)
     return (
         b"<lbl>"
         + struct.pack("<i", len(body))
@@ -60,17 +66,57 @@ def _table(name: str, labels: Mapping[str, str]) -> bytes:
     )
 
 
+def _release_115(
+    header: Sequence[str],
+    kinds: Sequence[int],
+    named: Sequence[str],
+    rows: int,
+    data: bytes,
+    labels: Mapping[str, Mapping[str, str]],
+) -> bytes:
+    """Release 115's sections, untagged, with one expansion field before the data."""
+    k = len(header)
+    tables = [(c, _table(labels[c])) for c in header if c in labels]
+    return (
+        bytes([115, 2, 1, 0])
+        + struct.pack("<HI", k, rows)
+        + b"\0" * (81 + 18)
+        + bytes(OLD_TYPES.get(kind, kind) for kind in kinds)
+        + b"".join(c.encode().ljust(33, b"\0") for c in header)
+        + b"\0" * 2 * (k + 1)
+        + b"%9.0g".ljust(49, b"\0") * k
+        + b"".join(c.encode().ljust(33, b"\0") for c in named)
+        + b"\0" * 81 * k
+        + b"\x01"
+        + struct.pack("<i", 4)
+        + b"note"
+        + b"\0" * 5
+        + data
+        + b"".join(
+            struct.pack("<i", len(body)) + c.encode().ljust(33, b"\0") + b"\0\0\0" + body
+            for c, body in tables
+        )
+    )
+
+
 def write_dta(
     path: Path,
     header: Sequence[str],
     rows: Sequence[Sequence[str]],
     labels: Mapping[str, Mapping[str, str]],
+    release: int = 118,
 ) -> None:
     """A file holding `rows` under `header`, each column typed from its cells, and each column
     in `labels` with a value label set of its own name."""
     k = len(header)
     kinds = [_kind([row[i] for row in rows]) for i in range(k)]
     named = [c if c in labels else "" for c in header]
+    data = b"".join(
+        _cell(kind, cell) for row in rows for kind, cell in zip(kinds, row, strict=True)
+    )
+    if release == 115:
+        path.write_bytes(_release_115(header, kinds, named, len(rows), data, labels))
+        return
     head = (
         b"<stata_dta><header><release>118</release><byteorder>LSF</byteorder><K>"
         + struct.pack("<H", k)
@@ -92,12 +138,10 @@ def write_dta(
         + b"</value_label_names>",
         b"<variable_labels>" + b"\0" * 321 * k + b"</variable_labels>",
         b"<characteristics></characteristics>",
-        b"<data>"
-        + b"".join(_cell(kind, cell) for row in rows for kind, cell in zip(kinds, row, strict=True))
-        + b"</data>",
+        b"<data>" + data + b"</data>",
         b"<strls></strls>",
         b"<value_labels>"
-        + b"".join(_table(c, labels[c]) for c in header if c in labels)
+        + b"".join(_lbl(c, labels[c]) for c in header if c in labels)
         + b"</value_labels>",
         b"</stata_dta>",
     ]
@@ -112,9 +156,11 @@ def write_dta(
     )
 
 
-def from_csv(path: Path, source: Path, labels: Mapping[str, Mapping[str, str]]) -> Path:
-    """The CSV file `source` as a .dta file at `path`, with `labels`."""
+def from_csv(
+    path: Path, source: Path, labels: Mapping[str, Mapping[str, str]], release: int = 118
+) -> Path:
+    """The CSV file `source` as a .dta file of `release` at `path`, with `labels`."""
     with source.open(newline="") as f:
         header, *rows = list(csv.reader(f))
-    write_dta(path, header, rows, labels)
+    write_dta(path, header, rows, labels, release)
     return path
