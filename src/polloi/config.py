@@ -40,7 +40,7 @@ def load(home: Path, env: Mapping[str, str] = os.environ) -> Config:
     path = home / "config.toml"
     try:
         text = path.read_text()
-    except FileNotFoundError:
+    except (FileNotFoundError, NotADirectoryError):
         text = ""
     try:
         return _parse(home, tomllib.loads(text), env)
