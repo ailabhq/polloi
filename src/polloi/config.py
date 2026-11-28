@@ -39,8 +39,11 @@ def home() -> Path:
 def load(home: Path, env: Mapping[str, str] = os.environ) -> Config:
     path = home / "config.toml"
     try:
-        raw = tomllib.loads(path.read_text()) if path.exists() else {}
-        return _parse(home, raw, env)
+        text = path.read_text()
+    except FileNotFoundError:
+        text = ""
+    try:
+        return _parse(home, tomllib.loads(text), env)
     except (tomllib.TOMLDecodeError, ValueError, TypeError) as e:
         raise ConfigError(f"{path}: {e}") from e
 
