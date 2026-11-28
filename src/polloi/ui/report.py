@@ -4,6 +4,7 @@ Follow-up's conversation."""
 
 import re
 import sqlite3
+import stat
 from collections.abc import Sequence
 from dataclasses import dataclass
 from pathlib import Path
@@ -330,9 +331,18 @@ def _followups(db: sqlite3.Connection, run: Run) -> tuple[FollowedUp, ...]:
     return tuple(rows)
 
 
+def _regular(path: Path) -> bool:
+    """Whether `path` is a file, raising OSError when a folder on the way cannot be read:
+    from Python 3.14, `Path.is_file` answers False there instead."""
+    try:
+        return stat.S_ISREG(path.stat().st_mode)
+    except (FileNotFoundError, NotADirectoryError):
+        return False
+
+
 def _is_file(path: Path) -> bool | Unreadable:
     try:
-        return path.is_file()
+        return _regular(path)
     except OSError as e:
         return Unreadable(e)
 
@@ -505,7 +515,7 @@ def _seed(home: Path, run: Run) -> SeedAsRun | None:
     name = run.params.get("seed_file")
     path = home / "seeds" / name if isinstance(name, str) and Path(name).name == name else None
     try:
-        if path is None or not path.is_file():
+        if path is None or not _regular(path):
             return SeedAsRun(used, None, False)
         now = parse_seed(path.read_text(encoding="utf-8"), str(path))
     except OSError as e:

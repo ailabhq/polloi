@@ -31,6 +31,18 @@ def test_a_known_allowance_overrides_its_default(tmp_path: Path) -> None:
     assert load(tmp_path, "[allowances]\nollama-cloud = 1\n").allowances["ollama-cloud"] == 1
 
 
+def test_a_home_that_cannot_be_searched_refuses_instead_of_using_the_defaults(
+    tmp_path: Path,
+) -> None:
+    (tmp_path / "config.toml").write_text("[allowances]\nollama-cloud = 60\n")
+    tmp_path.chmod(0)
+    try:
+        with pytest.raises(PermissionError):
+            config.load(tmp_path, env={})
+    finally:
+        tmp_path.chmod(0o700)
+
+
 def test_a_key_is_never_configured_to_travel_over_plain_http(tmp_path: Path) -> None:
     with pytest.raises(config.ConfigError, match="https"):
         load(

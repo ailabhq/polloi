@@ -2,7 +2,10 @@ import asyncio
 import fcntl
 import itertools
 import os
+import signal
 import sqlite3
+import subprocess
+import sys
 import threading
 from collections.abc import Callable
 from pathlib import Path
@@ -259,15 +262,17 @@ def test_dead_engine_pauses_and_resume_finishes_without_repeating_work(
 def test_full_allowance_mid_run_pauses_before_a_call_that_would_pass_it(
     db: sqlite3.Connection, tmp_path: Path
 ) -> None:
-    (tmp_path / "config.toml").write_text("[allowances]\nollama-cloud = 0.00005\n")
+    # Room for one call's $0.00002048 estimate, and not for four calls settled at $0.0000052
+    # plus a fifth's estimate, so the gate refuses a call however the calls overlap.
+    (tmp_path / "config.toml").write_text("[allowances]\nollama-cloud = 0.00003\n")
     cfg = config.load(tmp_path, env={})
     run = runs.create(db, "check", runs.check_params([GEMMA], 5))
     run = execute(db, cfg, run, FakeOllama())
     assert run.state == RunState.PAUSED
-    assert run.note and run.note.startswith("ollama-cloud would pass its $0.00005 allowance")
+    assert run.note and run.note.startswith("ollama-cloud would pass its $0.00003 allowance")
     assert run.stop_cause == runs.StopCause.ALLOWANCE
     (booked,) = db.execute("SELECT SUM(cost) FROM calls WHERE run_id = ?", (run.id,)).fetchone()
-    assert 0 < booked <= 0.00005
+    assert 0 < booked <= 0.00003
     assert len(runs.settled(db, run.id)) < 5
 
     run = execute(db, cfg, run, FakeOllama(), allow_over=True)
@@ -449,18 +454,34 @@ def test_a_check_counts_models_times_repeats_and_a_draft_counts_one(
     assert (draft.phase, draft.done, draft.total) == (None, 1, 1)
 
 
+KILLED_AT_2 = """
+import os, signal, sys
+from pathlib import Path
+
+sys.path.insert(0, sys.argv[1])
+from test_engines import FakeOllama
+from test_runs import watch
+
+
+def tick(done, _total):
+    if done == 2:
+        os.kill(os.getpid(), signal.SIGKILL)
+
+
+watch(Path(sys.argv[2]), sys.argv[3], FakeOllama().transport, tick)
+"""
+
+
 def kill_mid_run(home: Path, run_id: str) -> None:
-    """Leave the run `running` with its lock free, as `kill -9` on its process does."""
-
-    class Killed(Exception):
-        pass
-
-    def tick(done: int, _total: int) -> None:
-        if done == 2:
-            raise Killed
-
-    with pytest.raises(ExceptionGroup):
-        watch(home, run_id, FakeOllama().transport, tick)
+    """Leave the run `running` with its lock free: run it in its own process and `kill -9`
+    that process once 2 items are settled. An exception raised mid-run is no stand-in, since
+    the calls already queued on the event loop finish before the TaskGroup cancels them, and
+    a call to the mock transport may finish without ever yielding."""
+    died = subprocess.run(
+        [sys.executable, "-c", KILLED_AT_2, str(Path(__file__).parent), str(home), run_id],
+        check=False,
+    )
+    assert died.returncode == -signal.SIGKILL
 
 
 def test_a_running_run_whose_process_died_keeps_its_count(
