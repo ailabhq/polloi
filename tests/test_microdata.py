@@ -420,6 +420,21 @@ def test_wvs_cards_carry_the_ethnic_group_annex_and_no_party(home: Path) -> None
     assert "citizenship" not in extra(cards["BRA:5"])
 
 
+def test_wvs_reads_its_release_115_stata_file_as_it_reads_release_118(tmp_path: Path) -> None:
+    drawn: list[dict[str, tuple[object, dict[str, tuple[str, str]]]]] = []
+    for release in (118, 115):
+        home = tmp_path / str(release)
+        db = open_db(home)
+        source = FIXTURES / "wvs7.csv"
+        dta = from_csv(tmp_path / f"wvs7-{release}.dta", source, LABELS["wvs7"], release)
+        import_files(db, home, DATASETS["wvs7"], [dta])
+        audience = general_audience(*front_matter(general("wvs7", "BRA")))
+        cards, sample = draw_microdata(audience, read_cache(db, home, DATASETS["wvs7"]), 5, 1)
+        drawn.append({i: (core(c), extra(c)) for i, c in zip(sample.ids, cards, strict=True)})
+    assert drawn[1] == drawn[0]
+    assert drawn[1]["BRA:1"][1]["race/ethnicity"] == ("Group one", "BR: Group one")
+
+
 def test_ess_cards_keep_a_multi_line_party_whole_and_no_one_is_named_by_a_non_answer(
     home: Path, tmp_path: Path
 ) -> None:
