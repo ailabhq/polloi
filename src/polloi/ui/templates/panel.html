@@ -1,0 +1,120 @@
+{% extends "base.html" %}
+{% block title %}{% if drawn %}Draw a Panel{% else %}Panel {{ panel.name }}{% endif %}{% endblock %}
+
+{% macro sample_block(block) %}{% if block %}{% set s = block.sample %}
+<dl class="sample">
+  <div><dt>sample</dt><dd>{{ s.title }} ({% if s.doi %}doi:{{ s.doi }}{% else %}no DOI{% endif %}) · weight {{ s.weight }} · {{ block.size }} of {{ "{:,}".format(s.rows) }} rows</dd></div>
+  <div><dt>drawn from</dt><dd>version {{ s.version }} · country {{ s.countries|join(", ") }} · filters {{ s.filters|join("; ") or "none" }} · file <code>{{ s.file }}</code></dd></div>
+  <div><dt>imputed</dt><dd>{% for name, k in block.imputed %}{{ name }} {{ k }} of {{ block.size }}{{ ", " if not loop.last }}{% else %}none{% endfor %}</dd></div>
+  {% if block.blank %}<div><dt>blank</dt><dd>{% for name, k in block.blank %}{{ name }} {{ k }} of {{ block.size }}{{ ", " if not loop.last }}{% endfor %} · refused, not answered, or not asked</dd></div>{% endif %}
+</dl>
+{% if block.oversized %}<p class="note" role="alert">{{ block.size }} Personas is {{ "%.1f"|format(100 * block.size / s.rows) }}% of the rows that match; above about 25%, the Panel stands for this survey sample more than for the population.</p>{% endif %}
+{% endif %}{% endmacro %}
+
+{% macro spread_tables(found) %}
+{% if found.experts is defined %}
+<table class="spread">
+<thead><tr><th>Expert</th><th>skill version</th><th>core attributes</th><th>folder</th></tr></thead>
+<tbody>{% for e in found.experts %}<tr><td>{{ e.name }}</td><td><code>{{ e.version }}</code></td><td>{{ "set" if e.core else "blank" }}</td><td><code>{{ e.folder }}</code></td></tr>{% endfor %}</tbody>
+</table>
+{% else %}
+<div class="spreads">
+{% for a in found.attributes %}
+<table class="spread">
+<caption>{{ a.name }}</caption>
+<thead><tr><th>value</th><th class="num">count</th><th class="num">share</th><th class="num">listed</th></tr></thead>
+<tbody>
+{% for v in a.values %}<tr><td>{{ v.value }}</td><td class="num">{{ v.count }}</td><td class="num">{{ "%.1f"|format(v.share) }}%</td><td class="num">{% if v.listed is not none %}{{ "%.1f"|format(v.listed) }}%{% endif %}</td></tr>{% endfor %}
+{% if a.others %}<tr class="muted"><td>({{ a.others }} other values)</td><td class="num">{{ a.others_count }}</td><td></td><td></td></tr>{% endif %}
+</tbody>
+</table>
+{% endfor %}
+</div>
+{% if found.transcripts %}<p class="muted">{{ found.transcripts }} transcripts · longest {{ "{:,}".format(found.longest) }} characters after cutting</p>{% endif %}
+{% endif %}
+{% endmacro %}
+
+{% macro as_drawn(panel) %}{% set source = panel.source %}
+<details class="seed">
+  <summary>{% if source.text is defined %}Audience as drawn · {{ source.file }}{% elif source.path is defined %}Records as drawn{% else %}Experts as drawn{% endif %}</summary>
+  {% if source.text is defined %}<pre class="wrap">{{ source.text }}</pre>
+  {% elif source.path is defined %}<p><code class="select">{{ source.path }}</code> · {{ "{:,}".format(source.records) }} records</p>
+  {% else %}<ul>{% for f in source.folders %}<li><code class="select">{{ f }}</code></li>{% endfor %}</ul>{% endif %}
+</details>
+{% endmacro %}
+
+{% macro attr(a) %}{% if a %}{{ a.value }}{% if a|mark %}<sup class="mark">{{ a|mark }}</sup>{% endif %}{% if a.raw != a.value %} <span class="muted">({{ a.raw }})</span>{% endif %}{% else %}<span class="muted">-</span>{% endif %}{% endmacro %}
+
+{% macro pager() %}{% if pages > 1 %}<nav class="pager">
+{% if at > 1 %}<a href="?page={{ at - 1 }}#cards">Previous</a>{% endif %}
+<span>Personas {{ cards[0].persona }} to {{ cards[-1].persona }} of {{ "{:,}".format(panel.cards|length) }} · page {{ at }} of {{ pages }}</span>
+{% if at < pages %}<a href="?page={{ at + 1 }}#cards">Next</a>{% endif %}
+</nav>{% endif %}{% endmacro %}
+
+{% block body %}
+{% if drawn %}
+<h1>Draw a Panel</h1>
+<section class="preview" aria-label="Preview">
+<h2>{{ headline }}</h2>
+<p class="muted">A preview: nothing is saved until you click <b>Save Panel</b>, which draws it again with seed {{ panel.seed }}. These notices show only here.</p>
+{% for n in drawn.notices %}
+{% if n.why is defined %}<p class="note">Weight: {{ n.why }}</p>
+{% elif n.names is defined %}<p class="note">Imputed, as the Audience file does not list them: {{ n.names|join(", ") }}</p>
+{% elif n.sums is defined %}<p class="note">Shares rescaled to 100%, as they do not sum to 100: {% for name, total in n.sums %}{{ name }} (sum {{ "%g"|format(total) }}){{ ", " if not loop.last }}{% endfor %}</p>
+{% else %}<p class="note">{{ n.have }} {{ "records" if n.unit == "records" else "Expert folders" }}, so the Panel has {{ panel.cards|length }} Personas, not {{ n.asked }}. No Personas were made up.</p>{% endif %}
+{% endfor %}
+{% if panel.source.text is not defined and not typed.get("size", "").strip() %}<p class="note">Size was left empty, so every {{ "record" if panel.source.path is defined else "Expert folder" }} became a Persona: {{ "{:,}".format(panel.cards|length) }} in all.</p>{% endif %}
+{{ sample_block(sample) }}
+{{ spread_tables(spreads) }}
+</section>
+<form method="post" action="/panels/new" class="run-form">
+  {% for name, value in typed.multi_items() if name not in ("name", "drawn", "digest", "do") %}<input type="hidden" name="{{ name }}" value="{{ value }}">
+  {% endfor %}<input type="hidden" name="drawn" value="{{ panel.seed }}"><input type="hidden" name="digest" value="{{ digest }}">
+  <div class="field" data-field="name">
+    <label for="f-name">{{ labels.name }}</label> <span class="muted">Lower-case letters, digits, and hyphens. A Panel never changes, so a name that is taken is refused.</span>
+    <input name="name" id="f-name" value="{{ panel.name }}" autocomplete="off" spellcheck="false">
+  </div>
+  <p class="actions"><button type="submit" name="do" value="save">Save Panel</button> <button type="submit" name="do" value="change" class="quiet">Change</button></p>
+</form>
+{% else %}
+<h1>{{ headline }}</h1>
+<p class="actions">
+  <a class="button" href="/polls/new?panel={{ panel.name|urlencode }}">Poll this Panel</a>
+  {% if experts %}<span class="off"><button type="button" class="quiet" disabled>Simulate this Panel</button><span class="muted">an Experts Panel cannot play a Simulation</span></span>
+  {% else %}<a class="button" href="/simulations/new?panel={{ panel.name|urlencode }}">Simulate this Panel</a>{% endif %}
+</p>
+{{ sample_block(sample) }}
+{{ spread_tables(spreads) }}
+{% if file %}<p class="muted">Audience file: <a href="{{ file.href }}"><code>{{ file.name }}</code></a>{% if file.edited is sameas true %} <span class="flag">edited since</span>{% elif file.edited is not sameas false %} · {{ file.edited }}{% endif %}</p>{% endif %}
+{{ as_drawn(panel) }}
+
+<h2>Runs that used it</h2>
+{% if used %}<p>{% for run in used %}<a href="/runs/{{ run }}"><code>{{ run }}</code></a>{{ ", " if not loop.last }}{% endfor %}</p>
+{% else %}<p class="muted">No run has used this Panel yet.</p>{% endif %}
+
+<h2 id="cards">Personas</h2>
+{{ pager() }}
+<table class="cards">
+<thead><tr><th class="num">#</th>{% for name in core %}<th>{{ name }}</th>{% endfor %}<th>activity</th><th></th></tr></thead>
+<tbody>
+{% for card in cards %}
+<tr>
+  <td class="num">{{ card.persona }}</td>
+  {% for name in core %}<td>{{ attr(card.core.get(name)) }}</td>{% endfor %}
+  <td>{{ attr(card.activity) }}</td>
+  <td>{% if card.extra or card.material %}<details><summary>more</summary>
+    {% if card.extra %}<dl class="extra">{% for name, a in card.extra.items() %}<dt>{{ name }}</dt><dd>{{ attr(a) }}</dd>{% endfor %}</dl>{% endif %}
+    {% set m = card.material %}
+    {% if m and m.opinions is defined %}<p>{{ m.name }} · version <code>{{ m.version }}</code></p>
+    <details><summary>OPINIONS.md</summary><pre class="wrap">{{ m.opinions }}</pre></details>
+    <details><summary>VOICE.md</summary><pre class="wrap">{{ m.voice }}</pre></details>
+    {% elif m %}<details><summary>transcript {{ m.file }} ({{ "{:,}".format(m.text|length) }} characters)</summary><pre class="wrap">{{ m.text }}</pre></details>{% endif %}
+  </details>{% endif %}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+<p class="muted">* imputed · + derived · unmarked values are observed</p>
+{{ pager() }}
+{% endif %}
+{% endblock %}

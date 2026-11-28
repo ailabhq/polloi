@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% import "resolve.html" as resolve %}
+{% block title %}Forecasts{% endblock %}
+{% macro headline(a) %}{% if a.state != "done" %}<span class="state s-{{ a.state }}">{{ a.state }}</span>{% elif a.chances is not none %}{{ a.chances.headline }}{% elif a.experts is not none %}Experts Panel{% else %}{{ a.headline }}{% endif %}{% endmacro %}
+{% macro reference(a) %}{% if a.reference %}{{ a.reference.p|pct }} ({{ a.reference.source }}){% elif a.shares_reference %}{% for o in a.options %}{{ o }} {{ a.shares_reference.shares[loop.index0]|pct }}{{ " · " if not loop.last }}{% endfor %} ({{ a.shares_reference.source }}){% else %}none{% endif %}{% endmacro %}
+{% macro asked(q) %}{% for a in q.runs %}<a href="/runs/{{ a.run }}"><code>{{ a.run }}</code></a>{{ ", " if not loop.last }}{% endfor %}{% endmacro %}
+{% macro kind(a) %}{{ "numeric ranges" if a.ordered else "multi-outcome" if a.options else "yes/no" }}{% endmacro %}
+{% block body %}
+<h1>Forecasts</h1>
+<div class="actions"><a class="button" href="/scorecard">Scorecard</a>
+{% if linked %}<form method="post" action="/forecasts/check"><button type="submit">Check Manifold</button></form> <span class="muted">{{ linked }} linked {{ "Forecast" if linked == 1 else "Forecasts" }} awaiting an outcome</span>{% endif %}</div>
+{% if lines %}{{ resolve.said(lines) }}{% endif %}
+
+<h2>Overdue</h2>
+{% for r, days in cards %}{% set q = r.question %}{% set a = q.first %}
+<section class="card" aria-label="{{ a.text }}">
+  <h3>{{ a.text }}</h3>
+  <dl class="strip">
+    <div><dt>type</dt><dd>{{ kind(a) }}</dd></div>
+    <div><dt>overdue</dt><dd>{{ days }} {{ "day" if days == 1 else "days" }}, since {{ a.resolves }}</dd></div>
+    <div><dt>{{ "run" if q.runs|length == 1 else "runs" }}</dt><dd>{{ asked(q) }}</dd></div>
+    <div><dt>headline</dt><dd>{{ headline(a) }}</dd></div>
+    <div><dt>Reference</dt><dd>{{ reference(a) }}</dd></div>
+  </dl>
+  {{ resolve.form(r, "forecasts") }}
+</section>
+{% else %}
+<p class="muted">No overdue Forecasts.</p>
+{% endfor %}
+
+<h2>Awaiting</h2>
+{% if awaiting %}
+<table class="files forecasts">
+<thead><tr><th>question</th><th>runs</th><th>resolves on</th><th class="num">headline</th><th>Reference</th></tr></thead>
+<tbody>
+{% for q in awaiting %}{% set a = q.first %}
+<tr><td>{{ a.text }}</td><td>{{ asked(q) }}</td><td class="when">{{ a.resolves }}</td><td class="num">{{ headline(a) }}</td><td>{{ reference(a) }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+{% else %}
+<p class="muted">No Forecast is awaiting its date. Plan one from <a href="/polls/new">New Poll</a> with the Forecast question.</p>
+{% endif %}
+
+<h2>Resolved</h2>
+{% if resolved %}
+<table class="files forecasts">
+<thead><tr><th>question</th><th>runs</th><th>outcome</th><th>recorded</th><th class="num">headline</th><th class="num">Panel's view score</th></tr></thead>
+<tbody>
+{% for q, outcome, brier in resolved %}{% set a = q.first %}
+<tr><td>{{ a.text }}</td><td>{{ asked(q) }}</td><td>{{ outcome.outcome }}</td><td class="when">{{ outcome.recorded_on }}</td><td class="num">{{ headline(a) }}</td><td class="num">{{ brier }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+{% else %}
+<p class="muted">No Forecast resolved yet.</p>
+{% endif %}
+{% endblock %}

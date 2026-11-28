@@ -1,0 +1,2 @@
+<div id="strip-calls"{% if strip %} hx-swap-oob="true"{% endif %}><dt>calls</dt><dd class="num">{{ "{:,}".format(watch.calls) }}</dd></div>
+<div id="strip-cost"{% if strip %} hx-swap-oob="true"{% endif %}><dt>cost</dt><dd class="num">{{ watch.cost|money }}</dd></div>

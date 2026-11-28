@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}{{ file or "New " ~ folder.noun }}{% endblock %}
+{% block body %}
+<p class="muted"><a href="/{{ folder.dir }}">{{ folder.noun }}s</a></p>
+{% if file is defined %}
+<h1><code>{{ folder.dir }}/{{ file }}</code></h1>
+{% if typed is defined %}
+<div class="banner" role="alert">{% if opened %}{{ file }} changed on disk since you opened it, so nothing was saved. The editor now holds the file as it is on disk. Your text is in the second box, to copy from.{% else %}{{ file }} was deleted since you opened it, so nothing was saved. Your text is below, to copy into a New {{ folder.noun }}.{% endif %}</div>
+{% elif refusal %}
+<p class="problem" role="alert">{{ refusal }}</p>
+{% elif saved %}
+<p class="saved" role="status">Saved.</p>
+{% endif %}
+{% if opened %}
+{% if opened.problem %}<p class="problem" role="alert">{% if opened.text is not none %}Doesn't parse: {% endif %}{{ opened.problem }}</p>{% endif %}
+{% if opened.text is not none %}
+<form method="post" action="{{ folder.href(file) }}" class="editor">
+<input type="hidden" name="modified" value="{{ opened.modified }}">
+<textarea name="text" rows="28" spellcheck="false" aria-label="{{ file }}">
+{{ opened.text }}</textarea>
+<p class="actions"><button type="submit">Save</button> <a href="/{{ folder.dir }}/new?from={{ file|urlencode }}">Duplicate</a></p>
+</form>
+{% else %}
+<p>Edit it in a text editor instead.</p>
+{% endif %}
+{% endif %}
+{% if typed is defined %}
+<label class="typed">Your text, not saved
+<textarea rows="28" readonly spellcheck="false">
+{{ typed }}</textarea></label>
+{% endif %}
+{% else %}
+<h1>New {{ folder.noun }}</h1>
+{% if refusal %}<p class="problem" role="alert">{{ refusal }}</p>{% endif %}
+<form method="post" action="/{{ folder.dir }}/new" class="editor">
+<label>File name <input name="name" value="{{ name }}" required autocomplete="off" spellcheck="false">.md</label>
+<textarea name="text" rows="28" spellcheck="false" aria-label="text">
+{{ text }}</textarea>
+<p class="actions"><button type="submit">Save</button></p>
+</form>
+{% endif %}
+{% endblock %}

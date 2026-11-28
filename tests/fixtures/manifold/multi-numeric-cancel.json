@@ -1,0 +1,251 @@
+{
+  "id": "R9nEEdOIIQ",
+  "creatorId": "wmMAzfeBKNb3pZvY34PPwoS5ahv5",
+  "creator": "forecaster-fern",
+  "createdTime": 1793828439874,
+  "closeTime": 1793924316676,
+  "question": "How many potholes will Brookfield fill during the council's second term?",
+  "slug": "how-many-potholes-will-brookfield-f",
+  "url": "https://manifold.markets/forecaster-fern/how-many-potholes-will-brookfield-f",
+  "totalLiquidity": 225,
+  "outcomeType": "MULTI_NUMERIC",
+  "mechanism": "cpmm-multi-1",
+  "volume": 317.99999999999994,
+  "volume24Hours": 0,
+  "isResolved": true,
+  "resolution": "CANCEL",
+  "resolutionTime": 1793924316676,
+  "resolverId": "wmMAzfeBKNb3pZvY34PPwoS5ahv5",
+  "uniqueBettorCount": 5,
+  "lastUpdatedTime": 1793924316676,
+  "lastBetTime": 1793880711959,
+  "lastCommentTime": 1793924292694,
+  "token": "MANA",
+  "shouldAnswersSumToOne": true,
+  "addAnswersMode": "DISABLED",
+  "answers": [
+    {
+      "id": "d6p0OhLd2P",
+      "index": 0,
+      "contractId": "R9nEEdOIIQ",
+      "userId": "wmMAzfeBKNb3pZvY34PPwoS5ahv5",
+      "text": ">2",
+      "createdTime": 1793828439874,
+      "p": 0.5,
+      "totalLiquidity": 42.521003213538066,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1793924316676,
+      "resolutionProbability": 0.40505824229641885,
+      "resolverId": "wmMAzfeBKNb3pZvY34PPwoS5ahv5",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0.28005824229641885
+      },
+      "midpoint": 1,
+      "volume": 200,
+      "pool": {
+        "YES": 51.53259251861619,
+        "NO": 35.085285368333814
+      },
+      "probability": 0.40505824229641885
+    },
+    {
+      "id": "tZ0Ugcqc59",
+      "index": 1,
+      "contractId": "R9nEEdOIIQ",
+      "userId": "wmMAzfeBKNb3pZvY34PPwoS5ahv5",
+      "text": ">4",
+      "createdTime": 1793828439874,
+      "p": 0.5,
+      "totalLiquidity": 42.521003213538066,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1793924316676,
+      "resolutionProbability": 0.30106282464387096,
+      "resolverId": "wmMAzfeBKNb3pZvY34PPwoS5ahv5",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0.17606282464387096
+      },
+      "midpoint": 3,
+      "volume": 55,
+      "pool": {
+        "YES": 64.78791544441484,
+        "NO": 27.906990090411654
+      },
+      "probability": 0.30106282464387096
+    },
+    {
+      "id": "d6ldLL2p9s",
+      "index": 2,
+      "contractId": "R9nEEdOIIQ",
+      "userId": "wmMAzfeBKNb3pZvY34PPwoS5ahv5",
+      "text": ">9",
+      "createdTime": 1793828439874,
+      "p": 0.5,
+      "totalLiquidity": 42.521003213538066,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1793924316676,
+      "resolutionProbability": 0.16278639528968092,
+      "resolverId": "wmMAzfeBKNb3pZvY34PPwoS5ahv5",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0.03778639528968092
+      },
+      "midpoint": 7,
+      "volume": 20,
+      "pool": {
+        "YES": 96.43009348026406,
+        "NO": 18.749704050175556
+      },
+      "probability": 0.16278639528968092
+    },
+    {
+      "id": "SpER6sLLtl",
+      "index": 3,
+      "contractId": "R9nEEdOIIQ",
+      "userId": "wmMAzfeBKNb3pZvY34PPwoS5ahv5",
+      "text": ">14",
+      "createdTime": 1793828439874,
+      "p": 0.5,
+      "totalLiquidity": 42.521003213538066,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1793924316676,
+      "resolutionProbability": 0.03500646455010304,
+      "resolverId": "wmMAzfeBKNb3pZvY34PPwoS5ahv5",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": -0.08999353544989697
+      },
+      "midpoint": 12,
+      "volume": 23.903293638666888,
+      "pool": {
+        "YES": 223.25005705775067,
+        "NO": 8.0987021374781
+      },
+      "probability": 0.03500646455010304
+    },
+    {
+      "id": "Qy5PhPl5d0",
+      "index": 4,
+      "contractId": "R9nEEdOIIQ",
+      "userId": "wmMAzfeBKNb3pZvY34PPwoS5ahv5",
+      "text": ">24",
+      "createdTime": 1793828439874,
+      "p": 0.5,
+      "totalLiquidity": 42.521003213538066,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1793924316676,
+      "resolutionProbability": 0.024021518304981507,
+      "resolverId": "wmMAzfeBKNb3pZvY34PPwoS5ahv5",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": -0.1009784816950185
+      },
+      "midpoint": 19.5,
+      "volume": 19.096706361333105,
+      "pool": {
+        "YES": 271.03376416582125,
+        "NO": 6.670887370252302
+      },
+      "probability": 0.024021518304981507
+    },
+    {
+      "id": "tP89sAU8hU",
+      "index": 5,
+      "contractId": "R9nEEdOIIQ",
+      "userId": "wmMAzfeBKNb3pZvY34PPwoS5ahv5",
+      "text": ">49",
+      "createdTime": 1793828439874,
+      "p": 0.5,
+      "totalLiquidity": 42.521003213538066,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1793924316676,
+      "resolutionProbability": 0.024021518304981466,
+      "resolverId": "wmMAzfeBKNb3pZvY34PPwoS5ahv5",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": -0.10097848169501854
+      },
+      "midpoint": 37,
+      "volume": 0,
+      "pool": {
+        "YES": 271.03376416582114,
+        "NO": 6.670887370252287
+      },
+      "probability": 0.024021518304981466
+    },
+    {
+      "id": "tqggul5lCP",
+      "index": 6,
+      "contractId": "R9nEEdOIIQ",
+      "userId": "wmMAzfeBKNb3pZvY34PPwoS5ahv5",
+      "text": ">74",
+      "createdTime": 1793828439874,
+      "p": 0.5,
+      "totalLiquidity": 42.521003213538066,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1793924316676,
+      "resolutionProbability": 0.024021518304981466,
+      "resolverId": "wmMAzfeBKNb3pZvY34PPwoS5ahv5",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": -0.10097848169501854
+      },
+      "midpoint": 75,
+      "volume": 0,
+      "pool": {
+        "YES": 271.03376416582114,
+        "NO": 6.670887370252287
+      },
+      "probability": 0.024021518304981466
+    },
+    {
+      "id": "Eps6y5Etpg",
+      "index": 7,
+      "contractId": "R9nEEdOIIQ",
+      "userId": "wmMAzfeBKNb3pZvY34PPwoS5ahv5",
+      "text": ">100",
+      "createdTime": 1793828439874,
+      "p": 0.5,
+      "totalLiquidity": 42.521003213538066,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1793924316676,
+      "resolutionProbability": 0.024021518304981466,
+      "resolverId": "wmMAzfeBKNb3pZvY34PPwoS5ahv5",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": -0.10097848169501854
+      },
+      "midpoint": 125,
+      "volume": 0,
+      "pool": {
+        "YES": 271.03376416582114,
+        "NO": 6.670887370252287
+      },
+      "probability": 0.024021518304981466
+    }
+  ],
+  "groupSlugs": [
+    "brookfield",
+    "council-second-term",
+    "roads",
+    "local-politics",
+    "brookfield-council"
+  ]
+}

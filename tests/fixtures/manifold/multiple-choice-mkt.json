@@ -1,0 +1,783 @@
+{
+  "id": "fPK6Zn0OeqbCCEL8YLsV",
+  "creatorId": "iKd7PbKsVEUsRSIKNfSbdfLzx1et",
+  "creator": "forecaster-kale",
+  "createdTime": 1672600670882,
+  "closeTime": 1704088740000,
+  "question": "What will be the top-3 Brookfield bakeries in 2023?",
+  "slug": "what-will-be-the-top-3-brookfield-b-6c64285972bc",
+  "url": "https://manifold.markets/forecaster-kale/what-will-be-the-top-3-brookfield-b-6c64285972bc",
+  "totalLiquidity": 7820.000000000007,
+  "outcomeType": "MULTIPLE_CHOICE",
+  "mechanism": "cpmm-multi-1",
+  "volume": 37197.06290135102,
+  "volume24Hours": 0,
+  "isResolved": true,
+  "resolution": "MKT",
+  "resolutionTime": 1705021019740,
+  "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+  "uniqueBettorCount": 165,
+  "lastUpdatedTime": 1705334320903,
+  "lastBetTime": 1704086320299,
+  "lastCommentTime": 1705334319184,
+  "token": "MANA",
+  "shouldAnswersSumToOne": true,
+  "addAnswersMode": "ANYONE",
+  "answers": [
+    {
+      "id": "4146ee5e601c",
+      "index": 0,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "iKd7PbKsVEUsRSIKNfSbdfLzx1et",
+      "text": "Other",
+      "createdTime": 1672600671417,
+      "p": 0.5,
+      "totalLiquidity": 0.10666666666666667,
+      "subsidyPool": 0,
+      "isOther": true,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 2.3827528430601257,
+        "NO": 0.004775055797715683
+      },
+      "probability": 0.002
+    },
+    {
+      "id": "a9d9eb93a53e",
+      "index": 1,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "iKd7PbKsVEUsRSIKNfSbdfLzx1et",
+      "text": "Crumb & Co",
+      "createdTime": 1672600681011,
+      "p": 0.5,
+      "totalLiquidity": 1812.1657269538703,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 2166.06185297297,
+        "NO": 1516.0899571907235
+      },
+      "probability": 0.411740209354194
+    },
+    {
+      "id": "1a3337e5588c",
+      "index": 2,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "iKd7PbKsVEUsRSIKNfSbdfLzx1et",
+      "text": "Ovenlight",
+      "createdTime": 1672600687348,
+      "p": 0.5,
+      "totalLiquidity": 398.2667339091718,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 922.131227771418,
+        "NO": 172.01064941919265
+      },
+      "probability": 0.15721055285888363
+    },
+    {
+      "id": "272b1b29833d",
+      "index": 3,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "iKd7PbKsVEUsRSIKNfSbdfLzx1et",
+      "text": "Rye Society",
+      "createdTime": 1672600698540,
+      "p": 0.5,
+      "totalLiquidity": 4.7550952610259705,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 58.85965449392547,
+        "NO": 0.38414990940467
+      },
+      "probability": 0.00648422081048996
+    },
+    {
+      "id": "faff9b8fcf53",
+      "index": 4,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "SbaxgGNbH0L0vWaMPjUtI4OzI8x3",
+      "text": "Flour Mill Lane",
+      "createdTime": 1672739381531,
+      "p": 0.5,
+      "totalLiquidity": 297.3643674691866,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 722.6081931653653,
+        "NO": 122.37000338039859
+      },
+      "probability": 0.14482030883239608
+    },
+    {
+      "id": "b9c7b6c826b1",
+      "index": 5,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "SbaxgGNbH0L0vWaMPjUtI4OzI8x3",
+      "text": "The Proving Drawer",
+      "createdTime": 1672739576733,
+      "p": 0.5,
+      "totalLiquidity": 0.7699837556697621,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 11.526967337455392,
+        "NO": 0.051433735052657005
+      },
+      "probability": 0.004442213975017858
+    },
+    {
+      "id": "5889763762f5",
+      "index": 6,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "SbaxgGNbH0L0vWaMPjUtI4OzI8x3",
+      "text": "Hearth Corner",
+      "createdTime": 1672739622314,
+      "p": 0.5,
+      "totalLiquidity": 98.32637507716592,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 306.4349398792495,
+        "NO": 31.550175184413416
+      },
+      "probability": 0.09334782444034738
+    },
+    {
+      "id": "5ecf2f7f033e",
+      "index": 7,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "yzx9qc1W7il7QlhpO0MHu2wKoAl5",
+      "text": "Golden Crust",
+      "createdTime": 1672785393013,
+      "p": 0.5,
+      "totalLiquidity": 82.54041013292212,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 364.63064671002417,
+        "NO": 18.684439627832568
+      },
+      "probability": 0.048744336692670545
+    },
+    {
+      "id": "a9cec55f113e",
+      "index": 8,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "yzx9qc1W7il7QlhpO0MHu2wKoAl5",
+      "text": "Brookfield Bread Works",
+      "createdTime": 1672785435949,
+      "p": 0.5,
+      "totalLiquidity": 0.3466666666666667,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 7.743946739945408,
+        "NO": 0.015518931342575967
+      },
+      "probability": 0.002
+    },
+    {
+      "id": "3be32b99c574",
+      "index": 9,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "bB9eKNOMDy5eqGb7dNkRd5OuzVTJ",
+      "text": "Little Loaf",
+      "createdTime": 1675493552470,
+      "p": 0.5,
+      "totalLiquidity": 0.33478434678405755,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 6.672767967319812,
+        "NO": 0.016796711559662766
+      },
+      "probability": 0.0025108826008804317
+    },
+    {
+      "id": "836290229e6f",
+      "index": 10,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "iKd7PbKsVEUsRSIKNfSbdfLzx1et",
+      "text": "Sugar Kiln",
+      "createdTime": 1675558670570,
+      "p": 0.5,
+      "totalLiquidity": 0.18666666666666665,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 4.169817475355219,
+        "NO": 0.008356347646002443
+      },
+      "probability": 0.0019999999999999996
+    },
+    {
+      "id": "ce9cceec3a52",
+      "index": 11,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "iKd7PbKsVEUsRSIKNfSbdfLzx1et",
+      "text": "Pan Street ",
+      "createdTime": 1675733232824,
+      "p": 0.5,
+      "totalLiquidity": 0.2666666666666667,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 5.956882107650316,
+        "NO": 0.011937639494289207
+      },
+      "probability": 0.0019999999999999996
+    },
+    {
+      "id": "80563f9b508f",
+      "index": 12,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "iKd7PbKsVEUsRSIKNfSbdfLzx1et",
+      "text": "Morning Batch",
+      "createdTime": 1676658072974,
+      "p": 0.5,
+      "totalLiquidity": 0.6709517022873889,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 11.945132354555165,
+        "NO": 0.03768699864013431
+      },
+      "probability": 0.003145086104472135
+    },
+    {
+      "id": "bbee73ea494b",
+      "index": 13,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "X0YLE1e6Pz13B97EpwscuU3oGHId",
+      "text": "Knead House",
+      "createdTime": 1677284355041,
+      "p": 0.5,
+      "totalLiquidity": 2.3411880756910994,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 27.83729267771218,
+        "NO": 0.1968999524923867
+      },
+      "probability": 0.007023564227073298
+    },
+    {
+      "id": "9d33dd4d1719",
+      "index": 14,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "iKd7PbKsVEUsRSIKNfSbdfLzx1et",
+      "text": "Butter Bridge",
+      "createdTime": 1677284458649,
+      "p": 0.5,
+      "totalLiquidity": 0.10666666666666667,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 2.3827528430601257,
+        "NO": 0.004775055797715683
+      },
+      "probability": 0.002
+    },
+    {
+      "id": "57a0d4e2fad2",
+      "index": 15,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "IGX9inuwNzDb4m46uuKcvBZ4OBM9",
+      "text": "The Bread Line",
+      "createdTime": 1677289375308,
+      "p": 0.5,
+      "totalLiquidity": 0.4266666666666667,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 9.531011372240503,
+        "NO": 0.01910022319086273
+      },
+      "probability": 0.002
+    },
+    {
+      "id": "6a606f41e607",
+      "index": 16,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "X0YLE1e6Pz13B97EpwscuU3oGHId",
+      "text": "Crust Station ",
+      "createdTime": 1677290251774,
+      "p": 0.5,
+      "totalLiquidity": 0.5066666666666667,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 11.318076004535598,
+        "NO": 0.022681515039149492
+      },
+      "probability": 0.0019999999999999996
+    },
+    {
+      "id": "00c8147a1162",
+      "index": 17,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "iKd7PbKsVEUsRSIKNfSbdfLzx1et",
+      "text": "Wheat & Wren",
+      "createdTime": 1679036471936,
+      "p": 0.5,
+      "totalLiquidity": 5.752350194194932,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 48.42053848844087,
+        "NO": 0.6833780414183895
+      },
+      "probability": 0.013916976276278064
+    },
+    {
+      "id": "ae7be589a757",
+      "index": 18,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "TsiCzRXD90zOyospolH4N934lxm0",
+      "text": "Oven Bird",
+      "createdTime": 1679069928237,
+      "p": 0.5,
+      "totalLiquidity": 0.2666666666666667,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 5.956882107650316,
+        "NO": 0.011937639494289207
+      },
+      "probability": 0.0019999999999999996
+    },
+    {
+      "id": "eb64a08bae0c",
+      "index": 19,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "xKAuivL6TjwxQZs515zqh7lBU3nw",
+      "text": "Seeded",
+      "createdTime": 1679357311416,
+      "p": 0.5,
+      "totalLiquidity": 0.10666666666666667,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 2.3827528430601257,
+        "NO": 0.004775055797715683
+      },
+      "probability": 0.002
+    },
+    {
+      "id": "8c693392eca8",
+      "index": 20,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "iKd7PbKsVEUsRSIKNfSbdfLzx1et",
+      "text": "Bun Barn",
+      "createdTime": 1679796075289,
+      "p": 0.5,
+      "totalLiquidity": 0.45990903324110993,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 7.817268583929506,
+        "NO": 0.027057573445998892
+      },
+      "probability": 0.003449317749308324
+    },
+    {
+      "id": "869cbbc32236",
+      "index": 21,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "iKd7PbKsVEUsRSIKNfSbdfLzx1et",
+      "text": "Sour Hour",
+      "createdTime": 1682015972818,
+      "p": 0.5,
+      "totalLiquidity": 0.6229771212102322,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 9.09260774848519,
+        "NO": 0.042683078857772686
+      },
+      "probability": 0.004672328409076741
+    },
+    {
+      "id": "cb64578323b5",
+      "index": 22,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "iKd7PbKsVEUsRSIKNfSbdfLzx1et",
+      "text": "Dough Dock",
+      "createdTime": 1682015996368,
+      "p": 0.5,
+      "totalLiquidity": 0.18666666666666665,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 4.169817475355219,
+        "NO": 0.008356347646002443
+      },
+      "probability": 0.0019999999999999996
+    },
+    {
+      "id": "5e3d22278bd1",
+      "index": 23,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "iKd7PbKsVEUsRSIKNfSbdfLzx1et",
+      "text": "Roll Call",
+      "createdTime": 1682016030638,
+      "p": 0.5,
+      "totalLiquidity": 0.10666666666666667,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 2.3827528430601257,
+        "NO": 0.004775055797715683
+      },
+      "probability": 0.002
+    },
+    {
+      "id": "dfb4ee95dba3",
+      "index": 24,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "lsReLITs2r9Q7vXPI6Ej2JoBKqA3",
+      "text": "Bake Yard ",
+      "createdTime": 1682071483918,
+      "p": 0.5,
+      "totalLiquidity": 0.5232771028433546,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 8.336453769604544,
+        "NO": 0.03284597191176217
+      },
+      "probability": 0.003924578271325159
+    },
+    {
+      "id": "f6ae38ee4f69",
+      "index": 25,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "iKd7PbKsVEUsRSIKNfSbdfLzx1et",
+      "text": "Tin Loaf",
+      "createdTime": 1682541371926,
+      "p": 0.5,
+      "totalLiquidity": 0.10666666666666667,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 2.3827528430601257,
+        "NO": 0.004775055797715683
+      },
+      "probability": 0.002
+    },
+    {
+      "id": "3b3e922448a1",
+      "index": 26,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "zjNK2UVIoEonDIN8cvPkp1U6Zb3V",
+      "text": "Milled",
+      "createdTime": 1683143963293,
+      "p": 0.5,
+      "totalLiquidity": 0.18666666666666665,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 4.169817475355219,
+        "NO": 0.008356347646002443
+      },
+      "probability": 0.0019999999999999996
+    },
+    {
+      "id": "5c5f79239f6a",
+      "index": 27,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "iKd7PbKsVEUsRSIKNfSbdfLzx1et",
+      "text": "Mosaic Breads",
+      "createdTime": 1683310739658,
+      "p": 0.5,
+      "totalLiquidity": 0.16562969273372907,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 2.967515866402483,
+        "NO": 0.009244498209988256
+      },
+      "probability": 0.0031055567387574205
+    },
+    {
+      "id": "40d57a4f6945",
+      "index": 28,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "ZIxBOBRkJ02ZHV9XysuaiL6x1YTn",
+      "text": "Cobb & Crust",
+      "createdTime": 1686096625697,
+      "p": 0.5,
+      "totalLiquidity": 0.6184625985861141,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 7.572362899530597,
+        "NO": 0.050512104467893296
+      },
+      "probability": 0.006626384984851222
+    },
+    {
+      "id": "fc19fbc127ed",
+      "index": 29,
+      "contractId": "fPK6Zn0OeqbCCEL8YLsV",
+      "userId": "xKAuivL6TjwxQZs515zqh7lBU3nw",
+      "text": "Riverside Rolls",
+      "createdTime": 1702078887476,
+      "p": 0.5,
+      "totalLiquidity": 5.491328049571244,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1705021019000,
+      "resolverId": "MNuunKpEcdtVd1bISMXUlgtdwMMU",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 21.96290662788758,
+        "NO": 1.372982377010098
+      },
+      "probability": 0.058835657673977616
+    }
+  ],
+  "groupSlugs": [
+    "baking",
+    "new-years-resolutions-2024",
+    "resolution-pending"
+  ]
+}

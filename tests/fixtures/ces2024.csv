@@ -1,0 +1,7 @@
+caseid,commonweight,commonpostweight,birthyr,gender4,inputstate,faminc_new,educ,ideo5,pid7,race,religpew,pew_churatd,marstat,employ,cit1
+1,1.0,NA,1990,1,6,1,1,1,1,1,1,2,1,1,1
+2,1.0,1.0,1980,2,36,3,2,3,4,3,2,6,5,8,2
+3,1.0,1.0,1950,3,48,5,3,5,7,2,11,5,4,5,1
+4,1.0,1.0,2005,4,99,8,4,6,8,8,9,7,6,9,
+5,1.0,1.0,1960,2,6,12,5,,2,4,12,NA,NA,2,1
+6,1.0,1.0,1970,1,42,97,6,2,1,6,10,3,3,4,NA

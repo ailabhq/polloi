@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Runs{% endblock %}
+{% block body %}
+<h1>Runs</h1>
+{% if rows %}
+<div id="runs"{% if rows|selectattr("2")|first %} hx-get="/" hx-select="#runs" hx-trigger="every 2s" hx-swap="outerHTML"{% endif %}>
+<table class="runs">
+<thead><tr><th>run</th><th>kind</th><th>state</th><th>created (UTC)</th><th>updated (UTC)</th><th class="num">calls</th><th class="num">cost</th><th>note</th></tr></thead>
+<tbody>
+{% for run, cost, live in rows %}
+<tr>
+  <td><a href="/runs/{{ run.id }}"><code>{{ run.id }}</code></a>{% if run.kind == "followup" %} ↳ <a href="/runs/{{ run.params.parent }}"><code>{{ run.params.parent }}</code></a> · P{{ run.params.persona }}{% endif %}</td>
+  <td>{{ "Audience draft" if run.kind == "draft" else run.kind }}</td>
+  <td><span class="state s-{{ run.state }}">{{ run.state }}</span></td>
+  <td>{{ run.created_at[:19]|replace("T", " ") }}</td>
+  <td>{{ run.updated_at[:19]|replace("T", " ") }}</td>
+  <td class="num">{% if live %}{{ "{:,}".format(live.done) }} / {{ "{:,}".format(live.total) }} calls{% endif %}</td>
+  <td class="num">{{ cost|money }}</td>
+  <td>{{ run.note or "" }}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+</div>
+{% else %}
+<p class="muted">No runs yet. Start one from the CLI, such as <code>polloi models check</code>.</p>
+{% endif %}
+{% endblock %}

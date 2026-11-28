@@ -1,0 +1,34 @@
+{
+  "id": "A319ydGB1B7f4PMOROL3",
+  "creatorId": "a7gXdS1Sz9T8vrMBvnt7SLdvur5E",
+  "creator": "forecaster-birch",
+  "createdTime": 1676933242898,
+  "closeTime": 1830412740000,
+  "question": "In early 2028, will Brookfield's library lend more e-books than paper books?",
+  "slug": "in-early-2028-will-brookfield-s-lib",
+  "url": "https://manifold.markets/forecaster-birch/in-early-2028-will-brookfield-s-lib",
+  "pool": {
+    "NO": 23379.852208220043,
+    "YES": 17242.85432218862
+  },
+  "probability": 0.4700901665227602,
+  "p": 0.39549801970147125,
+  "totalLiquidity": 20916,
+  "outcomeType": "BINARY",
+  "mechanism": "cpmm-1",
+  "volume": 14683766.273704644,
+  "volume24Hours": 5661.568950536989,
+  "isResolved": false,
+  "uniqueBettorCount": 4788,
+  "lastUpdatedTime": 1795261439369,
+  "lastBetTime": 1795261439369,
+  "lastCommentTime": 1795221530274,
+  "token": "MANA",
+  "groupSlugs": [
+    "brookfield",
+    "libraries",
+    "reading",
+    "technology-default",
+    "local-news"
+  ]
+}

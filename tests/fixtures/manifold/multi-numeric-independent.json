@@ -1,0 +1,176 @@
+{
+  "id": "qELNZsdO8q",
+  "creatorId": "z4yJW6HMr6NLJHWuZiSPQrcDAxYr",
+  "creator": "forecaster-gale",
+  "createdTime": 1748032893296,
+  "closeTime": 1798761540000,
+  "question": "Brookfield tram riders per year in December 2026",
+  "slug": "brookfield-tram-riders-per-year-in",
+  "url": "https://manifold.markets/forecaster-gale/brookfield-tram-riders-per-year-in",
+  "totalLiquidity": 10000,
+  "outcomeType": "MULTI_NUMERIC",
+  "mechanism": "cpmm-multi-1",
+  "volume": 112717.49122015067,
+  "volume24Hours": 2000,
+  "isResolved": false,
+  "uniqueBettorCount": 104,
+  "lastUpdatedTime": 1795246412852,
+  "lastBetTime": 1795246412852,
+  "lastCommentTime": 1750284469528,
+  "token": "MANA",
+  "shouldAnswersSumToOne": false,
+  "addAnswersMode": "DISABLED",
+  "answers": [
+    {
+      "id": "n86tgyR22U",
+      "index": 0,
+      "contractId": "qELNZsdO8q",
+      "userId": "z4yJW6HMr6NLJHWuZiSPQrcDAxYr",
+      "text": "Above 1 million",
+      "createdTime": 1748032893296,
+      "p": 0.5,
+      "totalLiquidity": 1666.666666666667,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": 0,
+        "week": -0.07129881701793356,
+        "month": 0.1511902361734665
+      },
+      "midpoint": 1500000,
+      "volume": 6715.967384140827,
+      "pool": {
+        "YES": 1865.9409044876666,
+        "NO": 1488.6740362983105
+      },
+      "probability": 0.44376897574704005
+    },
+    {
+      "id": "pPzylNzLSy",
+      "index": 1,
+      "contractId": "qELNZsdO8q",
+      "userId": "z4yJW6HMr6NLJHWuZiSPQrcDAxYr",
+      "text": "Above 2 million",
+      "createdTime": 1748032893296,
+      "p": 0.5,
+      "totalLiquidity": 1666.666666666667,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": -0.002934951321554781,
+        "week": -0.010798357366962084,
+        "month": -0.02570864254558689
+      },
+      "midpoint": 3500000,
+      "volume": 13275.553663313824,
+      "pool": {
+        "YES": 12732.291112630646,
+        "NO": 218.16794426119975
+      },
+      "probability": 0.01684634832655583
+    },
+    {
+      "id": "IcLRdRSO6E",
+      "index": 2,
+      "contractId": "qELNZsdO8q",
+      "userId": "z4yJW6HMr6NLJHWuZiSPQrcDAxYr",
+      "text": "Above 5 million",
+      "createdTime": 1748032893296,
+      "p": 0.5,
+      "totalLiquidity": 1666.666666666667,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": -0.001527869044480006,
+        "week": -0.009462436103233428,
+        "month": -0.02430384510156544
+      },
+      "midpoint": 7500000,
+      "volume": 8617.702983284946,
+      "pool": {
+        "YES": 15766.873255384233,
+        "NO": 176.17810029830696
+      },
+      "probability": 0.01105046307434193
+    },
+    {
+      "id": "5IcggRSyns",
+      "index": 3,
+      "contractId": "qELNZsdO8q",
+      "userId": "z4yJW6HMr6NLJHWuZiSPQrcDAxYr",
+      "text": "Above 10 million",
+      "createdTime": 1748032893296,
+      "p": 0.5,
+      "totalLiquidity": 1666.666666666667,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": 0,
+        "week": -0.0052041735564368335,
+        "month": -0.014976044182201671
+      },
+      "midpoint": 30000000,
+      "volume": 8271.193136176078,
+      "pool": {
+        "YES": 16583.123951777037,
+        "NO": 167.50630254320242
+      },
+      "probability": 0.010000000000000002
+    },
+    {
+      "id": "LA6QPZnZCu",
+      "index": 4,
+      "contractId": "qELNZsdO8q",
+      "userId": "z4yJW6HMr6NLJHWuZiSPQrcDAxYr",
+      "text": "Above 50 million",
+      "createdTime": 1748032893296,
+      "p": 0.5,
+      "totalLiquidity": 1666.666666666667,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": -0.005146738134568844
+      },
+      "midpoint": 75000000,
+      "volume": 4743.940062009885,
+      "pool": {
+        "YES": 16583.123951777034,
+        "NO": 167.5063025432023
+      },
+      "probability": 0.009999999999999997
+    },
+    {
+      "id": "U2I2s5SS8P",
+      "index": 5,
+      "contractId": "qELNZsdO8q",
+      "userId": "z4yJW6HMr6NLJHWuZiSPQrcDAxYr",
+      "text": "Above 100 million",
+      "createdTime": 1748032893296,
+      "p": 0.5,
+      "totalLiquidity": 1666.666666666667,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "midpoint": 100000000,
+      "volume": 0,
+      "pool": {
+        "YES": 16417.666666666664,
+        "NO": 169.19443147287166
+      },
+      "probability": 0.01020050933517791
+    }
+  ],
+  "groupSlugs": [
+    "business",
+    "technology-default",
+    "transport",
+    "internet",
+    "brookfield"
+  ]
+}

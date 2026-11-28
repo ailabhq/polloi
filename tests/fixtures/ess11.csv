@@ -1,0 +1,9 @@
+name,cntry,idno,dweight,pspwght,anweight,agea,gndr,region,hinctnta,eisced,edulvlb,lrscale,ipcrtiva,impricha,ipeqopta,ipshabta,impsafea,impdiffa,ipfrulea,ipudrsta,ipmodsta,ipgdtima,impfreea,iphlppla,ipsucesa,ipstrgva,ipadvnta,ipbhprpa,iprspota,iplylfra,impenva,imptrada,impfuna,clsprty,prtcleat,prtclebe,prtclfbg,prtclbhr,prtclccy,prtcliee,prtclgfi,prtclgfr,prtclgde,prtclegr,prtclihu,prtcleis,prtclfie,prtclfil,prtclfit,prtclblv,prtclclt,prtclbme,prtclhnl,prtclcno,prtcljpl,prtclgpt,prtclbrs,prtclesk,prtclgsi,prtclhes,prtclese,prtclhch,prtcleua,prtcldgb,anctrya1,rlgblg,rlgdnm,rlgatnd,maritalb,mnactic,hhmmb,ctzcntr
+INVENTED,DE,101,1,1.0,0.8,34,1,DE2,2,6,620,2,1,3,3,3,3,1,3,3,3,3,1,3,3,3,1,3,3,3,3,3,3,1,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,11070,1,2,6,1,1,2,1
+INVENTED,DE,102,1,1.0,0.8,16,2,DE3,5,4,323,88,6,3,3,3,3,6,3,3,3,3,6,3,3,3,6,3,3,3,3,3,3,2,,,,,,,,,66,,,,,,,,,,,,,,,,,,,,,,11070,2,66,7,6,2,4,1
+INVENTED,DE,103,1,1.0,0.8,70,1,DE9,77,1,113,77,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,7,,,,,,,,,66,,,,,,,,,,,,,,,,,,,,,,777777,7,66,77,77,77,77,7
+INVENTED,DE,104,1,2.0,1.6,999,9,DEXX,9,55,5555,8,8,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,1,,,,,,,,,77,,,,,,,,,,,,,,,,,,,,,,14010,1,6,3,4,3,0,2
+INVENTED,DE,105,1,0,0,41,2,DEA,5,5,421,5,8,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,1,,,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,11070,1,1,4,5,6,1,1
+INVENTED,AT,201,1,1.0,0.5,50,2,AT13,8,7,720,5,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11010,1,1,5,2,6,2,1
+INVENTED,BE,301,1,1.0,0.5,52,1,BE2,6,5,520,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,1,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11021,2,66,7,1,1,3,1
+INVENTED,BE,302,1,1.0,0.5,29,2,BE1,3,5,412,6,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,,66,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11020,1,1,6,3,8,5,2

@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% set run = page.run %}
+{% set p = "P" ~ talk.persona %}
+{% block title %}Follow-up {{ run.id }}{% endblock %}
+{% macro fault(name) %}{% for text in faults.beside.get(name, ()) %}<p class="problem refusal">{{ text }}</p>{% endfor %}{% endmacro %}
+{% block body %}
+<dl class="strip" id="strip">
+  <div><dt>run</dt><dd><code class="select">{{ run.id }}</code></dd></div>
+  <div><dt>kind</dt><dd>{{ run.kind }}</dd></div>
+  <div><dt>state</dt><dd><span class="state s-{{ run.state }}">{{ run.state }}</span></dd></div>
+  <div><dt>created (UTC)</dt><dd>{{ run.created_at[:19]|replace("T", " ") }}</dd></div>
+</dl>
+<h1>{{ p }}{% if talk.who %} · {{ talk.who }}{% endif %}</h1>
+<p>↳ run <a href="/runs/{{ talk.parent }}"><code>{{ talk.parent }}</code></a>{% if talk.replicate %} · Replicate {{ talk.replicate }}{% endif %} · <code>{{ talk.model }}</code></p>
+{% if talk.who is none %}<p class="muted">Run {{ talk.parent }} can no longer say who {{ p }} is.</p>{% endif %}
+<details class="seed"><summary>What {{ p }} knows</summary><pre class="wrap">{{ talk.record }}
+
+{{ talk.framing }}</pre></details>
+
+<div id="turn"{% if box.kind == "replying" %} hx-get="/runs/{{ run.id }}{% if starting %}?starting={{ starting.pid }}{% endif %}" hx-select="#turn" hx-select-oob="#strip" hx-trigger="every 2s" hx-swap="outerHTML"{% endif %}>
+{% if notice %}<p class="note" role="alert">{{ notice }}</p>{% endif %}
+{% if failed %}
+<div class="note" role="alert"><p>The polloi this Send began ended with exit code {{ failed.code }} without storing the message. The end of its output in <code class="select">{{ failed.log }}</code>:</p>
+<pre class="wrap">{{ failed.tail or "(no output)" }}</pre></div>
+{% endif %}
+{% for t in talk.turns %}
+<section class="card" aria-label="You, turn {{ t.number }}"><h3>You · turn {{ t.number }}</h3><pre class="wrap">{{ t.message }}</pre></section>
+<section class="card" aria-label="{{ p }}, turn {{ t.number }}"><h3>{{ p }}</h3>
+{% if t.reply is string %}<pre class="wrap">{{ t.reply }}</pre>
+{% elif t.reply is not none %}<p class="muted">{{ p }} gave no valid reply: all {{ talk.attempts }} replies failed the check.</p>
+{% elif box.kind == "replying" %}<p>{{ p }} is replying…</p>
+{% elif box.kind == "unanswered" %}<p class="note">no reply: {{ box.why }}</p>
+<form method="post" action="/runs/{{ run.id }}/send" class="actions"><input type="hidden" name="message" value="{{ t.message }}"><button type="submit">Send again</button></form>
+{% endif %}
+{% if talk.changed(t) %}<p class="flag">{{ talk.changed(t) }}</p>{% endif %}
+</section>
+{% endfor %}
+{% if box.kind == "replying" and (not talk.turns or talk.turns[-1].reply is not none) %}
+<section class="card" aria-label="{{ p }}"><h3>{{ p }}</h3><p>{{ p }} is replying…</p></section>
+{% endif %}
+<p class="muted">{{ talk.replied }} of {{ talk.cap }} turns · {{ watch.cost|money }} so far{% if room %} · {{ room.allowance|allowance }}: {{ room.left|money }} of {{ room.limit|money }} left this month{% endif %}</p>
+{% if box.kind == "capped" %}
+<p class="note">This Follow-up has reached its {{ talk.cap }} turns.</p>
+<p class="actions"><a class="button" href="{{ follow_up(talk.parent, talk.persona, talk.replicate) }}">Start a new Follow-up with {{ p }}</a></p>
+{% elif box.kind == "composing" %}
+{% if run.note %}<p class="note" role="alert">{{ run.note }}</p>{% endif %}
+<form method="post" action="/runs/{{ run.id }}/send" id="send" class="run-form">
+  <div class="field"><label for="f-message">Message</label>
+  <textarea name="message" id="f-message" rows="4">{{ box.text }}</textarea>
+  {{ fault("message") }}</div>
+</form>
+<div class="actions">
+  <button type="submit" form="send">{{ "Send again" if box.text else "Send" }}</button>
+  {% if run.state == "planned" %}<form method="post" action="/runs/{{ run.id }}/discard"><button type="submit" class="quiet">Discard</button></form>{% endif %}
+</div>
+{% elif box.kind == "replying" %}
+<div class="run-form"><div class="field"><label for="f-message">Message</label>
+<textarea id="f-message" rows="4" disabled></textarea></div></div>
+<div class="actions"><button type="button" disabled>Send</button></div>
+{% endif %}
+</div>
+<p class="muted">Same as <code class="select">polloi followup {{ run.id }} "…"</code>; read it with <code class="select">polloi runs show {{ run.id }}</code></p>
+{% endblock %}

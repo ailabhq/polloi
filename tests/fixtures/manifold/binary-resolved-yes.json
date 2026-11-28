@@ -1,0 +1,38 @@
+{
+  "id": "d1t4k3nz3t",
+  "creatorId": "G3Lutskm91KT90gaYvbU3SJ4Suet",
+  "creator": "brookfield-civic",
+  "createdTime": 1726149507105,
+  "closeTime": 1730930923671,
+  "question": "Will Brookfield's mayor win the 2024 election?",
+  "slug": "will-brookfield-s-mayor-win-the-202",
+  "url": "https://manifold.markets/brookfield-civic/will-brookfield-s-mayor-win-the-202",
+  "pool": {
+    "NO": 1257607.090174164,
+    "YES": 5497.132155697571
+  },
+  "probability": 0.9949804065459803,
+  "p": 0.4642199058936233,
+  "totalLiquidity": 101002,
+  "outcomeType": "BINARY",
+  "mechanism": "cpmm-1",
+  "volume": 11597965.481781026,
+  "volume24Hours": 0,
+  "isResolved": true,
+  "resolution": "YES",
+  "resolutionTime": 1730930923671,
+  "resolutionProbability": 0.9949804065459803,
+  "resolverId": "DoSingMeb05Xq3duP2t1E00pQLiR",
+  "uniqueBettorCount": 3770,
+  "lastUpdatedTime": 1738781147696,
+  "lastBetTime": 1730930561374,
+  "lastCommentTime": 1738781143521,
+  "token": "MANA",
+  "groupSlugs": [
+    "local-politics",
+    "brookfield-elections",
+    "politics-default",
+    "brookfield",
+    "mayors"
+  ]
+}

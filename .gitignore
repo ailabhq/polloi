@@ -1,0 +1,30 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.forge/
+# Local strays at the repo root: papers, saved pages, notes.
+/*.pdf
+/*.html
+/*.txt
+# Prototype homes and data dirs; prototype code stays committable.
+*_PROTOTYPE/
+# Survey microdata never enters the repo; polloi keeps its trimmed copies in $POLLOI_HOME/cache.
+ESS*.csv
+WVS*.csv
+CCES*.csv
+GSS*.csv
+*.dta
+*.sav
+*.parquet
+polloi-data/
+!tests/fixtures/*.csv
+# $POLLOI_HOME contents, in case POLLOI_HOME points inside the repo.
+cache/
+*.partial
+locks/
+polloi.db
+polloi.db-*

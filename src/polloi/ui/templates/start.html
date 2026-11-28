@@ -1,0 +1,44 @@
+{% set planned = made if panel.then.button == "start" else none %}
+<section class="start" aria-label="{{ panel.button }}">
+{% if planned %}{% for note in planned.notes %}<p class="note">{{ note }}</p>{% endfor %}{% endif %}
+{% if panel.plan %}<pre class="plan">{{ panel.plan|join("\n") }}</pre>{% endif %}
+{% if panel.costs %}
+<table class="costs">
+<thead><tr><th>engine</th><th class="num">estimate</th><th class="num">spent this month</th><th class="num">pending</th><th>books to</th><th class="num">allowance</th></tr></thead>
+<tbody>
+{% for c in panel.costs %}
+<tr>
+  <td>{{ c.engine }}</td>
+  <td class="num">{{ c.estimate|money }}</td>
+  <td class="num">{{ c.spent|money }}</td>
+  <td class="num">{% if c.pending %}{{ c.pending|money }}{% endif %}</td>
+  <td>{{ c.allowance or "free" }}</td>
+  <td class="num">{% if c.limit is not none %}{{ c.limit|money }}{% endif %}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+{% endif %}
+{% for o in panel.over %}<p class="over">{{ o }}</p>{% endfor %}
+{% if panel.blocked %}<p class="over">stopped before any call: {{ panel.blocked }}</p>{% endif %}
+<div class="actions">
+  <form method="post" action="/runs/{{ panel.run_id }}/start">
+    {% if panel.allow_over %}<input type="hidden" name="allow_over" value="1">{% endif %}
+    <button type="submit"{% if panel.blocked %} disabled{% endif %}>{{ panel.button }}</button>
+  </form>
+  {% if panel.then.button == "start" %}
+  <form method="post" action="/runs/{{ panel.run_id }}/discard">
+    <button type="submit" class="quiet">Discard</button>
+  </form>
+  {% if planned %}
+  <form method="post" action="/runs/{{ panel.run_id }}/edit">
+    <button type="submit" class="quiet">Discard and edit</button>
+  </form>
+  {% endif %}
+  {% endif %}
+</div>
+{% if panel.says_over %}<p class="muted">An allowance refused this Report, so this goes over it.</p>
+{% endif %}<p class="muted">Same as <code class="select">polloi {{ panel.argv|join(" ") }}</code></p>
+{% if planned %}<p class="muted">In the CLI, this form and Start are one command: <code class="select">{{ planned.command }}</code></p>
+{% for text in planned.texts %}<p class="muted">{{ text }}</p>{% endfor %}{% endif %}
+</section>

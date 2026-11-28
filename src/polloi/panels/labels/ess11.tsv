@@ -1,0 +1,65 @@
+dataset	column	code	label
+ess11	gndr	1	Male
+ess11	gndr	2	Female
+ess11	edulvlb	0	Not completed ISCED level 1
+ess11	edulvlb	113	ISCED 1, completed primary education
+ess11	edulvlb	129	Vocational ISCED 2C
+ess11	edulvlb	212	General/pre-vocational ISCED 2A/2B, access ISCED 3 vocational
+ess11	edulvlb	213	General ISCED 2A, access ISCED 3A general/all 3
+ess11	edulvlb	221	Vocational ISCED 2C >= 2 years, no access ISCED 3
+ess11	edulvlb	222	Vocational ISCED 2A/2B, access ISCED 3 vocational
+ess11	edulvlb	223	Vocational ISCED 2, access ISCED 3 general/all
+ess11	edulvlb	229	Vocational ISCED 3C
+ess11	edulvlb	311	General ISCED 3 >=2 years, no access ISCED 5
+ess11	edulvlb	312	General ISCED 3A/3B, access ISCED 5B/lower tier 5A
+ess11	edulvlb	313	General ISCED 3A, access upper tier ISCED 5A/all 5
+ess11	edulvlb	321	Vocational ISCED 3C >= 2 years, no access ISCED 5
+ess11	edulvlb	322	Vocational ISCED 3A, access ISCED 5B/ lower tier 5A
+ess11	edulvlb	323	Vocational ISCED 3A, access upper tier ISCED 5A/all 5
+ess11	edulvlb	412	General ISCED 4A/4B, access ISCED 5B/lower tier 5A
+ess11	edulvlb	413	General ISCED 4A, access upper tier ISCED 5A/all 5
+ess11	edulvlb	421	ISCED 4 programmes without access ISCED 5
+ess11	edulvlb	422	Vocational ISCED 4A/4B, access ISCED 5B/lower tier 5A
+ess11	edulvlb	423	Vocational ISCED 4A, access upper tier ISCED 5A/all 5
+ess11	edulvlb	510	ISCED 5A short, intermediate/academic/general tertiary below bachelor
+ess11	edulvlb	520	ISCED 5B short, advanced vocational qualifications
+ess11	edulvlb	610	ISCED 5A medium, bachelor/equivalent from lower tier tertiary
+ess11	edulvlb	620	ISCED 5A medium, bachelor/equivalent from upper/single tier tertiary
+ess11	edulvlb	710	ISCED 5A long, master/equivalent from lower tier tertiary
+ess11	edulvlb	720	ISCED 5A long, master/equivalent from upper/single tier tertiary
+ess11	edulvlb	800	ISCED 6, doctoral degree
+ess11	lrscale	88	Don't know
+ess11	rlgdnm	1	Roman Catholic
+ess11	rlgdnm	2	Protestant
+ess11	rlgdnm	3	Eastern Orthodox
+ess11	rlgdnm	4	Other Christian denomination
+ess11	rlgdnm	5	Jewish
+ess11	rlgdnm	6	Islam
+ess11	rlgdnm	7	Eastern religions
+ess11	rlgdnm	8	Other Non-Christian religions
+ess11	rlgblg	2	No
+ess11	rlgatnd	1	Every day
+ess11	rlgatnd	2	More than once a week
+ess11	rlgatnd	3	Once a week
+ess11	rlgatnd	4	At least once a month
+ess11	rlgatnd	5	Only on special holy days
+ess11	rlgatnd	6	Less often
+ess11	rlgatnd	7	Never
+ess11	maritalb	1	Legally married
+ess11	maritalb	2	In a legally registered civil union
+ess11	maritalb	3	Legally separated
+ess11	maritalb	4	Legally divorced/Civil union dissolved
+ess11	maritalb	5	Widowed/Civil partner died
+ess11	maritalb	6	None of these (NEVER married or in legally registered civil union)
+ess11	mnactic	1	Paid work
+ess11	mnactic	2	Education
+ess11	mnactic	3	Unemployed, looking for job
+ess11	mnactic	4	Unemployed, not looking for job
+ess11	mnactic	5	Permanently sick or disabled
+ess11	mnactic	6	Retired
+ess11	mnactic	7	Community or military service
+ess11	mnactic	8	Housework, looking after children, others
+ess11	mnactic	9	Other
+ess11	clsprty	2	No
+ess11	ctzcntr	1	Yes
+ess11	ctzcntr	2	No

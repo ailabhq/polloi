@@ -1,0 +1,84 @@
+dataset	column	code	label
+ces2024	gender4	1	Man
+ces2024	gender4	2	Woman
+ces2024	gender4	3	Non-binary
+ces2024	gender4	4	Other
+ces2024	faminc_new	1	Less than $10,000
+ces2024	faminc_new	2	$10,000 - $19,999
+ces2024	faminc_new	3	$20,000 - $29,999
+ces2024	faminc_new	4	$30,000 - $39,999
+ces2024	faminc_new	5	$40,000 - $49,999
+ces2024	faminc_new	6	$50,000 - $59,999
+ces2024	faminc_new	7	$60,000 - $69,999
+ces2024	faminc_new	8	$70,000 - $79,999
+ces2024	faminc_new	9	$80,000 - $99,999
+ces2024	faminc_new	10	$100,000 - $119,999
+ces2024	faminc_new	11	$120,000 - $149,999
+ces2024	faminc_new	12	$150,000 - $199,999
+ces2024	faminc_new	13	$200,000 - $249,999
+ces2024	faminc_new	14	$250,000 - $349,999
+ces2024	faminc_new	15	$350,000 - $499,999
+ces2024	faminc_new	16	$500,000 or more
+ces2024	educ	1	No HS
+ces2024	educ	2	High school graduate
+ces2024	educ	3	Some college
+ces2024	educ	4	2-year
+ces2024	educ	5	4-year
+ces2024	educ	6	Post-grad
+ces2024	ideo5	1	Very liberal
+ces2024	ideo5	2	Liberal
+ces2024	ideo5	3	Moderate
+ces2024	ideo5	4	Conservative
+ces2024	ideo5	5	Very conservative
+ces2024	ideo5	6	Not sure
+ces2024	pid7	1	Strong Democrat
+ces2024	pid7	2	Not very strong Democrat
+ces2024	pid7	3	Lean Democrat
+ces2024	pid7	4	Independent
+ces2024	pid7	5	Lean Republican
+ces2024	pid7	6	Not very strong Republican
+ces2024	pid7	7	Strong Republican
+ces2024	pid7	8	Not sure
+ces2024	race	1	White
+ces2024	race	2	Black
+ces2024	race	3	Hispanic
+ces2024	race	4	Asian
+ces2024	race	5	Native American
+ces2024	race	6	Two or more races
+ces2024	race	7	Other
+ces2024	race	8	Middle Eastern
+ces2024	religpew	1	Protestant
+ces2024	religpew	2	Roman Catholic
+ces2024	religpew	3	Mormon
+ces2024	religpew	4	Eastern or Greek Orthodox
+ces2024	religpew	5	Jewish
+ces2024	religpew	6	Muslim
+ces2024	religpew	7	Buddhist
+ces2024	religpew	8	Hindu
+ces2024	religpew	9	Atheist
+ces2024	religpew	10	Agnostic
+ces2024	religpew	11	Nothing in particular
+ces2024	religpew	12	Something else
+ces2024	pew_churatd	1	More than once a week
+ces2024	pew_churatd	2	Once a week
+ces2024	pew_churatd	3	Once or twice a month
+ces2024	pew_churatd	4	A few times a year
+ces2024	pew_churatd	5	Seldom
+ces2024	pew_churatd	6	Never
+ces2024	marstat	1	Married
+ces2024	marstat	2	Separated
+ces2024	marstat	3	Divorced
+ces2024	marstat	4	Widowed
+ces2024	marstat	5	Never married
+ces2024	marstat	6	Domestic / civil partnership
+ces2024	employ	1	Full-time
+ces2024	employ	2	Part-time
+ces2024	employ	3	Temporarily laid off
+ces2024	employ	4	Unemployed
+ces2024	employ	5	Retired
+ces2024	employ	6	Permanently disabled
+ces2024	employ	7	Homemaker
+ces2024	employ	8	Student
+ces2024	employ	9	Other
+ces2024	cit1	1	Yes
+ces2024	cit1	2	No

@@ -1,0 +1,37 @@
+{
+  "id": "1sfbjcTu6zgqjCVjqWA2",
+  "creatorId": "PSGamLEX9BwkT1GIfIfjtxZoQMic",
+  "creator": "forecaster-elm",
+  "createdTime": 1690318393221,
+  "closeTime": 1735737881975,
+  "question": "Will the Brookfield river bridge reopen to cars before 2025?",
+  "slug": "will-the-brookfield-river-bridge-re",
+  "url": "https://manifold.markets/forecaster-elm/will-the-brookfield-river-bridge-re",
+  "pool": {
+    "NO": 11231.617785585302,
+    "YES": 273417.0891787921
+  },
+  "probability": 0.010000000000000007,
+  "p": 0.19736357739066332,
+  "totalLiquidity": 21848,
+  "outcomeType": "BINARY",
+  "mechanism": "cpmm-1",
+  "volume": 55179545.503797665,
+  "volume24Hours": 0,
+  "isResolved": true,
+  "resolution": "NO",
+  "resolutionTime": 1735780870155,
+  "resolutionProbability": 0.010000000000000007,
+  "resolverId": "PSGamLEX9BwkT1GIfIfjtxZoQMic",
+  "uniqueBettorCount": 6622,
+  "lastUpdatedTime": 1782811576237,
+  "lastBetTime": 1735734688476,
+  "lastCommentTime": 1782811576208,
+  "token": "MANA",
+  "groupSlugs": [
+    "science-default",
+    "technology-default",
+    "bridges",
+    "brookfield"
+  ]
+}

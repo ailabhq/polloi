@@ -1,0 +1,99 @@
+polloi
+Copyright 2026 AILAB
+
+polloi's own files are licensed under the Apache License, Version 2.0 (LICENSE). This file lists
+the third-party code, labels, and quotations polloi holds, with their source and licence.
+REUSE.toml names the licence of each file, and LICENSES/ holds the full text of each licence.
+
+hot_score() in src/polloi/sim/forum.py
+  Adapted from calculate_hot_score() in oasis/social_platform/recsys.py of OASIS,
+  https://github.com/camel-ai/oasis at commit ccd03a72ba86d7b4b9d894734b1000a1342a2acc.
+  Copyright 2023 CAMEL-AI.org. Licensed under the Apache License, Version 2.0,
+  https://www.apache.org/licenses/LICENSE-2.0.
+  Changed: a post's age is the Simulation round it was written in, not its timestamp.
+
+Web UI scripts in src/polloi/ui/static/
+
+Each is the upstream npm build with a one-line header added.
+
+- htmx.min.js: htmx 4.0.2, https://github.com/bigskysoftware/htmx. 0BSD.
+- vega.min.js: vega 6.4.0, https://github.com/vega/vega. Copyright (c) 2015-2023, University of
+  Washington Interactive Data Lab. BSD-3-Clause. It bundles d3 modules (ISC, Copyright 2010-2026
+  Mike Bostock; d3-ease BSD-3-Clause, also Copyright 2001 Robert Penner), delaunator (ISC,
+  Copyright (c) 2026, Mapbox), topojson-client (ISC, Copyright 2012-2019 Michael Bostock),
+  robust-predicates (Unlicense), and tslib helpers (0BSD).
+- vega-lite.min.js: vega-lite 6.5.0, https://github.com/vega/vega-lite. Copyright (c) 2015,
+  University of Washington Interactive Data Lab. BSD-3-Clause, with tslib helpers (0BSD).
+- vega-embed.min.js: vega-embed 7.4.0, https://github.com/vega/vega-embed. Copyright (c) 2015,
+  University of Washington Interactive Data Lab. BSD-3-Clause, with vega-themes, vega-tooltip, and
+  vega-schema-url-parser (BSD-3-Clause), fast-json-patch (MIT, Copyright (c) 2013, 2014, 2020
+  Joachim Wester), json-stringify-pretty-compact (MIT, Copyright (c) 2014-2022 Simon Lydell),
+  semver (ISC, Copyright (c) Isaac Z. Schlueter and Contributors), and tslib helpers (0BSD).
+- vega-interpreter.js: vega-interpreter 2.3.2, https://github.com/vega/vega. Copyright (c)
+  2015-2023, University of Washington Interactive Data Lab. BSD-3-Clause.
+  Changed: the ESM build is wrapped for a classic script that reads vega-util from the vega global.
+
+Codebook labels
+
+`src/polloi/panels/labels/` holds the codebook label of each ESS and CES code polloi reads, one
+file per source, each under that source's licence. `scripts/codebook-labels.py` generates the
+region names and the long country-specific lists (ESS party closeness and ancestry); the rest are
+copied from each codebook. The values a card shows for these codes are polloi's own, in
+`src/polloi/panels/datasets.py`. None of these files holds survey responses.
+
+polloi holds no WVS or GSS labels. `polloi data import wvs7` and `polloi data import gss2024`
+read them from the value labels of the user's own Stata file into the user's cache under
+`$POLLOI_HOME`, where slurs and dated names for a group read as current ones, such as "Negro"
+as "Black" (`RENAMED` in `src/polloi/panels/datasets.py`).
+
+- ESS11 codebook, region, education, party closeness, ancestry, and other value labels, in
+  `labels/ess11.tsv` and `labels/ess11-lists.tsv`. Adapted from European Social Survey European
+  Research Infrastructure (ESS ERIC) (2026). ESS11 - integrated file, edition 4.2. Sikt -
+  Norwegian Agency for Shared Services in Education and Research. doi:10.21338/ess11e04_2. The
+  ESS documentation is licensed CC BY-SA 4.0, and these files are shared under the same licence.
+  Changed: line breaks, runs of spaces, and no-break spaces inside a label read as one space, and
+  "Roma/Gypsy/Sinti" reads "Roma/Sinti".
+- CES 2024 guide, value labels, in `labels/ces2024.tsv`. Schaffner, Brian, Marissa Shih, Stephen
+  Ansolabehere, and Jeremy Pope (2025). Cooperative Election Study Common Content, 2024. Harvard
+  Dataverse, V9. doi:10.7910/DVN/X11EP6. Dedicated to the public domain under CC0 1.0.
+- US Census Bureau state FIPS codes, https://www2.census.gov/geo/docs/reference/state.txt,
+  which name the CES 2024 `inputstate` codes, in `labels/census-states.tsv`. US government work,
+  public domain, marked CC0 1.0.
+- SCF 2025 codebook, value labels, in `src/polloi/panels/datasets.py`. Board of Governors of the
+  Federal Reserve System (2026). 2025 Survey of Consumer Finances. doi:10.17016/8799.1. US
+  government work, public domain; the Board asks to be cited as the source.
+
+Quotations in examples/
+
+- `examples/anchors/election-confidence.txt` and `examples/anchors/election-security.md` quote
+  question wording and topline results from the Pew Research Center's American Trends Panel Wave
+  200, fielded 2026-09-28 to 2026-10-04. Source: Pew Research Center. Used under Pew's terms of
+  use, https://www.pewresearch.org/about/terms-and-conditions/, with attribution; Pew does not
+  endorse polloi or any view polloi reports.
+- `examples/seeds/holiday-spending.md` quotes Gallup's annual holiday-spending question,
+  "Roughly how much money do you think you personally will spend on Christmas or holiday gifts
+  this year?" Source: Gallup, https://news.gallup.com/poll/716462/holiday-shopping-plans-point-average-retail-year.aspx.
+
+Survey data
+
+polloi ships no survey data. `polloi data fetch` and `polloi data import` copy the columns it reads into
+the user's own cache under `$POLLOI_HOME`, and each Panel drawn from them records the dataset, its
+DOI, and its version. The datasets and their terms:
+
+- ESS11 integrated file, edition 4.2, doi:10.21338/ess11e04_2. CC BY-NC-SA 4.0. Cite: European
+  Social Survey European Research Infrastructure (ESS ERIC) (2026). ESS11 - integrated file,
+  edition 4.2. Sikt. doi:10.21338/ess11e04_2.
+- WVS Wave 7 Country-Pooled Datafile, version 6.0.0, doi:10.14281/18241.24. WVSA terms:
+  non-profit use, no redistribution. Cite: Haerpfer, C., Inglehart, R., Moreno, A., Welzel, C.,
+  Kizilova, K., Diez-Medrano, J., Lagos, M., Norris, P., Ponarin, E. and Puranen, B. et al.
+  (eds.) (2024). World Values Survey: Round Seven, Country-Pooled Datafile. Madrid, Spain and
+  Vienna, Austria: JD Systems Institute and WVSA Secretariat. Version 6.0.0,
+  doi:10.14281/18241.24.
+- CES 2024 Common Content, Harvard Dataverse V9, doi:10.7910/DVN/X11EP6. CC0 1.0. Cite:
+  Schaffner, Shih, Ansolabehere, Pope (2025), as above.
+- GSS 2024, Release 3a. NORC terms for GSS data, https://gss.norc.org/terms-and-conditions.html:
+  no warranty, no redistribution, and cite: Davern, Michael; Bautista, Rene; Freese, Jeremy;
+  Herd, Pamela; and Morgan, Stephen L. General Social Survey 1972-2024. NORC ed. Chicago, 2026
+  (2024 Release 3a).
+- SCF 2025 public data, doi:10.17016/8799.1. US government work, public domain. Cite: Board of
+  Governors of the Federal Reserve System (2026), as above.

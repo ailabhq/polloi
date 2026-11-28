@@ -1,0 +1,122 @@
+{
+  "id": "28RE50E8Nt",
+  "creatorId": "JCeSJY28SQ7BDnxPE7qPxmsZaVk7",
+  "creator": "forecaster-juniper",
+  "createdTime": 1730915320129,
+  "closeTime": 1863665940000,
+  "question": "What Will Brookfield's Council Do In Its Next Term (2025-2029)?",
+  "slug": "what-will-brookfield-s-council-do-i",
+  "url": "https://manifold.markets/forecaster-juniper/what-will-brookfield-s-council-do-i",
+  "totalLiquidity": 27800,
+  "outcomeType": "MULTIPLE_CHOICE",
+  "mechanism": "cpmm-multi-1",
+  "volume": 1053273.499280542,
+  "volume24Hours": 78.47814423317868,
+  "isResolved": false,
+  "uniqueBettorCount": 1670,
+  "lastUpdatedTime": 1795218650557,
+  "lastBetTime": 1795218650557,
+  "lastCommentTime": 1794919987759,
+  "token": "MANA",
+  "shouldAnswersSumToOne": false,
+  "addAnswersMode": "ANYONE",
+  "answers": [
+    {
+      "id": "UNRpgcpLSt",
+      "index": 0,
+      "contractId": "28RE50E8Nt",
+      "userId": "JCeSJY28SQ7BDnxPE7qPxmsZaVk7",
+      "text": "Council bans cars from the high street",
+      "createdTime": 1730915320129,
+      "p": 0.5,
+      "totalLiquidity": 166.66666666666666,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": -3.469446951953614e-18,
+        "week": -3.469446951953614e-18,
+        "month": -0.013481763120292718
+      },
+      "volume": 15292.492172652788,
+      "pool": {
+        "YES": 1230.7008664966725,
+        "NO": 23.333727977686408
+      },
+      "probability": 0.018606925263865603
+    },
+    {
+      "id": "5gAdyucZUl",
+      "index": 1,
+      "contractId": "28RE50E8Nt",
+      "userId": "JCeSJY28SQ7BDnxPE7qPxmsZaVk7",
+      "text": "Council builds a second library",
+      "createdTime": 1730915320129,
+      "p": 0.5,
+      "totalLiquidity": 166.66666666666666,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 52.157961385674874,
+      "pool": {
+        "YES": 503.8769037550829,
+        "NO": 58.529382320554674
+      },
+      "probability": 0.1040695734910102
+    },
+    {
+      "id": "EuzZnUppIA",
+      "index": 2,
+      "contractId": "28RE50E8Nt",
+      "userId": "JCeSJY28SQ7BDnxPE7qPxmsZaVk7",
+      "text": "Council opens a river ferry",
+      "createdTime": 1730915320129,
+      "p": 0.5,
+      "totalLiquidity": 166.66666666666666,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": -0.005340379225402307
+      },
+      "volume": 605.4567329167035,
+      "pool": {
+        "YES": 1623.7386687018984,
+        "NO": 17.654891909333173
+      },
+      "probability": 0.010756038242747061
+    },
+    {
+      "id": "qRS5IUdALs",
+      "index": 3,
+      "contractId": "28RE50E8Nt",
+      "userId": "JCeSJY28SQ7BDnxPE7qPxmsZaVk7",
+      "text": "Council extends its term past 4 years",
+      "createdTime": 1730915320129,
+      "p": 0.5,
+      "totalLiquidity": 166.66666666666666,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": 0,
+        "week": 0.01918784895260233,
+        "month": -0.027590547312940153
+      },
+      "volume": 667.6907191121485,
+      "pool": {
+        "YES": 601.098288469662,
+        "NO": 48.317947996858706
+      },
+      "probability": 0.07440212499114139
+    }
+  ],
+  "groupSlugs": [
+    "local-politics",
+    "brookfield-council",
+    "council-next-term"
+  ]
+}

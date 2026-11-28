@@ -1,0 +1,33 @@
+{
+  "id": "q6pdguElNP",
+  "creatorId": "HgVZL6lWt4hfi60NvbeAR0HVDODb",
+  "creator": "forecaster-ash",
+  "createdTime": 1754497780855,
+  "closeTime": 1767225540000,
+  "question": "Brookfield's tram carries 1 million riders in 2025?",
+  "slug": "brookfield-s-tram-carries-1-million",
+  "url": "https://manifold.markets/forecaster-ash/brookfield-s-tram-carries-1-million",
+  "pool": {
+    "NO": 649.2903874514041,
+    "YES": 1540.1429303846646
+  },
+  "probability": 0.2965563655956114,
+  "p": 0.5000000000000008,
+  "totalLiquidity": 1000,
+  "outcomeType": "BINARY",
+  "mechanism": "cpmm-1",
+  "volume": 115760.66460749746,
+  "volume24Hours": 0,
+  "isResolved": false,
+  "uniqueBettorCount": 381,
+  "lastUpdatedTime": 1786485419983,
+  "lastBetTime": 1767225340927,
+  "lastCommentTime": 1786485419953,
+  "token": "MANA",
+  "groupSlugs": [
+    "brookfield",
+    "transport",
+    "local-news",
+    "technology-default"
+  ]
+}

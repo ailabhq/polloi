@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% block title %}{{ folder.noun }}s{% endblock %}
+{% block body %}
+<h1>{{ folder.noun }}s</h1>
+<p class="actions"><a class="button" href="/{{ folder.dir }}/new">New {{ folder.noun }}</a>
+<span class="muted">Files in <code>{{ where }}</code>. The CLI takes them by path.</span></p>
+{% if not rows %}
+<p>No {{ folder.noun }} files here yet. Click <b>New {{ folder.noun }}</b>, or copy the examples in from the polloi repo:</p>
+<p><code class="cmd">mkdir -p {{ where }} &amp;&amp; cp examples/{{ folder.dir }}/*.md {{ where }}/</code></p>
+{% elif folder.dir == "seeds" %}
+<table class="files">
+<thead><tr><th>file</th><th>question</th><th>stance question</th><th>starts</th><th class="num">Events</th><th>runs</th><th>modified (UTC)</th><th></th></tr></thead>
+<tbody>
+{% for row in rows %}{% set seed = row.opened.parsed %}
+<tr>
+  <td class="file">{{ file_cell(row) }}</td>
+  <td>{{ seed.question or "" }}</td>
+  <td>{{ seed.stance_question or "" }}</td>
+  <td>{% if seed %}{{ ([seed.question and "Poll", seed.stance_question and "Simulation"]|select|join(" · ")) }}{% endif %}</td>
+  <td class="num">{% if seed %}{{ seed.events|length }}{% endif %}</td>
+  <td>{{ used(row, "/runs/") }}</td>
+  <td class="when">{{ row.modified }}</td>
+  <td class="acts">
+    {{ start(row, "Poll this", "/polls/new", seed and seed.question, "question:") }}
+    {{ start(row, "Simulate this", "/simulations/new", seed and seed.stance_question, "stance_question:") }}
+    {{ duplicate(row) }}
+  </td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+{% else %}
+<table class="files">
+<thead><tr><th>file</th><th>name</th><th>top</th><th>attributes</th><th>Panels</th><th>modified (UTC)</th><th></th></tr></thead>
+<tbody>
+{% for row in rows %}{% set audience = row.opened.parsed %}
+<tr>
+  <td class="file">{{ file_cell(row) }}</td>
+  <td>{{ audience.name or "" }}</td>
+  <td>{{ audience.top or "" }}</td>
+  <td>{% if audience.spreads %}{{ audience.spreads|length }}{% elif audience.dataset %}from {{ audience.dataset.title }}
+    {% if row.uncached %}<div class="muted">not cached yet; {% if not row.uncached.fetch %}download it from <a href="{{ row.uncached.get }}" rel="noreferrer">{{ row.uncached.get }}</a>, then {% endif %}run in a terminal</div>
+    <code class="cmd">{{ row.command }}</code>{% endif %}{% endif %}</td>
+  <td>{{ used(row, "/panels/") }}</td>
+  <td class="when">{{ row.modified }}</td>
+  <td class="acts">
+    {% if audience and not row.uncached %}<a class="button" href="/panels/new?audience={{ row.file|urlencode }}">Draw a Panel</a>
+    {%- else %}<span class="off"><button type="button" disabled>Draw a Panel</button><span class="muted">{{ "not cached yet" if audience else "doesn't parse" }}</span></span>{% endif %}
+    {{ duplicate(row) }}
+  </td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+{% endif %}
+{% if folder.dir == "audiences" %}
+<h2 id="draft">Draft from a sentence</h2>
+{% if faults.summary %}
+<div class="summary" role="alert">
+  <p>This draft was not planned. Fix {{ "this" if faults.summary|length == 1 else "these" }} first:</p>
+  <ul>{% for field, text in faults.summary %}<li><a href="#f-{{ field }}">{{ text }}</a></li>{% endfor %}</ul>
+</div>
+{% endif %}
+<form method="post" action="/audiences/draft" class="run-form">
+  <div class="field" data-field="sentence">
+    <label for="f-sentence">Sentence</label> <span class="muted">Who the Audience is. The Report model drafts the file from it.</span>
+    <textarea name="sentence" id="f-sentence" rows="2">{{ typed.get("sentence", "") }}</textarea>
+    {{ fault("sentence") }}
+  </div>
+  <div class="field" data-field="out">
+    <label for="f-out">File name</label> <span class="muted">A new file in <code>{{ where }}</code>, such as bike-commuters. A file that exists is never overwritten.</span>
+    <input name="out" id="f-out" value="{{ typed.get('out', '') }}" placeholder="bike-commuters" autocomplete="off" spellcheck="false">
+    {{ fault("out") }}
+  </div>
+  <p class="actions"><button type="submit">Plan draft</button> <span class="muted">A draft makes one Report-model call, so next, its Start panel shows what it would cost.</span></p>
+</form>
+{% endif %}
+{% endblock %}
+
+{% macro fault(name) %}{% for text in faults.beside.get(name, ()) %}<p class="problem refusal">{{ text }}</p>{% endfor %}{% endmacro %}
+
+{% macro file_cell(row) %}<a href="{{ folder.href(row.file) }}"><code>{{ row.file }}</code></a>
+{%- if row.opened.problem %}<div class="problem">{% if row.opened.text is not none %}doesn't parse: {% endif %}{{ row.opened.problem }}</div>{% endif %}{% endmacro %}
+
+{% macro used(row, link) %}{% for by in row.used[:3] %}{% if link %}<a href="{{ link }}{{ by|urlencode }}"><code>{{ by }}</code></a>{% else %}<code>{{ by }}</code>{% endif %}{{ ", " if not loop.last }}{% endfor %}
+{%- if row.used|length > 3 %} and {{ row.used|length - 3 }} more{% endif %}{% endmacro %}
+
+{% macro start(row, label, href, can, needs) %}{% if can %}<a class="button" href="{{ href }}?seed={{ row.file|urlencode }}">{{ label }}</a>
+{%- else %}<span class="off"><button type="button" disabled>{{ label }}</button><span class="muted">{{ "needs " ~ needs if row.opened.parsed else "doesn't parse" }}</span></span>{% endif %}{% endmacro %}
+
+{% macro duplicate(row) %}{% if row.opened.text is not none %}<a class="button" href="/{{ folder.dir }}/new?from={{ row.file|urlencode }}">Duplicate</a>{% endif %}{% endmacro %}

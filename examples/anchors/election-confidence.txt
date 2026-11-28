@@ -1,0 +1,14 @@
+- Do you think the elections this November in the United States will be run and administered…
+  Very well 17% · Somewhat well 50% · Not too well 25% · Not at all well 7%
+  source: Pew Research Center, American Trends Panel Wave 200, fielded 2026-09-28 to 2026-10-04
+  population: U.S. adults
+
+- How confident are you that votes cast in person at polling places across the United States will be counted as voters intend in the elections this November?
+  Very confident 31% · Somewhat confident 45% · Not too confident 16% · Not at all confident 7%
+  source: Pew Research Center, American Trends Panel Wave 200, fielded 2026-09-28 to 2026-10-04
+  population: U.S. adults
+
+- How confident are you that votes cast by absentee or mail-in ballot across the United States will be counted as voters intend in the elections this November?
+  Very confident 16% · Somewhat confident 35% · Not too confident 31% · Not at all confident 17%
+  source: Pew Research Center, American Trends Panel Wave 200, fielded 2026-09-28 to 2026-10-04
+  population: U.S. adults

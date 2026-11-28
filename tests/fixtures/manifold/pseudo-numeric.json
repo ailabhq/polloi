@@ -1,0 +1,35 @@
+{
+  "id": "bYdu1WOCUf5HQONNF9ZI",
+  "creatorId": "pDzhRyEp2zZT7sJneMGk1d3zIrNt",
+  "creator": "forecaster-nettle",
+  "createdTime": 1689715416146,
+  "closeTime": 3597551940000,
+  "question": "How old will the Brookfield oak be when it falls?",
+  "slug": "how-old-will-the-brookfield-oak-be-9d2500ccd16a",
+  "url": "https://manifold.markets/forecaster-nettle/how-old-will-the-brookfield-oak-be-9d2500ccd16a",
+  "pool": {
+    "NO": 4996.757511405866,
+    "YES": 4614.910226608936
+  },
+  "probability": 0.6156549920209107,
+  "p": 0.5966796793013257,
+  "totalLiquidity": 4775,
+  "outcomeType": "PSEUDO_NUMERIC",
+  "mechanism": "cpmm-1",
+  "volume": 175808.95253713537,
+  "volume24Hours": 0,
+  "isResolved": false,
+  "uniqueBettorCount": 249,
+  "lastUpdatedTime": 1794649909254,
+  "lastBetTime": 1794649909254,
+  "lastCommentTime": 1790890363865,
+  "value": 112.3807374132086,
+  "min": 45,
+  "max": 1000,
+  "isLogScale": true,
+  "token": "MANA",
+  "groupSlugs": [
+    "trees",
+    "brookfield-landmarks"
+  ]
+}

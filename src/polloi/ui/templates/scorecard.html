@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Scorecard{% endblock %}
+{% macro chart(c) %}<div class="vl vl-{{ c.kind }}" data-spec='{{ vega(c)|tojson }}'></div>{% endmacro %}
+{% block body %}
+<p class="note">This page is rebuilt from the store on every view and writes no file. <code class="cmd">polloi scorecard</code> writes the same scorecard to <code class="select">{{ file }}</code></p>
+<article class="report">
+{% for block in blocks %}{% if block is string %}{{ block }}{% else %}{{ chart(block.chart) }}{% endif %}
+{% endfor %}
+</article>
+{% endblock %}

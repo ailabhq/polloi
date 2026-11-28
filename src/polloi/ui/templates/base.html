@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>{% block title %}polloi{% endblock %} · polloi</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/app.css">
+<script src="/static/vega.min.js"></script>
+<script src="/static/vega-lite.min.js"></script>
+<script src="/static/vega-embed.min.js"></script>
+<script src="/static/vega-interpreter.js"></script>
+<script src="/static/htmx.min.js"></script>
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<div class="page">
+<header class="top">
+  <a class="brand" href="/">polloi</a>
+  <nav><a href="/">Runs</a> <a href="/forecasts">Forecasts · {{ overdue_forecasts }} overdue</a> <a href="/polls/new">New Poll</a> <a href="/simulations/new">New Simulation</a> <a href="/panels">Panels</a> <a href="/seeds">Seeds</a> <a href="/audiences">Audiences</a></nav>
+</header>
+{% if restart %}<div class="banner" role="alert">{{ restart }}</div>{% endif %}
+{% if config_error %}<div class="banner" role="alert">config.toml is broken, so runs cannot start until it is fixed:
+{{ config_error }}</div>{% endif %}
+<main>
+{% block body %}{% endblock %}
+</main>
+</div>
+</body>
+</html>

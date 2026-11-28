@@ -1,0 +1,38 @@
+{% macro fault(r, name) %}{% for text in r.faults.beside.get(name, ()) %}<p class="problem refusal">{{ text }}</p>{% endfor %}{% endmacro %}
+
+{% macro said(lines) %}
+<div class="note" role="status">
+{% for line in lines %}<p{% if line.level == "error" %} class="problem"{% endif %}>{{ line.form or line.text }}</p>{% endfor %}
+</div>
+{% endmacro %}
+
+{% macro form(r, back="") %}
+{% set id = "f-" ~ r.run ~ "-" %}
+<form method="post" action="/runs/{{ r.run }}/resolve" class="run-form resolve">
+  {% if back %}<input type="hidden" name="back" value="{{ back }}">{% endif %}
+  {% if r.faults.summary %}
+  <div class="summary" role="alert">
+    <p>No outcome was recorded. Fix {{ "this" if r.faults.summary|length == 1 else "these" }} first:</p>
+    <ul>{% for field, text in r.faults.summary %}<li><a href="#{{ id }}{{ field }}">{{ text }}</a></li>{% endfor %}</ul>
+  </div>
+  {% endif %}
+  <div class="field" data-field="run">
+    <span class="label">Run</span> <code id="{{ id }}run" tabindex="-1">{{ r.run }}</code>
+    {% if r.others %}<p class="muted">The same outcome goes to {{ "run" if r.others|length == 1 else "runs" }} {% for other in r.others %}<a href="/runs/{{ other }}"><code>{{ other }}</code></a>{{ ", " if not loop.last }}{% endfor %}, which {{ "asks" if r.others|length == 1 else "ask" }} the same question.</p>{% endif %}
+    {{ fault(r, "run") }}
+    {% if r.resume %}<p class="muted">Resume it from <a href="/runs/{{ r.run }}">its page</a>, or in a terminal with <code class="cmd">{{ r.resume }}</code></p>{% endif %}
+  </div>
+  <fieldset class="field" data-field="outcome">
+    <legend>Outcome</legend>
+    {% for o in r.outcomes %}<label><input type="radio" name="outcome" value="{{ o }}"{% if loop.first %} id="{{ id }}outcome"{% endif %}{% if r.typed.get("outcome") == o %} checked{% endif %}> {{ o }}</label>
+    {% endfor %}
+    {{ fault(r, "outcome") }}
+  </fieldset>
+  <div class="field" data-field="note">
+    <label for="{{ id }}note">Note</label> <span class="muted">Optional, such as where the outcome was reported.</span>
+    <input type="text" name="note" id="{{ id }}note" value="{{ r.typed.get('note', '') }}">
+    {{ fault(r, "note") }}
+  </div>
+  <p class="actions"><button type="submit">Resolve</button></p>
+</form>
+{% endmacro %}

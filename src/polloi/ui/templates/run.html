@@ -1,0 +1,154 @@
+{% extends "base.html" %}
+{% import "resolve.html" as resolve %}
+{% set run = page.run %}
+{% set body = page.body %}
+{% block title %}Run {{ run.id }}{% endblock %}
+{% macro chart(c) %}<div class="vl vl-{{ c.kind }}" data-spec='{{ vega(c)|tojson }}'></div>{% endmacro %}
+{% block body %}
+<dl class="strip">
+  <div><dt>run</dt><dd><code class="select">{{ run.id }}</code></dd></div>
+  <div><dt>kind</dt><dd>{{ "Audience draft" if run.kind == "draft" else run.kind }}</dd></div>
+  <div><dt>state</dt><dd><span class="state s-{{ run.state }}">{{ run.state }}</span></dd></div>
+  <div><dt>created (UTC)</dt><dd>{{ run.created_at[:19]|replace("T", " ") }}</dd></div>
+  {% include "spend.html" %}
+  {% if page.report_file %}
+  {% set file = page.report_file %}
+  <div class="file"><dt>Report file</dt><dd>
+    {% if file.written is sameas true %}<code class="select">{{ file.path }}</code>
+    {% elif file.written is not sameas false %}{{ file.written }}
+    {% elif file.writes %}no file at <code class="select">{{ file.path }}</code>; <code class="select">{{ file.writes }}</code> writes it
+    {% elif body.kind == "unfinished" %}no Report yet
+    {% else %}no Report{% endif %}
+  </dd></div>
+  {% endif %}
+</dl>
+{% if page.followable %}<p class="actions"><a class="button" href="/runs/{{ run.id }}/followup">Follow up a Persona</a></p>{% endif %}
+{% if run.note %}<p class="note">{{ run.note }}</p>{% endif %}
+{% if notice %}<p class="note" role="alert">{{ notice }}</p>{% endif %}
+{% if failed %}
+{% if failed.code == 0 %}
+<div class="note"><p>The polloi this Start began finished, with nothing to change in the run. What it printed, in <code class="select">{{ failed.log }}</code>:</p>
+{% else %}
+<div class="note" role="alert"><p>The polloi this Start began ended with exit code {{ failed.code }} without changing the run. The end of its output in <code class="select">{{ failed.log }}</code>:</p>
+{% endif %}
+<pre class="wrap">{{ failed.tail or "(no output)" }}</pre></div>
+{% endif %}
+{% if watch.alive or starting %}
+{% include "progress.html" %}
+{% endif %}
+{% if watch.alive %}
+<form method="post" action="/runs/{{ run.id }}/pause" class="actions"><button type="submit">Pause</button></form>
+{% endif %}
+{% if watch.phase == "stopped" %}<p class="note">Stopped unexpectedly: its process ended without saving. Resume picks up where it stopped.</p>{% endif %}
+{% if panel %}{% include "start.html" %}{% endif %}
+{% if resolving %}
+{% set q = resolving.question %}
+{% set changing = " open" if resolving.faults.summary else "" %}
+<section class="outcome" aria-label="Outcome">
+<h2>Outcome</h2>
+{% if lines %}{{ resolve.said(lines) }}{% endif %}
+{% if resolving.history %}
+{% set standing = resolving.history[-1] %}
+{% set earlier = resolving.history[:-1] %}
+<p><b>{{ standing.outcome }}</b>, recorded {{ standing.recorded_on }}{% if standing.note %} · {{ standing.note }}{% endif %}</p>
+{% if earlier %}
+<p>Corrected {{ earlier|length }}×. Earlier outcomes, newest first:</p>
+<ul>{% for h in earlier|reverse %}<li><b>{{ h.outcome }}</b>, recorded {{ h.recorded_on }}{% if h.note %} · {{ h.note }}{% endif %}</li>{% endfor %}</ul>
+{% endif %}
+<details{{ changing }}><summary>Change outcome</summary>{{ resolve.form(resolving) }}</details>
+{% elif q.overdue(today) %}
+<p>Overdue: it was due to resolve on {{ q.first.resolves }}, and no outcome is recorded yet.</p>
+{{ resolve.form(resolving) }}
+{% else %}
+<p>It resolves on {{ q.first.resolves }}. No outcome yet.</p>
+<details{{ changing }}><summary>Resolve now</summary>{{ resolve.form(resolving) }}</details>
+{% endif %}
+</section>
+{% endif %}
+
+{% if page.seed %}
+{% set seed = page.seed %}
+<details class="seed">
+  <summary>Seed as run{% if seed.file %} · {% if seed.href %}<a href="{{ seed.href }}">{{ seed.file.name }}</a>{% else %}{{ seed.file.name }}{% endif %}{% if seed.edited is sameas true %} <span class="flag">edited since</span>{% elif seed.edited is not sameas false %} · {{ seed.edited }}{% endif %}{% endif %}</summary>
+  <dl>
+    {% if seed.file %}<dt>file</dt><dd><code class="select">{{ seed.file }}</code></dd>{% endif %}
+    {% if seed.seed.question %}<dt>question</dt><dd>{{ seed.seed.question }}</dd>{% endif %}
+    {% if seed.seed.stance_question %}<dt>stance question</dt><dd>{{ seed.seed.stance_question }}</dd>{% endif %}
+    {% for e in seed.seed.events %}<dt>Event, round {{ e.round }}</dt><dd><strong>{{ e.label }}</strong> · {{ e.source }}<pre class="wrap">{{ e.text }}</pre></dd>{% endfor %}
+    <dt>situation</dt><dd><pre class="wrap">{{ seed.seed.text }}</pre></dd>
+  </dl>
+</details>
+{% endif %}
+
+{% if body.kind == "reported" %}
+{% for c in body.top %}{{ chart(c) }}{% endfor %}
+<article class="report">
+{% for block in body.blocks %}
+{% if block is string %}{{ block }}
+{% else %}
+{% if block.chart %}{{ chart(block.chart) }}{% endif %}
+{% if block.text %}<details class="as-text"><summary>as text</summary>{{ block.text }}</details>{% endif %}
+{% endif %}
+{% endfor %}
+</article>
+
+{% elif body.kind == "unreported" %}
+<h1>{{ run.kind|capitalize }} {{ run.id }}</h1>
+<p class="noreport">No Report: {{ body.why }}</p>
+{% for c in body.top %}{{ chart(c) }}{% endfor %}
+{% if body.readout %}<pre class="readout">{{ body.readout|join("\n") }}</pre>{% endif %}
+
+{% elif body.kind == "unfinished" %}
+{% if watch.alive or starting or panel %}
+{% elif body.live is sameas true %}<h1>{{ run.kind|capitalize }} {{ run.id }}</h1>
+<p>This run is still going. Its results show here when it is done.</p>
+{% elif body.live is sameas false %}<h1>{{ run.kind|capitalize }} {{ run.id }}</h1>
+<p>This run is {{ run.state }}, so it has nothing to show yet. Finish it with <code class="select">{{ body.finish }}</code></p>
+{% else %}<h1>{{ run.kind|capitalize }} {{ run.id }}</h1>
+<p>This run is {{ run.state }}, so it has nothing to show yet. {{ body.live }}, so it cannot tell whether a process still runs it. If none does, finish it with <code class="select">{{ body.finish }}</code></p>{% endif %}
+
+{% elif body.kind == "check" %}
+<h1>Models check {{ run.id }}</h1>
+<table class="check">
+<thead><tr><th>model</th><th>version</th><th class="num">ok</th><th class="num">p50</th><th class="num">tokens</th><th class="num">cost</th></tr></thead>
+<tbody>
+{% for model, version, ok, p50, tokens, cost in body.rows %}
+<tr><td>{{ model }}</td><td>{{ version }}</td><td class="num">{{ ok }}</td><td class="num">{{ p50 }}</td><td class="num">{{ tokens }}</td><td class="num">{{ cost }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+<p>{{ body.summary }}</p>
+
+{% elif body.kind == "draft" %}
+<h1>Audience draft {{ run.id }}</h1>
+<p>Drafted from “{{ body.sentence }}”.</p>
+{% if body.text is none %}<p>No draft: the Report model gave no valid Audience in {{ body.attempts }} tries.</p>
+{% else %}
+{% set asked = run.params.out.rsplit("/", 1)[-1] %}
+<p>Wrote <code class="select">{{ body.file }}</code>{% if body.file.name != asked %}, written as <code>{{ body.file.name }}</code> because a file named <code>{{ asked }}</code> appeared while the draft ran{% endif %}.</p>
+{% if drafted %}<p class="actions"><a class="button" href="{{ audiences.href(drafted) }}">Edit</a> <a class="button" href="/panels/new?audience={{ drafted|urlencode }}">Draw a Panel from it</a></p>{% endif %}
+<details class="draft"><summary>Drafted text</summary><pre class="wrap">{{ body.text }}</pre></details>
+{% endif %}
+{% endif %}
+
+{% if page.followups %}
+<section aria-label="Follow-ups">
+<h2>Follow-ups</h2>
+<table class="runs">
+<thead><tr><th>Follow-up</th><th>Persona</th><th class="num">turns</th><th class="num">cost</th><th>last message</th><th>state</th></tr></thead>
+<tbody>
+{% for f in page.followups %}
+<tr>
+  <td><a href="/runs/{{ f.run.id }}"><code>{{ f.run.id }}</code></a></td>
+  <td>P{{ f.run.params.persona }}{% if f.run.params.replicate %} · Replicate {{ f.run.params.replicate }}{% endif %}</td>
+  <td class="num">{{ f.replied }} of {{ f.cap }}</td>
+  <td class="num">{{ f.cost|money }}</td>
+  <td>{{ f.last|truncate(80) if f.last else "" }}</td>
+  <td><span class="state s-{{ f.run.state }}">{{ f.run.state }}</span></td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+</section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,263 @@
+{
+  "id": "2kIiHFTnkp5taBAnp6yc",
+  "creatorId": "3tr8KZJ0kWGdLKjxTd4W8iDMKgM3",
+  "creator": "forecaster-maple",
+  "createdTime": 1688075768855,
+  "closeTime": 1890860580000,
+  "question": "When will Brookfield's tram reach the airport?",
+  "slug": "when-will-brookfield-s-tram-reach-t",
+  "url": "https://manifold.markets/forecaster-maple/when-will-brookfield-s-tram-reach-t",
+  "totalLiquidity": 20737.5,
+  "outcomeType": "MULTIPLE_CHOICE",
+  "mechanism": "cpmm-multi-1",
+  "volume": 1951097.7676343045,
+  "volume24Hours": 0,
+  "isResolved": false,
+  "uniqueBettorCount": 2601,
+  "lastUpdatedTime": 1794955324083,
+  "lastBetTime": 1794955324083,
+  "lastCommentTime": 1772492107413,
+  "token": "MANA",
+  "shouldAnswersSumToOne": true,
+  "answers": [
+    {
+      "id": "63e3af1943d8",
+      "index": 0,
+      "contractId": "2kIiHFTnkp5taBAnp6yc",
+      "userId": "3tr8KZJ0kWGdLKjxTd4W8iDMKgM3",
+      "text": "Never",
+      "createdTime": 1688075769052,
+      "p": 0.5,
+      "totalLiquidity": 5242.220760194219,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": 0,
+        "week": 0.0023107894711629218,
+        "month": -0.009710384418484708
+      },
+      "volume": 109104.58311095112,
+      "pool": {
+        "YES": 1923.934731991396,
+        "NO": 18840.445329807997
+      },
+      "probability": 0.9073444655575876
+    },
+    {
+      "id": "79eff032456a",
+      "index": 1,
+      "contractId": "2kIiHFTnkp5taBAnp6yc",
+      "userId": "3tr8KZJ0kWGdLKjxTd4W8iDMKgM3",
+      "text": "2023 (NO)",
+      "createdTime": 1688075769052,
+      "p": 0.5,
+      "totalLiquidity": 397.7614321504751,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": 0,
+        "week": -1.5266040216025496e-06,
+        "month": -8.350572254820854e-08
+      },
+      "volume": 0.17588823027585931,
+      "pool": {
+        "YES": 104961.35964586894,
+        "NO": 6.786801700217431
+      },
+      "probability": 6.465582112195713e-05
+    },
+    {
+      "id": "e51df9fe2357",
+      "index": 2,
+      "contractId": "2kIiHFTnkp5taBAnp6yc",
+      "userId": "3tr8KZJ0kWGdLKjxTd4W8iDMKgM3",
+      "text": "2024 (NO)",
+      "createdTime": 1688075769053,
+      "p": 0.5,
+      "totalLiquidity": 1200.2352687300743,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": 0,
+        "week": -1.3121342892925424e-05,
+        "month": -1.1761227000473104e-06
+      },
+      "volume": 4373.349630869243,
+      "pool": {
+        "YES": 89372.05812740937,
+        "NO": 42.21492425775741
+      },
+      "probability": 0.00047212735525304717
+    },
+    {
+      "id": "2d8a0562f085",
+      "index": 3,
+      "contractId": "2kIiHFTnkp5taBAnp6yc",
+      "userId": "3tr8KZJ0kWGdLKjxTd4W8iDMKgM3",
+      "text": "2025 (NO)",
+      "createdTime": 1688075769053,
+      "p": 0.5,
+      "totalLiquidity": 3611.8477810175937,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": 8.673617379884035e-19,
+        "week": -9.201554427765678e-05,
+        "month": -5.020282501183148e-06
+      },
+      "volume": 16609.506399038124,
+      "pool": {
+        "YES": 89980.64410841474,
+        "NO": 302.79164556208997
+      },
+      "probability": 0.0033537895742824842
+    },
+    {
+      "id": "eee3064ce93d",
+      "index": 4,
+      "contractId": "2kIiHFTnkp5taBAnp6yc",
+      "userId": "3tr8KZJ0kWGdLKjxTd4W8iDMKgM3",
+      "text": "2026",
+      "createdTime": 1688075769053,
+      "p": 0.5,
+      "totalLiquidity": 412.6536049333621,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": 0,
+        "week": -0.00021242289548272474,
+        "month": 0.0010799357113850639
+      },
+      "volume": 230.7319570804304,
+      "pool": {
+        "YES": 27864.17394989974,
+        "NO": 63.777230933059805
+      },
+      "probability": 0.002283634432046368
+    },
+    {
+      "id": "ea19f652e129",
+      "index": 5,
+      "contractId": "2kIiHFTnkp5taBAnp6yc",
+      "userId": "3tr8KZJ0kWGdLKjxTd4W8iDMKgM3",
+      "text": "2027",
+      "createdTime": 1688075769053,
+      "p": 0.5,
+      "totalLiquidity": 365.1877180405346,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": 0,
+        "week": -0.0003168720043089006,
+        "month": 0.0005395807024265711
+      },
+      "volume": 4966.676777519433,
+      "pool": {
+        "YES": 18806.65773856229,
+        "NO": 41.152325841434724
+      },
+      "probability": 0.002183400920362396
+    },
+    {
+      "id": "4275508d1f45",
+      "index": 6,
+      "contractId": "2kIiHFTnkp5taBAnp6yc",
+      "userId": "3tr8KZJ0kWGdLKjxTd4W8iDMKgM3",
+      "text": "2028",
+      "createdTime": 1688075769053,
+      "p": 0.5,
+      "totalLiquidity": 329.5662162338222,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": 0,
+        "week": -0.000978713115969563,
+        "month": 0.0005911160591437075
+      },
+      "volume": 196.6889764754266,
+      "pool": {
+        "YES": 14522.280038534587,
+        "NO": 36.73752635111862
+      },
+      "probability": 0.0025233520179084295
+    },
+    {
+      "id": "ecf4108931c4",
+      "index": 7,
+      "contractId": "2kIiHFTnkp5taBAnp6yc",
+      "userId": "3tr8KZJ0kWGdLKjxTd4W8iDMKgM3",
+      "text": "2029",
+      "createdTime": 1688075769053,
+      "p": 0.5,
+      "totalLiquidity": 285.300560244076,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": 0,
+        "week": -0.0002918556445853475,
+        "month": -0.00015858053350148796
+      },
+      "volume": 5081.210071470354,
+      "pool": {
+        "YES": 4035.2022112647596,
+        "NO": 124.88134911532619
+      },
+      "probability": 0.03001895209622097
+    },
+    {
+      "id": "b8b88a2c733a",
+      "index": 8,
+      "contractId": "2kIiHFTnkp5taBAnp6yc",
+      "userId": "3tr8KZJ0kWGdLKjxTd4W8iDMKgM3",
+      "text": "2030s",
+      "createdTime": 1688075769053,
+      "p": 0.5,
+      "totalLiquidity": 289.662240406846,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": 0,
+        "week": -0.0004204614173668325,
+        "month": 0.0072846494359654
+      },
+      "volume": 7385.749342297685,
+      "pool": {
+        "YES": 3315.005351211592,
+        "NO": 175.35191155775615
+      },
+      "probability": 0.05023895789356159
+    },
+    {
+      "id": "9760f586588a",
+      "index": 9,
+      "contractId": "2kIiHFTnkp5taBAnp6yc",
+      "userId": "3tr8KZJ0kWGdLKjxTd4W8iDMKgM3",
+      "text": "2040s or later",
+      "createdTime": 1688075769053,
+      "p": 0.5,
+      "totalLiquidity": 287.34959689920186,
+      "subsidyPool": 0,
+      "isOther": false,
+      "probChanges": {
+        "day": 0,
+        "week": 1.619909774262557e-05,
+        "month": 0.00037996295398923696
+      },
+      "volume": 203.67809589754484,
+      "pool": {
+        "YES": 13392.010687678263,
+        "NO": 20.342036981069256
+      },
+      "probability": 0.0015166643316552005
+    }
+  ],
+  "coverImageUrl": "https://example.com/brookfield-tram.png",
+  "groupSlugs": [
+    "brookfield",
+    "transport",
+    "airport-line",
+    "local-politics",
+    "tram-extension",
+    "politics-default"
+  ]
+}

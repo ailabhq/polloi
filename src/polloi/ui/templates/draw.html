@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% block title %}Draw a Panel{% endblock %}
+{% macro fault(name) %}{% for text in faults.beside.get(name, ()) %}<p class="problem refusal">{{ text }}</p>{% endfor %}{% endmacro %}
+{% macro checked(name, value) %}{% if typed.get(name) == value %} checked{% endif %}{% endmacro %}
+{% block body %}
+<h1>Draw a Panel</h1>
+{% if faults.summary %}
+<div class="summary" role="alert">
+  <p>{{ "This Panel was not saved." if typed.get("do") == "save" else "This Panel was not drawn." }} Fix {{ "this" if faults.summary|length == 1 else "these" }} first:</p>
+  <ul>{% for field, text in faults.summary %}<li><a href="#f-{{ field }}">{{ text }}</a></li>{% endfor %}</ul>
+</div>
+{% endif %}
+<form method="post" action="/panels/new" class="run-form">
+  <fieldset class="field kinds" data-field="source">
+    <legend>{{ labels.source }}</legend>
+    {% set source = typed.get("source", "audience") %}
+    {% for value, label in (("audience", "Audience"), ("records", "Records"), ("experts", "Experts")) %}
+    <label><input type="radio" name="source" value="{{ value }}"{% if value == source %} id="f-source"{% endif %}{{ checked("source", value) }}> {{ label }}</label>
+    {% endfor %}
+    {{ fault("source") }}
+  </fieldset>
+
+  <div class="for-audience">
+    <div class="field" data-field="audience">
+      <span class="label">{{ labels.audience }}</span> <span class="muted">from <a href="/audiences"><code>{{ offer.where }}</code></a></span>
+      {{ fault("audience") }}
+      {% set anchor = namespace(given=false) %}
+      {% if offer.audiences %}
+      <div class="seeds">
+      {% for row in offer.audiences %}{% set audience = row.opened.parsed %}{% set can = audience and not row.uncached %}
+        <div class="seed-row{% if not can %} off{% endif %}">
+          <label><input type="radio" name="audience" value="{{ row.file }}"{% if can and not anchor.given %} id="f-audience"{% set anchor.given = true %}{% endif %}{{ checked("audience", row.file) }}{% if not can %} disabled{% endif %}> <code>{{ row.file }}</code></label>
+          {% if row.opened.problem %}<p class="problem">{% if row.opened.text is not none %}This file doesn't parse, so it cannot be drawn. Fix it on <a href="{{ folder.href(row.file) }}">its page</a>: {% endif %}{{ row.opened.problem }}</p>
+          {% elif audience.dataset %}<p>{{ audience.name or "" }} · general population from {{ audience.dataset.title }} · {{ audience.countries|join(", ") }}</p>
+          {% if row.uncached %}<p class="muted">Not cached yet, so it cannot be drawn. {% if not row.uncached.fetch %}Download it from <a href="{{ row.uncached.get }}" rel="noreferrer">{{ row.uncached.get }}</a>, then cache it{% else %}Cache it{% endif %} with this command in a terminal; polloi ui does not run it:</p>
+          <p><code class="cmd">{{ row.command }}</code></p>{% endif %}
+          {% else %}<p>{{ audience.name or "" }} · top {{ audience.top }} · {{ audience.spreads|length }} attributes</p>{% endif %}
+        </div>
+      {% endfor %}
+      </div>
+      {% endif %}
+      {% if not anchor.given %}<p class="muted" id="f-audience" tabindex="-1">No Audience file here can be drawn. <a href="/audiences/new">Write one</a>, or draft one from a sentence on <a href="/audiences">Audiences</a>.</p>{% endif %}
+    </div>
+    <div class="field" data-field="audience_size">
+      <label for="f-audience_size">{{ labels.size }}</label> <span class="muted">Personas to draw, 1 to 2,000.</span>
+      <input type="number" name="audience_size" id="f-audience_size" value="{{ typed.get('audience_size', '') }}">
+      {{ fault("audience_size") }}
+    </div>
+  </div>
+
+  <div class="for-records">
+    <div class="field" data-field="records">
+      <label for="f-records">{{ labels.records }}</label> <span class="muted">The full path of a CSV with one row per person, a transcript, or a folder of .txt or .md transcripts. polloi copies what it draws, so the file is not needed again.</span>
+      <input name="records" id="f-records" value="{{ typed.get('records', '') }}" placeholder="~/surveys/answers.csv" autocomplete="off" spellcheck="false">
+      {{ fault("records") }}
+    </div>
+  </div>
+
+  <div class="for-experts">
+    <div class="field" data-field="experts">
+      <label for="f-experts">{{ labels.experts }}</label> <span class="muted">One distilled skill folder per line, each with OPINIONS.md and VOICE.md.</span>
+      <textarea name="experts" id="f-experts" rows="4" spellcheck="false">{{ typed.get("experts", "") }}</textarea>
+      {{ fault("experts") }}
+    </div>
+  </div>
+
+  <div class="for-items">
+    <div class="field" data-field="size">
+      <label for="f-size">{{ labels.size }}</label> <span class="muted">Left empty, every item becomes a Persona, up to 2,000.</span>
+      <input type="number" name="size" id="f-size" value="{{ typed.get('size', '') }}">
+      {{ fault("size") }}
+    </div>
+  </div>
+
+  <div class="pair">
+    <div class="field" data-field="seed">
+      <label for="f-seed">{{ labels.seed }}</label> <span class="muted">Left empty, a new random seed, shown in the preview.</span>
+      <input type="number" name="seed" id="f-seed" value="{{ typed.get('seed', '') }}">
+      {{ fault("seed") }}
+    </div>
+    <div class="field" data-field="name">
+      <label for="f-name">{{ labels.name }}</label> <span class="muted">Left empty, named after the source.</span>
+      <input name="name" id="f-name" value="{{ typed.get('name', '') }}" autocomplete="off" spellcheck="false">
+      {{ fault("name") }}
+    </div>
+  </div>
+
+  <p class="actions"><button type="submit" name="do" value="draw">Draw</button> <span class="muted">Next, a preview. Drawing calls no model and costs nothing.</span></p>
+</form>
+{% endblock %}

@@ -1,0 +1,41 @@
+[project]
+name = "polloi"
+version = "0.1.0"
+description = "Put an idea or question to a simulated Panel of Personas through Polls and Simulations."
+requires-python = ">=3.12"
+license = "Apache-2.0 AND BSD-3-Clause AND 0BSD AND ISC AND MIT AND Unlicense AND CC-BY-SA-4.0 AND CC0-1.0"
+license-files = ["LICENSE", "NOTICE", "LICENSES/*.txt"]
+dependencies = [
+    "anthropic>=2.9",
+    "httpx2>=2.16",
+    "jinja2>=3.1",
+    "markdown-it-py>=4",
+    "openai>=3.52",
+    "python-multipart>=0.0.20",
+    "pyyaml>=6",
+    "starlette>=1.10",
+    "uvicorn>=0.30",
+]
+
+[project.scripts]
+polloi = "polloi.cli:main"
+
+[dependency-groups]
+dev = ["pyright>=1.1.400", "pytest>=8", "ruff>=0.12"]
+
+[build-system]
+requires = ["uv_build>=0.11.0,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.pyright]
+include = ["src", "tests"]
+typeCheckingMode = "strict"
+reportMissingTypeStubs = false
+reportPrivateUsage = false

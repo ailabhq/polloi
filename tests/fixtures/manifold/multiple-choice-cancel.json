@@ -1,0 +1,162 @@
+{
+  "id": "est9w902ii",
+  "creatorId": "m6Wb09GFQp1Q7DnglHvvnPTHpjWK",
+  "creator": "forecaster-iris",
+  "createdTime": 1721990866152,
+  "closeTime": 1727074740000,
+  "question": "Who painted over the Brookfield station mural?",
+  "slug": "who-painted-over-the-brookfield-sta",
+  "url": "https://manifold.markets/forecaster-iris/who-painted-over-the-brookfield-sta",
+  "totalLiquidity": 10000,
+  "outcomeType": "MULTIPLE_CHOICE",
+  "mechanism": "cpmm-multi-1",
+  "volume": 42761.25634231207,
+  "volume24Hours": 0,
+  "isResolved": true,
+  "resolution": "CANCEL",
+  "resolutionTime": 1761634985471,
+  "resolverId": "0cStd3nJuM7mmUgkpILUKAUGXGzq",
+  "uniqueBettorCount": 222,
+  "lastUpdatedTime": 1761635038240,
+  "lastBetTime": 1726781288852,
+  "lastCommentTime": 1761635038215,
+  "token": "MANA",
+  "shouldAnswersSumToOne": true,
+  "addAnswersMode": "ONLY_CREATOR",
+  "answers": [
+    {
+      "id": "4cko65fsxu",
+      "index": 0,
+      "contractId": "est9w902ii",
+      "userId": "m6Wb09GFQp1Q7DnglHvvnPTHpjWK",
+      "text": "A rival artist",
+      "createdTime": 1721990866152,
+      "p": 0.5,
+      "totalLiquidity": 353.5533905932738,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1761634985471,
+      "resolutionProbability": 0.07310881410429186,
+      "resolverId": "0cStd3nJuM7mmUgkpILUKAUGXGzq",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 9020.929365099513,
+        "NO": 711.5284491174508
+      },
+      "probability": 0.07310881410429186
+    },
+    {
+      "id": "bbjoyc4097",
+      "index": 1,
+      "contractId": "est9w902ii",
+      "userId": "m6Wb09GFQp1Q7DnglHvvnPTHpjWK",
+      "text": "The rail company",
+      "createdTime": 1721990866152,
+      "p": 0.5,
+      "totalLiquidity": 353.5533905932738,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1761634985471,
+      "resolutionProbability": 0.007480539825477553,
+      "resolverId": "0cStd3nJuM7mmUgkpILUKAUGXGzq",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 8163.344517371777,
+        "NO": 61.52647501798671
+      },
+      "probability": 0.007480539825477553
+    },
+    {
+      "id": "hl2rvotylu",
+      "index": 2,
+      "contractId": "est9w902ii",
+      "userId": "m6Wb09GFQp1Q7DnglHvvnPTHpjWK",
+      "text": "Brookfield art students",
+      "createdTime": 1721997133330,
+      "p": 0.5,
+      "totalLiquidity": 100,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1761634985471,
+      "resolutionProbability": 0.8179055487537488,
+      "resolverId": "0cStd3nJuM7mmUgkpILUKAUGXGzq",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 1554.9315180871351,
+        "NO": 6984.216750546042
+      },
+      "probability": 0.8179055487537488
+    },
+    {
+      "id": "ugra2aqrdn",
+      "index": 3,
+      "contractId": "est9w902ii",
+      "userId": "m6Wb09GFQp1Q7DnglHvvnPTHpjWK",
+      "text": "A neighbour who disliked it",
+      "createdTime": 1722001668288,
+      "p": 0.5,
+      "totalLiquidity": 100,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1761634985471,
+      "resolutionProbability": 0.01512680041653882,
+      "resolverId": "0cStd3nJuM7mmUgkpILUKAUGXGzq",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 7239.940069897953,
+        "NO": 111.19921682442698
+      },
+      "probability": 0.01512680041653882
+    },
+    {
+      "id": "rhorrjygpn",
+      "index": 4,
+      "contractId": "est9w902ii",
+      "userId": "m6Wb09GFQp1Q7DnglHvvnPTHpjWK",
+      "text": "Other",
+      "createdTime": 1721990866152,
+      "p": 0.5,
+      "totalLiquidity": 277.29788890816434,
+      "subsidyPool": 0,
+      "isOther": true,
+      "resolutionTime": 1761634985471,
+      "resolutionProbability": 0.08637888865714693,
+      "resolverId": "0cStd3nJuM7mmUgkpILUKAUGXGzq",
+      "probChanges": {
+        "day": 0,
+        "week": 0,
+        "month": 0
+      },
+      "volume": 0,
+      "pool": {
+        "YES": 5387.364761055881,
+        "NO": 509.35182547029626
+      },
+      "probability": 0.08637888865714693
+    }
+  ],
+  "groupSlugs": [
+    "brookfield-arts",
+    "street-art"
+  ]
+}

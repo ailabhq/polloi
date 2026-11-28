@@ -1,0 +1,3229 @@
+dataset	column	code	label
+ess11	region	AL	Albania
+ess11	region	AL0	Shqipëria
+ess11	region	AL01	Veri
+ess11	region	AL011	Dibër
+ess11	region	AL012	Durrës
+ess11	region	AL013	Kukës
+ess11	region	AL014	Lezhë
+ess11	region	AL015	Shkodër
+ess11	region	AL02	Qender
+ess11	region	AL021	Elbasan
+ess11	region	AL022	Tiranë
+ess11	region	AL03	Jug
+ess11	region	AL031	Berat
+ess11	region	AL032	Fier
+ess11	region	AL033	Gjirokastër
+ess11	region	AL034	Korcë
+ess11	region	AL035	Vlorë
+ess11	region	ALZ	Extra-Regio NUTS 1
+ess11	region	ALZZ	Extra-Regio NUTS 2
+ess11	region	ALZZZ	Extra-Regio NUTS 3
+ess11	region	AT	Austria
+ess11	region	AT1	Ostösterreich
+ess11	region	AT11	Burgenland
+ess11	region	AT111	Mittelburgenland
+ess11	region	AT112	Nordburgenland
+ess11	region	AT113	Südburgenland
+ess11	region	AT12	Niederösterreich
+ess11	region	AT121	Mostviertel-Eisenwurzen
+ess11	region	AT122	Niederösterreich-Süd
+ess11	region	AT123	Sankt Pölten
+ess11	region	AT124	Waldviertel
+ess11	region	AT125	Weinviertel
+ess11	region	AT126	Wiener Umland/Nordteil
+ess11	region	AT127	Wiener Umland/Südteil
+ess11	region	AT13	Wien
+ess11	region	AT130	Wien
+ess11	region	AT2	Südösterreich
+ess11	region	AT21	Kärnten
+ess11	region	AT211	Klagenfurt-Villach
+ess11	region	AT212	Oberkärnten
+ess11	region	AT213	Unterkärnten
+ess11	region	AT22	Steiermark
+ess11	region	AT221	Graz
+ess11	region	AT222	Liezen
+ess11	region	AT223	Östliche Obersteiermark
+ess11	region	AT224	Oststeiermark
+ess11	region	AT225	West- und Südsteiermark
+ess11	region	AT226	Westliche Obersteiermark
+ess11	region	AT3	Westösterreich
+ess11	region	AT31	Oberösterreich
+ess11	region	AT311	Innviertel
+ess11	region	AT312	Linz-Wels
+ess11	region	AT313	Mühlviertel
+ess11	region	AT314	Steyr-Kirchdorf
+ess11	region	AT315	Traunviertel
+ess11	region	AT32	Salzburg
+ess11	region	AT321	Lungau
+ess11	region	AT322	Pinzgau-Pongau
+ess11	region	AT323	Salzburg und Umgebung
+ess11	region	AT33	Tirol
+ess11	region	AT331	Außerfern
+ess11	region	AT332	Innsbruck
+ess11	region	AT333	Osttirol
+ess11	region	AT334	Tiroler Oberland
+ess11	region	AT335	Tiroler Unterland
+ess11	region	AT34	Vorarlberg
+ess11	region	AT341	Bludenz-Bregenzer Wald
+ess11	region	AT342	Rheintal-Bodenseegebiet
+ess11	region	ATZ	Extra-Regio NUTS 1
+ess11	region	ATZZ	Extra-Regio NUTS 2
+ess11	region	ATZZZ	Extra-Regio NUTS 3
+ess11	region	BE	Belgium
+ess11	region	BE1	Région de Bruxelles-Capitale/Brussels Hoofdstedelijk Gewest
+ess11	region	BE10	Région de Bruxelles-Capitale/ Brussels Hoofdstedelijk Gewest
+ess11	region	BE100	Arr. de Bruxelles-Capitale/Arr. Brussel-Hoofdstad
+ess11	region	BE2	Vlaams Gewest
+ess11	region	BE21	Prov. Antwerpen
+ess11	region	BE211	Arr. Antwerpen
+ess11	region	BE212	Arr. Mechelen
+ess11	region	BE213	Arr. Turnhout
+ess11	region	BE22	Prov. Limburg (BE)
+ess11	region	BE223	Arr. Tongeren
+ess11	region	BE224	Arr. Hasselt
+ess11	region	BE225	Arr. Maaseik
+ess11	region	BE23	Prov. Oost-Vlaanderen
+ess11	region	BE231	Arr. Aalst
+ess11	region	BE232	Arr. Dendermonde
+ess11	region	BE233	Arr. Eeklo
+ess11	region	BE234	Arr. Gent
+ess11	region	BE235	Arr. Oudenaarde
+ess11	region	BE236	Arr. Sint-Niklaas
+ess11	region	BE24	Prov. Vlaams-Brabant
+ess11	region	BE241	Arr. Halle-Vilvoorde
+ess11	region	BE242	Arr. Leuven
+ess11	region	BE25	Prov. West-Vlaanderen
+ess11	region	BE251	Arr. Brugge
+ess11	region	BE252	Arr. Diksmuide
+ess11	region	BE253	Arr. Ieper
+ess11	region	BE254	Arr. Kortrijk
+ess11	region	BE255	Arr. Oostende
+ess11	region	BE256	Arr. Roeselare
+ess11	region	BE257	Arr. Tielt
+ess11	region	BE258	Arr. Veurne
+ess11	region	BE3	Région wallonne
+ess11	region	BE31	Prov. Brabant Wallon
+ess11	region	BE310	Arr. Nivelles
+ess11	region	BE32	Prov. Hainaut
+ess11	region	BE323	Arr. Mons
+ess11	region	BE328	Arr. Tournai-Mouscron
+ess11	region	BE329	Arr. La Louvière
+ess11	region	BE32A	Arr. Ath
+ess11	region	BE32B	Arr. Charleroi
+ess11	region	BE32C	Arr. Soignies
+ess11	region	BE32D	Arr. Thuin
+ess11	region	BE33	Prov. Liège
+ess11	region	BE331	Arr. Huy
+ess11	region	BE332	Arr. Liège
+ess11	region	BE334	Arr. Waremme
+ess11	region	BE335	Arr. Verviers — communes francophones
+ess11	region	BE336	Bezirk Verviers — Deutschsprachige Gemeinschaft
+ess11	region	BE342	Arr. Bastogne
+ess11	region	BE343	Arr. Marche-en-Famenne
+ess11	region	BE344	Arr. Neufchâteau
+ess11	region	BE345	Arr. Virton
+ess11	region	BE34	Prov. Luxembourg (BE)
+ess11	region	BE341	Arr. Arlon
+ess11	region	BE35	Prov. Namur
+ess11	region	BE351	Arr. Dinant
+ess11	region	BE352	Arr. Namur
+ess11	region	BE353	Arr. Philippeville
+ess11	region	BEZ	Extra-Regio NUTS 1
+ess11	region	BEZZ	Extra-Regio NUTS 2
+ess11	region	BEZZZ	Extra-Regio NUTS 3
+ess11	region	BG	Bulgaria
+ess11	region	BG3	Северна и Югоизточна България
+ess11	region	BG31	Северозападен
+ess11	region	BG311	Видин
+ess11	region	BG312	Монтана
+ess11	region	BG313	Враца
+ess11	region	BG314	Плевен
+ess11	region	BG315	Ловеч
+ess11	region	BG32	Северен централен
+ess11	region	BG321	Велико Търново
+ess11	region	BG322	Габрово
+ess11	region	BG323	Русе
+ess11	region	BG324	Разград
+ess11	region	BG325	Силистра
+ess11	region	BG33	Североизточен
+ess11	region	BG331	Варна
+ess11	region	BG332	Добрич
+ess11	region	BG333	Шумен
+ess11	region	BG334	Търговище
+ess11	region	BG34	Югоизточен
+ess11	region	BG341	Бургас
+ess11	region	BG342	Сливен
+ess11	region	BG343	Ямбол
+ess11	region	BG344	Стара Загора
+ess11	region	BG4	Югозападна и Южна централна България
+ess11	region	BG41	Югозападен
+ess11	region	BG411	София (столица)
+ess11	region	BG412	София
+ess11	region	BG413	Благоевград
+ess11	region	BG414	Перник
+ess11	region	BG415	Кюстендил
+ess11	region	BG42	Южен централен
+ess11	region	BG421	Пловдив
+ess11	region	BG422	Хасково
+ess11	region	BG423	Пазарджик
+ess11	region	BG424	Смолян
+ess11	region	BG425	Кърджали
+ess11	region	BGZ	Extra-Regio NUTS 1
+ess11	region	BGZZ	Extra-Regio NUTS 2
+ess11	region	BGZZZ	Extra-Regio NUTS 3
+ess11	region	CH	Switzerland
+ess11	region	CH0	Schweiz/Suisse/Svizzera
+ess11	region	CH01	Région lémanique
+ess11	region	CH011	Vaud
+ess11	region	CH012	Valais / Wallis
+ess11	region	CH013	Genève
+ess11	region	CH02	Espace Mittelland
+ess11	region	CH021	Bern / Berne
+ess11	region	CH022	Fribourg / Freiburg
+ess11	region	CH023	Solothurn
+ess11	region	CH024	Neuchâtel
+ess11	region	CH025	Jura
+ess11	region	CH03	Nordwestschweiz
+ess11	region	CH031	Basel-Stadt
+ess11	region	CH032	Basel-Landschaft
+ess11	region	CH033	Aargau
+ess11	region	CH04	Zürich
+ess11	region	CH040	Zürich
+ess11	region	CH05	Ostschweiz
+ess11	region	CH051	Glarus
+ess11	region	CH052	Schaffhausen
+ess11	region	CH053	Appenzell Ausserrhoden
+ess11	region	CH054	Appenzell Innerrhoden
+ess11	region	CH055	St. Gallen
+ess11	region	CH056	Graubünden / Grigioni / Grischun
+ess11	region	CH057	Thurgau
+ess11	region	CH06	Zentralschweiz
+ess11	region	CH061	Luzern
+ess11	region	CH062	Uri
+ess11	region	CH063	Schwyz
+ess11	region	CH064	Obwalden
+ess11	region	CH065	Nidwalden
+ess11	region	CH066	Zug
+ess11	region	CH07	Ticino
+ess11	region	CH070	Ticino
+ess11	region	CHZ	Extra-Regio NUTS 1
+ess11	region	CHZZ	Extra-Regio NUTS 2
+ess11	region	CHZZZ	Extra-Regio NUTS 3
+ess11	region	CY	Cyprus
+ess11	region	CY0	Κύπρος
+ess11	region	CY00	Κύπρος
+ess11	region	CY000	Κύπρος
+ess11	region	CYZ	Extra-Regio NUTS 1
+ess11	region	CYZZ	Extra-Regio NUTS 2
+ess11	region	CYZZZ	Extra-Regio NUTS 3
+ess11	region	CZ	Czechia
+ess11	region	CZ0	Česko
+ess11	region	CZ01	Praha
+ess11	region	CZ010	Hlavní město Praha
+ess11	region	CZ02	Střední Čechy
+ess11	region	CZ020	Středočeský kraj
+ess11	region	CZ03	Jihozápad
+ess11	region	CZ031	Jihočeský kraj
+ess11	region	CZ032	Plzeňský kraj
+ess11	region	CZ04	Severozápad
+ess11	region	CZ041	Karlovarský kraj
+ess11	region	CZ042	Ústecký kraj
+ess11	region	CZ05	Severovýchod
+ess11	region	CZ051	Liberecký kraj
+ess11	region	CZ052	Královéhradecký kraj
+ess11	region	CZ053	Pardubický kraj
+ess11	region	CZ06	Jihovýchod
+ess11	region	CZ063	Kraj Vysočina
+ess11	region	CZ064	Jihomoravský kraj
+ess11	region	CZ07	Střední Morava
+ess11	region	CZ071	Olomoucký kraj
+ess11	region	CZ072	Zlínský kraj
+ess11	region	CZ08	Moravskoslezsko
+ess11	region	CZ080	Moravskoslezský kraj
+ess11	region	CZZ	Extra-Regio NUTS 1
+ess11	region	CZZZ	Extra-Regio NUTS 2
+ess11	region	CZZZZ	Extra-Regio NUTS 3
+ess11	region	DE	Germany
+ess11	region	DE1	Baden-Württemberg
+ess11	region	DE11	Stuttgart
+ess11	region	DE111	Stuttgart, Stadtkreis
+ess11	region	DE112	Böblingen
+ess11	region	DE113	Esslingen
+ess11	region	DE114	Göppingen
+ess11	region	DE115	Ludwigsburg
+ess11	region	DE116	Rems-Murr-Kreis
+ess11	region	DE117	Heilbronn, Stadtkreis
+ess11	region	DE118	Heilbronn, Landkreis
+ess11	region	DE119	Hohenlohekreis
+ess11	region	DE11A	Schwäbisch Hall
+ess11	region	DE11B	Main-Tauber-Kreis
+ess11	region	DE11C	Heidenheim
+ess11	region	DE11D	Ostalbkreis
+ess11	region	DE12	Karlsruhe
+ess11	region	DE121	Baden-Baden, Stadtkreis
+ess11	region	DE122	Karlsruhe, Stadtkreis
+ess11	region	DE123	Karlsruhe, Landkreis
+ess11	region	DE124	Rastatt
+ess11	region	DE125	Heidelberg, Stadtkreis
+ess11	region	DE126	Mannheim, Stadtkreis
+ess11	region	DE127	Neckar-Odenwald-Kreis
+ess11	region	DE128	Rhein-Neckar-Kreis
+ess11	region	DE129	Pforzheim, Stadtkreis
+ess11	region	DE12A	Calw
+ess11	region	DE12B	Enzkreis
+ess11	region	DE12C	Freudenstadt
+ess11	region	DE13	Freiburg
+ess11	region	DE131	Freiburg im Breisgau, Stadtkreis
+ess11	region	DE132	Breisgau-Hochschwarzwald
+ess11	region	DE133	Emmendingen
+ess11	region	DE134	Ortenaukreis
+ess11	region	DE135	Rottweil
+ess11	region	DE136	Schwarzwald-Baar-Kreis
+ess11	region	DE137	Tuttlingen
+ess11	region	DE138	Konstanz
+ess11	region	DE139	Lörrach
+ess11	region	DE13A	Waldshut
+ess11	region	DE14	Tübingen
+ess11	region	DE141	Reutlingen
+ess11	region	DE142	Tübingen, Landkreis
+ess11	region	DE143	Zollernalbkreis
+ess11	region	DE144	Ulm, Stadtkreis
+ess11	region	DE145	Alb-Donau-Kreis
+ess11	region	DE146	Biberach
+ess11	region	DE147	Bodenseekreis
+ess11	region	DE148	Ravensburg
+ess11	region	DE149	Sigmaringen
+ess11	region	DE2	Bayern
+ess11	region	DE21	Oberbayern
+ess11	region	DE211	Ingolstadt, Kreisfreie Stadt
+ess11	region	DE212	München, Kreisfreie Stadt
+ess11	region	DE213	Rosenheim, Kreisfreie Stadt
+ess11	region	DE214	Altötting
+ess11	region	DE215	Berchtesgadener Land
+ess11	region	DE216	Bad Tölz-Wolfratshausen
+ess11	region	DE217	Dachau
+ess11	region	DE218	Ebersberg
+ess11	region	DE219	Eichstätt
+ess11	region	DE21A	Erding
+ess11	region	DE21B	Freising
+ess11	region	DE21C	Fürstenfeldbruck
+ess11	region	DE21D	Garmisch-Partenkirchen
+ess11	region	DE21E	Landsberg am Lech
+ess11	region	DE21F	Miesbach
+ess11	region	DE21G	Mühldorf a. Inn
+ess11	region	DE21H	München, Landkreis
+ess11	region	DE21I	Neuburg-Schrobenhausen
+ess11	region	DE21J	Pfaffenhofen a. d. Ilm
+ess11	region	DE21K	Rosenheim, Landkreis
+ess11	region	DE21L	Starnberg
+ess11	region	DE21M	Traunstein
+ess11	region	DE21N	Weilheim-Schongau
+ess11	region	DE22	Niederbayern
+ess11	region	DE221	Landshut, Kreisfreie Stadt
+ess11	region	DE222	Passau, Kreisfreie Stadt
+ess11	region	DE223	Straubing, Kreisfreie Stadt
+ess11	region	DE224	Deggendorf
+ess11	region	DE225	Freyung-Grafenau
+ess11	region	DE226	Kelheim
+ess11	region	DE227	Landshut, Landkreis
+ess11	region	DE228	Passau, Landkreis
+ess11	region	DE229	Regen
+ess11	region	DE22A	Rottal-Inn
+ess11	region	DE22B	Straubing-Bogen
+ess11	region	DE22C	Dingolfing-Landau
+ess11	region	DE23	Oberpfalz
+ess11	region	DE231	Amberg, Kreisfreie Stadt
+ess11	region	DE232	Regensburg, Kreisfreie Stadt
+ess11	region	DE233	Weiden i. d. Opf, Kreisfreie Stadt
+ess11	region	DE234	Amberg-Sulzbach
+ess11	region	DE235	Cham
+ess11	region	DE236	Neumarkt i. d. OPf.
+ess11	region	DE237	Neustadt a. d. Waldnaab
+ess11	region	DE238	Regensburg, Landkreis
+ess11	region	DE239	Schwandorf
+ess11	region	DE23A	Tirschenreuth
+ess11	region	DE24	Oberfranken
+ess11	region	DE241	Bamberg, Kreisfreie Stadt
+ess11	region	DE242	Bayreuth, Kreisfreie Stadt
+ess11	region	DE243	Coburg, Kreisfreie Stadt
+ess11	region	DE244	Hof, Kreisfreie Stadt
+ess11	region	DE245	Bamberg, Landkreis
+ess11	region	DE246	Bayreuth, Landkreis
+ess11	region	DE247	Coburg, Landkreis
+ess11	region	DE248	Forchheim
+ess11	region	DE249	Hof, Landkreis
+ess11	region	DE24A	Kronach
+ess11	region	DE24B	Kulmbach
+ess11	region	DE24C	Lichtenfels
+ess11	region	DE24D	Wunsiedel i. Fichtelgebirge
+ess11	region	DE25	Mittelfranken
+ess11	region	DE251	Ansbach, Kreisfreie Stadt
+ess11	region	DE252	Erlangen, Kreisfreie Stadt
+ess11	region	DE253	Fürth, Kreisfreie Stadt
+ess11	region	DE254	Nürnberg, Kreisfreie Stadt
+ess11	region	DE255	Schwabach, Kreisfreie Stadt
+ess11	region	DE256	Ansbach, Landkreis
+ess11	region	DE257	Erlangen-Höchstadt
+ess11	region	DE258	Fürth, Landkreis
+ess11	region	DE259	Nürnberger Land
+ess11	region	DE25A	Neustadt a. d. Aisch-Bad Windsheim
+ess11	region	DE25B	Roth
+ess11	region	DE25C	Weißenburg-Gunzenhausen
+ess11	region	DE26	Unterfranken
+ess11	region	DE261	Aschaffenburg, Kreisfreie Stadt
+ess11	region	DE262	Schweinfurt, Kreisfreie Stadt
+ess11	region	DE263	Würzburg, Kreisfreie Stadt
+ess11	region	DE264	Aschaffenburg, Landkreis
+ess11	region	DE265	Bad Kissingen
+ess11	region	DE266	Rhön-Grabfeld
+ess11	region	DE267	Haßberge
+ess11	region	DE268	Kitzingen
+ess11	region	DE269	Miltenberg
+ess11	region	DE26A	Main-Spessart
+ess11	region	DE26B	Schweinfurt, Landkreis
+ess11	region	DE26C	Würzburg, Landkreis
+ess11	region	DE27	Schwaben
+ess11	region	DE271	Augsburg, Kreisfreie Stadt
+ess11	region	DE272	Kaufbeuren, Kreisfreie Stadt
+ess11	region	DE273	Kempten (Allgäu), Kreisfreie Stadt
+ess11	region	DE274	Memmingen, Kreisfreie Stadt
+ess11	region	DE275	Aichach-Friedberg
+ess11	region	DE276	Augsburg, Landkreis
+ess11	region	DE277	Dillingen a.d. Donau
+ess11	region	DE278	Günzburg
+ess11	region	DE279	Neu-Ulm
+ess11	region	DE27A	Lindau (Bodensee)
+ess11	region	DE27B	Ostallgäu
+ess11	region	DE27C	Unterallgäu
+ess11	region	DE27D	Donau-Ries
+ess11	region	DE27E	Oberallgäu
+ess11	region	DE3	Berlin
+ess11	region	DE30	Berlin
+ess11	region	DE300	Berlin
+ess11	region	DE4	Brandenburg
+ess11	region	DE40	Brandenburg
+ess11	region	DE401	Brandenburg an der Havel, Kreisfreie Stadt
+ess11	region	DE402	Cottbus, Kreisfreie Stadt
+ess11	region	DE403	Frankfurt (Oder), Kreisfreie Stadt
+ess11	region	DE404	Potsdam, Kreisfreie Stadt
+ess11	region	DE405	Barnim
+ess11	region	DE406	Dahme-Spreewald
+ess11	region	DE407	Elbe-Elster
+ess11	region	DE408	Havelland
+ess11	region	DE409	Märkisch-Oderland
+ess11	region	DE40A	Oberhavel
+ess11	region	DE40B	Oberspreewald-Lausitz
+ess11	region	DE40C	Oder-Spree
+ess11	region	DE40D	Ostprignitz-Ruppin
+ess11	region	DE40E	Potsdam-Mittelmark
+ess11	region	DE40F	Prignitz
+ess11	region	DE40G	Spree-Neiße
+ess11	region	DE40H	Teltow-Fläming
+ess11	region	DE40I	Uckermark
+ess11	region	DE5	Bremen
+ess11	region	DE50	Bremen
+ess11	region	DE501	Bremen, Kreisfreie Stadt
+ess11	region	DE502	Bremerhaven, Kreisfreie Stadt
+ess11	region	DE6	Hamburg
+ess11	region	DE60	Hamburg
+ess11	region	DE600	Hamburg
+ess11	region	DE7	Hessen
+ess11	region	DE71	Darmstadt
+ess11	region	DE711	Darmstadt, Kreisfreie Stadt
+ess11	region	DE712	Frankfurt am Main, Kreisfreie Stadt
+ess11	region	DE713	Offenbach am Main, Kreisfreie Stadt
+ess11	region	DE714	Wiesbaden, Kreisfreie Stadt
+ess11	region	DE715	Bergstraße
+ess11	region	DE716	Darmstadt-Dieburg
+ess11	region	DE717	Groß-Gerau
+ess11	region	DE718	Hochtaunuskreis
+ess11	region	DE719	Main-Kinzig-Kreis
+ess11	region	DE71A	Main-Taunus-Kreis
+ess11	region	DE71B	Odenwaldkreis
+ess11	region	DE71C	Offenbach, Landkreis
+ess11	region	DE71D	Rheingau-Taunus-Kreis
+ess11	region	DE71E	Wetteraukreis
+ess11	region	DE72	Gießen
+ess11	region	DE721	Gießen, Landkreis
+ess11	region	DE722	Lahn-Dill-Kreis
+ess11	region	DE723	Limburg-Weilburg
+ess11	region	DE724	Marburg-Biedenkopf
+ess11	region	DE725	Vogelsbergkreis
+ess11	region	DE73	Kassel
+ess11	region	DE731	Kassel, Kreisfreie Stadt
+ess11	region	DE732	Fulda
+ess11	region	DE733	Hersfeld-Rotenburg
+ess11	region	DE734	Kassel, Landkreis
+ess11	region	DE735	Schwalm-Eder-Kreis
+ess11	region	DE736	Waldeck-Frankenberg
+ess11	region	DE737	Werra-Meißner-Kreis
+ess11	region	DE8	Mecklenburg-Vorpommern
+ess11	region	DE80	Mecklenburg-Vorpommern
+ess11	region	DE803	Rostock, Kreisfreie Stadt
+ess11	region	DE804	Schwerin, Kreisfreie Stadt
+ess11	region	DE80J	Mecklenburgische Seenplatte
+ess11	region	DE80K	Landkreis Rostock
+ess11	region	DE80L	Vorpommern-Rügen
+ess11	region	DE80M	Nordwestmecklenburg
+ess11	region	DE80N	Vorpommern-Greifswald
+ess11	region	DE80O	Ludwigslust-Parchim
+ess11	region	DE9	Niedersachsen
+ess11	region	DE91	Braunschweig
+ess11	region	DE911	Braunschweig, Kreisfreie Stadt
+ess11	region	DE912	Salzgitter, Kreisfreie Stadt
+ess11	region	DE913	Wolfsburg, Kreisfreie Stadt
+ess11	region	DE914	Gifhorn
+ess11	region	DE916	Goslar
+ess11	region	DE917	Helmstedt
+ess11	region	DE918	Northeim
+ess11	region	DE91A	Peine
+ess11	region	DE91B	Wolfenbüttel
+ess11	region	DE91C	Göttingen
+ess11	region	DE92	Hannover
+ess11	region	DE922	Diepholz
+ess11	region	DE923	Hameln-Pyrmont
+ess11	region	DE925	Hildesheim
+ess11	region	DE926	Holzminden
+ess11	region	DE927	Nienburg (Weser)
+ess11	region	DE928	Schaumburg
+ess11	region	DE929	Region Hannover
+ess11	region	DE93	Lüneburg
+ess11	region	DE931	Celle
+ess11	region	DE932	Cuxhaven
+ess11	region	DE933	Harburg
+ess11	region	DE934	Lüchow-Dannenberg
+ess11	region	DE935	Lüneburg, Landkreis
+ess11	region	DE936	Osterholz
+ess11	region	DE937	Rotenburg (Wümme)
+ess11	region	DE938	Heidekreis
+ess11	region	DE939	Stade
+ess11	region	DE93A	Uelzen
+ess11	region	DE93B	Verden
+ess11	region	DE94	Weser-Ems
+ess11	region	DE941	Delmenhorst, Kreisfreie Stadt
+ess11	region	DE942	Emden, Kreisfreie Stadt
+ess11	region	DE943	Oldenburg (Oldenburg), Kreisfreie Stadt
+ess11	region	DE944	Osnabrück, Kreisfreie Stadt
+ess11	region	DE945	Wilhelmshaven, Kreisfreie Stadt
+ess11	region	DE946	Ammerland
+ess11	region	DE947	Aurich
+ess11	region	DE948	Cloppenburg
+ess11	region	DE949	Emsland
+ess11	region	DE94A	Friesland (DE)
+ess11	region	DE94B	Grafschaft Bentheim
+ess11	region	DE94C	Leer
+ess11	region	DE94D	Oldenburg, Landkreis
+ess11	region	DE94E	Osnabrück, Landkreis
+ess11	region	DE94F	Vechta
+ess11	region	DE94G	Wesermarsch
+ess11	region	DE94H	Wittmund
+ess11	region	DEA	Nordrhein-Westfalen
+ess11	region	DEA1	Düsseldorf
+ess11	region	DEA11	Düsseldorf, Kreisfreie Stadt
+ess11	region	DEA12	Duisburg, Kreisfreie Stadt
+ess11	region	DEA13	Essen, Kreisfreie Stadt
+ess11	region	DEA14	Krefeld, Kreisfreie Stadt
+ess11	region	DEA15	Mönchengladbach, Kreisfreie Stadt
+ess11	region	DEA16	Mülheim an der Ruhr, Kreisfreie Stadt
+ess11	region	DEA17	Oberhausen, Kreisfreie Stadt
+ess11	region	DEA18	Remscheid, Kreisfreie Stadt
+ess11	region	DEA19	Solingen, Kreisfreie Stadt
+ess11	region	DEA1A	Wuppertal, Kreisfreie Stadt
+ess11	region	DEA1B	Kleve
+ess11	region	DEA1C	Mettmann
+ess11	region	DEA1D	Rhein-Kreis Neuss
+ess11	region	DEA1E	Viersen
+ess11	region	DEA1F	Wesel
+ess11	region	DEA2	Köln
+ess11	region	DEA22	Bonn, Kreisfreie Stadt
+ess11	region	DEA23	Köln, Kreisfreie Stadt
+ess11	region	DEA24	Leverkusen, Kreisfreie Stadt
+ess11	region	DEA26	Düren
+ess11	region	DEA27	Rhein-Erft-Kreis
+ess11	region	DEA28	Euskirchen
+ess11	region	DEA29	Heinsberg
+ess11	region	DEA2A	Oberbergischer Kreis
+ess11	region	DEA2B	Rheinisch-Bergischer Kreis
+ess11	region	DEA2C	Rhein-Sieg-Kreis
+ess11	region	DEA2D	Städteregion Aachen
+ess11	region	DEA3	Münster
+ess11	region	DEA31	Bottrop, Kreisfreie Stadt
+ess11	region	DEA32	Gelsenkirchen, Kreisfreie Stadt
+ess11	region	DEA33	Münster, Kreisfreie Stadt
+ess11	region	DEA34	Borken
+ess11	region	DEA35	Coesfeld
+ess11	region	DEA36	Recklinghausen
+ess11	region	DEA37	Steinfurt
+ess11	region	DEA38	Warendorf
+ess11	region	DEA4	Detmold
+ess11	region	DEA41	Bielefeld, Kreisfreie Stadt
+ess11	region	DEA42	Gütersloh
+ess11	region	DEA43	Herford
+ess11	region	DEA44	Höxter
+ess11	region	DEA45	Lippe
+ess11	region	DEA46	Minden-Lübbecke
+ess11	region	DEA47	Paderborn
+ess11	region	DEA5	Arnsberg
+ess11	region	DEA51	Bochum, Kreisfreie Stadt
+ess11	region	DEA52	Dortmund, Kreisfreie Stadt
+ess11	region	DEA53	Hagen, Kreisfreie Stadt
+ess11	region	DEA54	Hamm, Kreisfreie Stadt
+ess11	region	DEA55	Herne, Kreisfreie Stadt
+ess11	region	DEA56	Ennepe-Ruhr-Kreis
+ess11	region	DEA57	Hochsauerlandkreis
+ess11	region	DEA58	Märkischer Kreis
+ess11	region	DEA59	Olpe
+ess11	region	DEA5A	Siegen-Wittgenstein
+ess11	region	DEA5B	Soest
+ess11	region	DEA5C	Unna
+ess11	region	DEB	Rheinland-Pfalz
+ess11	region	DEB1	Koblenz
+ess11	region	DEB11	Koblenz, Kreisfreie Stadt
+ess11	region	DEB12	Ahrweiler
+ess11	region	DEB13	Altenkirchen (Westerwald)
+ess11	region	DEB14	Bad Kreuznach
+ess11	region	DEB15	Birkenfeld
+ess11	region	DEB17	Mayen-Koblenz
+ess11	region	DEB18	Neuwied
+ess11	region	DEB1A	Rhein-Lahn-Kreis
+ess11	region	DEB1B	Westerwaldkreis
+ess11	region	DEB1C	Cochem-Zell
+ess11	region	DEB1D	Rhein-Hunsrück-Kreis
+ess11	region	DEB2	Trier
+ess11	region	DEB21	Trier, Kreisfreie Stadt
+ess11	region	DEB22	Bernkastel-Wittlich
+ess11	region	DEB23	Eifelkreis Bitburg-Prüm
+ess11	region	DEB24	Vulkaneifel
+ess11	region	DEB25	Trier-Saarburg
+ess11	region	DEB3	Rheinhessen-Pfalz
+ess11	region	DEB31	Frankenthal (Pfalz), Kreisfreie Stadt
+ess11	region	DEB32	Kaiserslautern, Kreisfreie Stadt
+ess11	region	DEB33	Landau in der Pfalz, Kreisfreie Stadt
+ess11	region	DEB34	Ludwigshafen am Rhein, Kreisfreie Stadt
+ess11	region	DEB35	Mainz, Kreisfreie Stadt
+ess11	region	DEB36	Neustadt an der Weinstraße, Kreisfreie Stadt
+ess11	region	DEB37	Pirmasens, Kreisfreie Stadt
+ess11	region	DEB38	Speyer, Kreisfreie Stadt
+ess11	region	DEB39	Worms, Kreisfreie Stadt
+ess11	region	DEB3A	Zweibrücken, Kreisfreie Stadt
+ess11	region	DEB3B	Alzey-Worms
+ess11	region	DEB3C	Bad Dürkheim
+ess11	region	DEB3D	Donnersbergkreis
+ess11	region	DEB3E	Germersheim
+ess11	region	DEB3F	Kaiserslautern, Landkreis
+ess11	region	DEB3G	Kusel
+ess11	region	DEB3H	Südliche Weinstraße
+ess11	region	DEB3I	Rhein-Pfalz-Kreis
+ess11	region	DEB3J	Mainz-Bingen
+ess11	region	DEB3K	Südwestpfalz
+ess11	region	DEC	Saarland
+ess11	region	DEC0	Saarland
+ess11	region	DEC01	Regionalverband Saarbrücken
+ess11	region	DEC02	Merzig-Wadern
+ess11	region	DEC03	Neunkirchen
+ess11	region	DEC04	Saarlouis
+ess11	region	DEC05	Saarpfalz-Kreis
+ess11	region	DEC06	St. Wendel
+ess11	region	DED	Sachsen
+ess11	region	DED2	Dresden
+ess11	region	DED21	Dresden, Kreisfreie Stadt
+ess11	region	DED2C	Bautzen
+ess11	region	DED2D	Görlitz
+ess11	region	DED2E	Meißen
+ess11	region	DED2F	Sächsische Schweiz-Osterzgebirge
+ess11	region	DED4	Chemnitz
+ess11	region	DED41	Chemnitz, Kreisfreie Stadt
+ess11	region	DED42	Erzgebirgskreis
+ess11	region	DED43	Mittelsachsen
+ess11	region	DED44	Vogtlandkreis
+ess11	region	DED45	Zwickau
+ess11	region	DED5	Leipzig
+ess11	region	DED51	Leipzig, Kreisfreie Stadt
+ess11	region	DED52	Leipzig
+ess11	region	DED53	Nordsachsen
+ess11	region	DEE	Sachsen-Anhalt
+ess11	region	DEE0	Sachsen-Anhalt
+ess11	region	DEE01	Dessau-Roßlau, Kreisfreie Stadt
+ess11	region	DEE02	Halle (Saale), Kreisfreie Stadt
+ess11	region	DEE03	Magdeburg, Kreisfreie Stadt
+ess11	region	DEE04	Altmarkkreis Salzwedel
+ess11	region	DEE05	Anhalt-Bitterfeld
+ess11	region	DEE06	Jerichower Land
+ess11	region	DEE07	Börde
+ess11	region	DEE08	Burgenlandkreis
+ess11	region	DEE09	Harz
+ess11	region	DEE0A	Mansfeld-Südharz
+ess11	region	DEE0B	Saalekreis
+ess11	region	DEE0C	Salzlandkreis
+ess11	region	DEE0D	Stendal
+ess11	region	DEE0E	Wittenberg
+ess11	region	DEF	Schleswig-Holstein
+ess11	region	DEF0	Schleswig-Holstein
+ess11	region	DEF01	Flensburg, Kreisfreie Stadt
+ess11	region	DEF02	Kiel, Kreisfreie Stadt
+ess11	region	DEF03	Lübeck, Kreisfreie Stadt
+ess11	region	DEF04	Neumünster, Kreisfreie Stadt
+ess11	region	DEF05	Dithmarschen
+ess11	region	DEF06	Herzogtum Lauenburg
+ess11	region	DEF07	Nordfriesland
+ess11	region	DEF08	Ostholstein
+ess11	region	DEF09	Pinneberg
+ess11	region	DEF0A	Plön
+ess11	region	DEF0B	Rendsburg-Eckernförde
+ess11	region	DEF0C	Schleswig-Flensburg
+ess11	region	DEF0D	Segeberg
+ess11	region	DEF0E	Steinburg
+ess11	region	DEF0F	Stormarn
+ess11	region	DEG	Thüringen
+ess11	region	DEG0	Thüringen
+ess11	region	DEG01	Erfurt, Kreisfreie Stadt
+ess11	region	DEG02	Gera, Kreisfreie Stadt
+ess11	region	DEG03	Jena, Kreisfreie Stadt
+ess11	region	DEG04	Suhl, Kreisfreie Stadt
+ess11	region	DEG05	Weimar, Kreisfreie Stadt
+ess11	region	DEG06	Eichsfeld
+ess11	region	DEG07	Nordhausen
+ess11	region	DEG09	Unstrut-Hainich-Kreis
+ess11	region	DEG0A	Kyffhäuserkreis
+ess11	region	DEG0B	Schmalkalden-Meiningen
+ess11	region	DEG0C	Gotha
+ess11	region	DEG0D	Sömmerda
+ess11	region	DEG0E	Hildburghausen
+ess11	region	DEG0F	Ilm-Kreis
+ess11	region	DEG0G	Weimarer Land
+ess11	region	DEG0H	Sonneberg
+ess11	region	DEG0I	Saalfeld-Rudolstadt
+ess11	region	DEG0J	Saale-Holzland-Kreis
+ess11	region	DEG0K	Saale-Orla-Kreis
+ess11	region	DEG0L	Greiz
+ess11	region	DEG0M	Altenburger Land
+ess11	region	DEG0N	Eisenach, Kreisfreie Stadt
+ess11	region	DEG0P	Wartburgkreis
+ess11	region	DEZ	Extra-Regio NUTS 1
+ess11	region	DEZZ	Extra-Regio NUTS 2
+ess11	region	DEZZZ	Extra-Regio NUTS 3
+ess11	region	DK	Denmark
+ess11	region	DK0	Danmark
+ess11	region	DK01	Hovedstaden
+ess11	region	DK011	Byen København
+ess11	region	DK012	Københavns omegn
+ess11	region	DK013	Nordsjælland
+ess11	region	DK014	Bornholm
+ess11	region	DK02	Sjælland
+ess11	region	DK021	Østsjælland
+ess11	region	DK022	Vest- og Sydsjælland
+ess11	region	DK03	Syddanmark
+ess11	region	DK031	Fyn
+ess11	region	DK032	Sydjylland
+ess11	region	DK04	Midtjylland
+ess11	region	DK041	Vestjylland
+ess11	region	DK042	Østjylland
+ess11	region	DK05	Nordjylland
+ess11	region	DK050	Nordjylland
+ess11	region	DKZ	Extra-Regio NUTS 1
+ess11	region	DKZZ	Extra-Regio NUTS 2
+ess11	region	DKZZZ	Extra-Regio NUTS 3
+ess11	region	EE	Estonia
+ess11	region	EE0	Eesti
+ess11	region	EE00	Eesti
+ess11	region	EE001	Põhja-Eesti
+ess11	region	EE004	Lääne-Eesti
+ess11	region	EE008	Lõuna-Eesti
+ess11	region	EE009	Kesk-Eesti
+ess11	region	EE00A	Kirde-Eesti
+ess11	region	EEZ	Extra-Regio NUTS 1
+ess11	region	EEZZ	Extra-Regio NUTS 2
+ess11	region	EEZZZ	Extra-Regio NUTS 3
+ess11	region	DEP	deprecated codes
+ess11	region	EE006	Kesk-Eesti
+ess11	region	EE007	Kirde-Eesti
+ess11	region	ES	Spain
+ess11	region	ES1	Noroeste
+ess11	region	ES11	Galicia
+ess11	region	ES111	A Coruña
+ess11	region	ES112	Lugo
+ess11	region	ES113	Ourense
+ess11	region	ES114	Pontevedra
+ess11	region	ES12	Principado de Asturias
+ess11	region	ES120	Asturias
+ess11	region	ES13	Cantabria
+ess11	region	ES130	Cantabria
+ess11	region	ES2	Noreste
+ess11	region	ES21	País Vasco
+ess11	region	ES211	Araba/Álava
+ess11	region	ES212	Gipuzkoa
+ess11	region	ES213	Bizkaia
+ess11	region	ES22	Comunidad Foral de Navarra
+ess11	region	ES220	Navarra
+ess11	region	ES23	La Rioja
+ess11	region	ES230	La Rioja
+ess11	region	ES24	Aragón
+ess11	region	ES241	Huesca
+ess11	region	ES242	Teruel
+ess11	region	ES243	Zaragoza
+ess11	region	ES3	Comunidad de Madrid
+ess11	region	ES30	Comunidad de Madrid
+ess11	region	ES300	Madrid
+ess11	region	ES4	Centro (ES)
+ess11	region	ES41	Castilla y León
+ess11	region	ES411	Ávila
+ess11	region	ES412	Burgos
+ess11	region	ES413	León
+ess11	region	ES414	Palencia
+ess11	region	ES415	Salamanca
+ess11	region	ES416	Segovia
+ess11	region	ES417	Soria
+ess11	region	ES418	Valladolid
+ess11	region	ES419	Zamora
+ess11	region	ES42	Castilla-La Mancha
+ess11	region	ES421	Albacete
+ess11	region	ES422	Ciudad Real
+ess11	region	ES423	Cuenca
+ess11	region	ES424	Guadalajara
+ess11	region	ES425	Toledo
+ess11	region	ES43	Extremadura
+ess11	region	ES431	Badajoz
+ess11	region	ES432	Cáceres
+ess11	region	ES5	Este
+ess11	region	ES51	Cataluña
+ess11	region	ES511	Barcelona
+ess11	region	ES512	Girona
+ess11	region	ES513	Lleida
+ess11	region	ES514	Tarragona
+ess11	region	ES52	Comunitat Valenciana
+ess11	region	ES521	Alicante/Alacant
+ess11	region	ES522	Castellón/Castelló
+ess11	region	ES523	Valencia/València
+ess11	region	ES53	Illes Balears
+ess11	region	ES531	Eivissa y Formentera
+ess11	region	ES532	Mallorca
+ess11	region	ES533	Menorca
+ess11	region	ES6	Sur
+ess11	region	ES61	Andalucía
+ess11	region	ES611	Almería
+ess11	region	ES612	Cádiz
+ess11	region	ES613	Córdoba
+ess11	region	ES614	Granada
+ess11	region	ES615	Huelva
+ess11	region	ES616	Jaén
+ess11	region	ES617	Málaga
+ess11	region	ES618	Sevilla
+ess11	region	ES62	Región de Murcia
+ess11	region	ES620	Murcia
+ess11	region	ES63	Ciudad de Ceuta
+ess11	region	ES630	Ceuta
+ess11	region	ES64	Ciudad de Melilla
+ess11	region	ES640	Melilla
+ess11	region	ES7	Canarias
+ess11	region	ES70	Canarias
+ess11	region	ES703	El Hierro
+ess11	region	ES704	Fuerteventura
+ess11	region	ES705	Gran Canaria
+ess11	region	ES706	La Gomera
+ess11	region	ES707	La Palma
+ess11	region	ES708	Lanzarote
+ess11	region	ES709	Tenerife
+ess11	region	ESZ	Extra-Regio NUTS 1
+ess11	region	ESZZ	Extra-Regio NUTS 2
+ess11	region	ESZZZ	Extra-Regio NUTS 3
+ess11	region	FI	Finland
+ess11	region	FI1	Manner-Suomi
+ess11	region	FI19	Länsi-Suomi
+ess11	region	FI193	Keski-Suomi
+ess11	region	FI194	Etelä-Pohjanmaa
+ess11	region	FI195	Pohjanmaa
+ess11	region	FI196	Satakunta
+ess11	region	FI197	Pirkanmaa
+ess11	region	FI1B	Helsinki-Uusimaa
+ess11	region	FI1B1	Helsinki-Uusimaa
+ess11	region	FI1C	Etelä-Suomi
+ess11	region	FI1C1	Varsinais-Suomi
+ess11	region	FI1C2	Kanta-Häme
+ess11	region	FI1C3	Päijät-Häme
+ess11	region	FI1C4	Kymenlaakso
+ess11	region	FI1C5	Etelä-Karjala
+ess11	region	FI1D	Pohjois- ja Itä-Suomi
+ess11	region	FI1D1	Etelä-Savo
+ess11	region	FI1D2	Pohjois-Savo
+ess11	region	FI1D3	Pohjois-Karjala
+ess11	region	FI1D5	Keski-Pohjanmaa
+ess11	region	FI1D7	Lappi
+ess11	region	FI1D8	Kainuu
+ess11	region	FI1D9	Pohjois-Pohjanmaa
+ess11	region	FI2	Åland
+ess11	region	FI20	Åland
+ess11	region	FI200	Åland
+ess11	region	FIZ	Extra-Regio NUTS 1
+ess11	region	FIZZ	Extra-Regio NUTS 2
+ess11	region	FIZZZ	Extra-Regio NUTS 3
+ess11	region	FI131	Etelä-Savo
+ess11	region	FI132	Pohjois-Savo
+ess11	region	FI133	Pohjois-Karjala
+ess11	region	FI134	Kainuu
+ess11	region	FI181	Uusimaa
+ess11	region	FI182	Itä-Uusimaa
+ess11	region	FI183	Varsinais-Suomi
+ess11	region	FI184	Kanta-Häme
+ess11	region	FI185	Päijät-Häme
+ess11	region	FI186	Kymenlaakso
+ess11	region	FI187	Etelä-Karjala
+ess11	region	FI1A1	Keski-Pohjanmaa
+ess11	region	FI1A2	Pohjois-Pohjanmaa
+ess11	region	FI1A3	Lappi
+ess11	region	FI1D4	Kainuu
+ess11	region	FI1D6	Pohjois-Pohjanmaa
+ess11	region	FR	France
+ess11	region	FR1	Ile-de-France
+ess11	region	FR10	Ile-de-France
+ess11	region	FR101	Paris
+ess11	region	FR102	Seine-et-Marne
+ess11	region	FR103	Yvelines
+ess11	region	FR104	Essonne
+ess11	region	FR105	Hauts-de-Seine
+ess11	region	FR106	Seine-Saint-Denis
+ess11	region	FR107	Val-de-Marne
+ess11	region	FR108	Val-d’Oise
+ess11	region	FRB	Centre — Val de Loire
+ess11	region	FRB0	Centre — Val de Loire
+ess11	region	FRB01	Cher
+ess11	region	FRB02	Eure-et-Loir
+ess11	region	FRB03	Indre
+ess11	region	FRB04	Indre-et-Loire
+ess11	region	FRB05	Loir-et-Cher
+ess11	region	FRB06	Loiret
+ess11	region	FRC	Bourgogne-Franche-Comté
+ess11	region	FRC1	Bourgogne
+ess11	region	FRC11	Côte-d’Or
+ess11	region	FRC12	Nièvre
+ess11	region	FRC13	Saône-et-Loire
+ess11	region	FRC14	Yonne
+ess11	region	FRC2	Franche-Comté
+ess11	region	FRC21	Doubs
+ess11	region	FRC22	Jura
+ess11	region	FRC23	Haute-Saône
+ess11	region	FRC24	Territoire de Belfort
+ess11	region	FRD	Normandie
+ess11	region	FRD1	Basse-Normandie
+ess11	region	FRD11	Calvados
+ess11	region	FRD12	Manche
+ess11	region	FRD13	Orne
+ess11	region	FRD2	Haute-Normandie
+ess11	region	FRD21	Eure
+ess11	region	FRD22	Seine-Maritime
+ess11	region	FRE	Hauts-de-France
+ess11	region	FRE1	Nord-Pas de Calais
+ess11	region	FRE11	Nord
+ess11	region	FRE12	Pas-de-Calais
+ess11	region	FRE2	Picardie
+ess11	region	FRE21	Aisne
+ess11	region	FRE22	Oise
+ess11	region	FRE23	Somme
+ess11	region	FRF	Grand Est
+ess11	region	FRF1	Alsace
+ess11	region	FRF11	Bas-Rhin
+ess11	region	FRF12	Haut-Rhin
+ess11	region	FRF2	Champagne-Ardenne
+ess11	region	FRF21	Ardennes
+ess11	region	FRF22	Aube
+ess11	region	FRF23	Marne
+ess11	region	FRF24	Haute-Marne
+ess11	region	FRF3	Lorraine
+ess11	region	FRF31	Meurthe-et-Moselle
+ess11	region	FRF32	Meuse
+ess11	region	FRF33	Moselle
+ess11	region	FRF34	Vosges
+ess11	region	FRG	Pays de la Loire
+ess11	region	FRG0	Pays de la Loire
+ess11	region	FRG01	Loire-Atlantique
+ess11	region	FRG02	Maine-et-Loire
+ess11	region	FRG03	Mayenne
+ess11	region	FRG04	Sarthe
+ess11	region	FRG05	Vendée
+ess11	region	FRH	Bretagne
+ess11	region	FRH0	Bretagne
+ess11	region	FRH01	Côtes-d’Armor
+ess11	region	FRH02	Finistère
+ess11	region	FRH03	Ille-et-Vilaine
+ess11	region	FRH04	Morbihan
+ess11	region	FRI	Nouvelle-Aquitaine
+ess11	region	FRI1	Aquitaine
+ess11	region	FRI11	Dordogne
+ess11	region	FRI12	Gironde
+ess11	region	FRI13	Landes
+ess11	region	FRI14	Lot-et-Garonne
+ess11	region	FRI15	Pyrénées-Atlantiques
+ess11	region	FRI2	Limousin
+ess11	region	FRI21	Corrèze
+ess11	region	FRI22	Creuse
+ess11	region	FRI23	Haute-Vienne
+ess11	region	FRI3	Poitou-Charentes
+ess11	region	FRI31	Charente
+ess11	region	FRI32	Charente-Maritime
+ess11	region	FRI33	Deux-Sèvres
+ess11	region	FRI34	Vienne
+ess11	region	FRJ	Occitanie
+ess11	region	FRJ1	Languedoc-Roussillon
+ess11	region	FRJ11	Aude
+ess11	region	FRJ12	Gard
+ess11	region	FRJ13	Hérault
+ess11	region	FRJ14	Lozère
+ess11	region	FRJ15	Pyrénées-Orientales
+ess11	region	FRJ2	Midi-Pyrénées
+ess11	region	FRJ21	Ariège
+ess11	region	FRJ22	Aveyron
+ess11	region	FRJ23	Haute-Garonne
+ess11	region	FRJ24	Gers
+ess11	region	FRJ25	Lot
+ess11	region	FRJ26	Hautes-Pyrénées
+ess11	region	FRJ27	Tarn
+ess11	region	FRJ28	Tarn-et-Garonne
+ess11	region	FRK	Auvergne-Rhône-Alpes
+ess11	region	FRK1	Auvergne
+ess11	region	FRK11	Allier
+ess11	region	FRK12	Cantal
+ess11	region	FRK13	Haute-Loire
+ess11	region	FRK14	Puy-de-Dôme
+ess11	region	FRK2	Rhône-Alpes
+ess11	region	FRK21	Ain
+ess11	region	FRK22	Ardèche
+ess11	region	FRK23	Drôme
+ess11	region	FRK24	Isère
+ess11	region	FRK25	Loire
+ess11	region	FRK26	Rhône
+ess11	region	FRK27	Savoie
+ess11	region	FRK28	Haute-Savoie
+ess11	region	FRL	Provence-Alpes-Côte d’Azur
+ess11	region	FRL0	Provence-Alpes-Côte d’Azur
+ess11	region	FRL01	Alpes-de-Haute-Provence
+ess11	region	FRL02	Hautes-Alpes
+ess11	region	FRL03	Alpes-Maritimes
+ess11	region	FRL04	Bouches-du-Rhône
+ess11	region	FRL05	Var
+ess11	region	FRL06	Vaucluse
+ess11	region	FRM	Corse
+ess11	region	FRM0	Corse
+ess11	region	FRM01	Corse-du-Sud
+ess11	region	FRM02	Haute-Corse
+ess11	region	FRY	RUP FR — Régions Ultrapériphériques Françaises
+ess11	region	FRY1	Guadeloupe
+ess11	region	FRY10	Guadeloupe
+ess11	region	FRY2	Martinique
+ess11	region	FRY20	Martinique
+ess11	region	FRY3	Guyane
+ess11	region	FRY30	Guyane
+ess11	region	FRY4	La Réunion
+ess11	region	FRY40	La Réunion
+ess11	region	FRY5	Mayotte
+ess11	region	FRY50	Mayotte
+ess11	region	FRZ	Extra-Regio NUTS 1
+ess11	region	FRZZ	Extra-Regio NUTS 2
+ess11	region	FRZZZ	Extra-Regio NUTS 3
+ess11	region	FR21	Champagne-Ardenne
+ess11	region	FR22	Picardie
+ess11	region	FR23	Haute-Normandie
+ess11	region	FR24	Centre
+ess11	region	FR25	Basse-Normandie
+ess11	region	FR26	Bourgogne
+ess11	region	FR30	Nord - Pas-de-Calais
+ess11	region	FR41	Lorraine
+ess11	region	FR42	Alsace
+ess11	region	FR43	Franche-Comté
+ess11	region	FR51	Pays de la Loire
+ess11	region	FR52	Bretagne
+ess11	region	FR53	Poitou-Charentes
+ess11	region	FR61	Aquitaine
+ess11	region	FR62	Midi-Pyrénées
+ess11	region	FR63	Limousin
+ess11	region	FR71	Rhône-Alpes
+ess11	region	FR72	Auvergne
+ess11	region	FR81	Languedoc-Roussillon
+ess11	region	FR82	Provence-Alpes-Côte d'Azur
+ess11	region	GB	United Kingdom
+ess11	region	UKC	North East (England)
+ess11	region	UKC1	Tees Valley and Durham
+ess11	region	UKC11	Hartlepool and Stockton-on-Tees
+ess11	region	UKC12	South Teesside
+ess11	region	UKC13	Darlington
+ess11	region	UKC14	Durham CC
+ess11	region	UKC2	Northumberland and Tyne and Wear
+ess11	region	UKC21	Northumberland
+ess11	region	UKC22	Tyneside
+ess11	region	UKC23	Sunderland
+ess11	region	UKD	North West (England)
+ess11	region	UKD1	Cumbria
+ess11	region	UKD11	West Cumbria
+ess11	region	UKD12	East Cumbria
+ess11	region	UKD3	Greater Manchester
+ess11	region	UKD33	Manchester
+ess11	region	UKD34	Greater Manchester South West
+ess11	region	UKD35	Greater Manchester South East
+ess11	region	UKD36	Greater Manchester North West
+ess11	region	UKD37	Greater Manchester North East
+ess11	region	UKD4	Lancashire
+ess11	region	UKD41	Blackburn with Darwen
+ess11	region	UKD42	Blackpool
+ess11	region	UKD44	Lancaster and Wyre
+ess11	region	UKD45	Mid Lancashire
+ess11	region	UKD46	East Lancashire
+ess11	region	UKD47	Chorley and West Lancashire
+ess11	region	UKD6	Cheshire
+ess11	region	UKD61	Warrington
+ess11	region	UKD62	Cheshire East
+ess11	region	UKD63	Cheshire West and Chester
+ess11	region	UKD7	Merseyside
+ess11	region	UKD71	East Merseyside
+ess11	region	UKD72	Liverpool
+ess11	region	UKD73	Sefton
+ess11	region	UKD74	Wirral
+ess11	region	UKE	Yorkshire and the Humber
+ess11	region	UKE1	East Yorkshire and Northern Lincolnshire
+ess11	region	UKE11	Kingston upon Hull, City of
+ess11	region	UKE12	East Riding of Yorkshire
+ess11	region	UKE13	North and North East Lincolnshire
+ess11	region	UKE2	North Yorkshire
+ess11	region	UKE21	York
+ess11	region	UKE22	North Yorkshire CC
+ess11	region	UKE3	South Yorkshire
+ess11	region	UKE31	Barnsley, Doncaster and Rotherham
+ess11	region	UKE32	Sheffield
+ess11	region	UKE4	West Yorkshire
+ess11	region	UKE41	Bradford
+ess11	region	UKE42	Leeds
+ess11	region	UKE44	Calderdale and Kirklees
+ess11	region	UKE45	Wakefield
+ess11	region	UKF	East Midlands (England)
+ess11	region	UKF1	Derbyshire and Nottinghamshire
+ess11	region	UKF11	Derby
+ess11	region	UKF12	East Derbyshire
+ess11	region	UKF13	South and West Derbyshire
+ess11	region	UKF14	Nottingham
+ess11	region	UKF15	North Nottinghamshire
+ess11	region	UKF16	South Nottinghamshire
+ess11	region	UKF2	Leicestershire, Rutland and Northamptonshire
+ess11	region	UKF21	Leicester
+ess11	region	UKF22	Leicestershire CC and Rutland
+ess11	region	UKF24	West Northamptonshire
+ess11	region	UKF25	North Northamptonshire
+ess11	region	UKF3	Lincolnshire
+ess11	region	UKF30	Lincolnshire
+ess11	region	UKG	West Midlands (England)
+ess11	region	UKG1	Herefordshire, Worcestershire and Warwickshire
+ess11	region	UKG11	Herefordshire, County of
+ess11	region	UKG12	Worcestershire
+ess11	region	UKG13	Warwickshire
+ess11	region	UKG2	Shropshire and Staffordshire
+ess11	region	UKG21	Telford and Wrekin
+ess11	region	UKG22	Shropshire CC
+ess11	region	UKG23	Stoke-on-Trent
+ess11	region	UKG24	Staffordshire CC
+ess11	region	UKG3	West Midlands
+ess11	region	UKG31	Birmingham
+ess11	region	UKG32	Solihull
+ess11	region	UKG33	Coventry
+ess11	region	UKG36	Dudley
+ess11	region	UKG37	Sandwell
+ess11	region	UKG38	Walsall
+ess11	region	UKG39	Wolverhampton
+ess11	region	UKH	East of England
+ess11	region	UKH1	East Anglia
+ess11	region	UKH11	Peterborough
+ess11	region	UKH12	Cambridgeshire CC
+ess11	region	UKH14	Suffolk
+ess11	region	UKH15	Norwich and East Norfolk
+ess11	region	UKH16	North and West Norfolk
+ess11	region	UKH17	Breckland and South Norfolk
+ess11	region	UKH2	Bedfordshire and Hertfordshire
+ess11	region	UKH21	Luton
+ess11	region	UKH23	Hertfordshire
+ess11	region	UKH24	Bedford
+ess11	region	UKH25	Central Bedfordshire
+ess11	region	UKH3	Essex
+ess11	region	UKH31	Southend-on-Sea
+ess11	region	UKH32	Thurrock
+ess11	region	UKH34	Essex Haven Gateway
+ess11	region	UKH35	West Essex
+ess11	region	UKH36	Heart of Essex
+ess11	region	UKH37	Essex Thames Gateway
+ess11	region	UKI	London
+ess11	region	UKI3	Inner London — West
+ess11	region	UKI31	Camden and City of London
+ess11	region	UKI32	Westminster
+ess11	region	UKI33	Kensington & Chelsea and Hammersmith & Fulham
+ess11	region	UKI34	Wandsworth
+ess11	region	UKI4	Inner London — East
+ess11	region	UKI41	Hackney and Newham
+ess11	region	UKI42	Tower Hamlets
+ess11	region	UKI43	Haringey and Islington
+ess11	region	UKI44	Lewisham and Southwark
+ess11	region	UKI45	Lambeth
+ess11	region	UKI5	Outer London — East and North East
+ess11	region	UKI51	Bexley and Greenwich
+ess11	region	UKI52	Barking & Dagenham and Havering
+ess11	region	UKI53	Redbridge and Waltham Forest
+ess11	region	UKI54	Enfield
+ess11	region	UKI6	Outer London — South
+ess11	region	UKI61	Bromley
+ess11	region	UKI62	Croydon
+ess11	region	UKI63	Merton, Kingston upon Thames and Sutton
+ess11	region	UKI7	Outer London — West and North West
+ess11	region	UKI71	Barnet
+ess11	region	UKI72	Brent
+ess11	region	UKI73	Ealing
+ess11	region	UKI74	Harrow and Hillingdon
+ess11	region	UKI75	Hounslow and Richmond upon Thames
+ess11	region	UKJ	South East (England)
+ess11	region	UKJ1	Berkshire, Buckinghamshire and Oxfordshire
+ess11	region	UKJ11	Berkshire
+ess11	region	UKJ12	Milton Keynes
+ess11	region	UKJ13	Buckinghamshire CC
+ess11	region	UKJ14	Oxfordshire
+ess11	region	UKJ2	Surrey, East and West Sussex
+ess11	region	UKJ21	Brighton and Hove
+ess11	region	UKJ22	East Sussex CC
+ess11	region	UKJ25	West Surrey
+ess11	region	UKJ26	East Surrey
+ess11	region	UKJ27	West Sussex (South West)
+ess11	region	UKJ28	West Sussex (North East)
+ess11	region	UKJ3	Hampshire and Isle of Wight
+ess11	region	UKJ31	Portsmouth
+ess11	region	UKJ32	Southampton
+ess11	region	UKJ34	Isle of Wight
+ess11	region	UKJ35	South Hampshire
+ess11	region	UKJ36	Central Hampshire
+ess11	region	UKJ37	North Hampshire
+ess11	region	UKJ4	Kent
+ess11	region	UKJ41	Medway
+ess11	region	UKJ43	Kent Thames Gateway
+ess11	region	UKJ44	East Kent
+ess11	region	UKJ45	Mid Kent
+ess11	region	UKJ46	West Kent
+ess11	region	UKK	South West (England)
+ess11	region	UKK1	Gloucestershire, Wiltshire and Bristol/Bath area
+ess11	region	UKK11	Bristol, City of
+ess11	region	UKK12	Bath and North East Somerset, North Somerset and South Gloucestershire
+ess11	region	UKK13	Gloucestershire
+ess11	region	UKK14	Swindon
+ess11	region	UKK15	Wiltshire CC
+ess11	region	UKK2	Dorset and Somerset
+ess11	region	UKK23	Somerset
+ess11	region	UKK24	Bournemouth, Christchurch and Poole
+ess11	region	UKK25	Dorset
+ess11	region	UKK3	Cornwall and Isles of Scilly
+ess11	region	UKK30	Cornwall and Isles of Scilly
+ess11	region	UKK4	Devon
+ess11	region	UKK41	Plymouth
+ess11	region	UKK42	Torbay
+ess11	region	UKK43	Devon CC
+ess11	region	UKL	Wales
+ess11	region	UKL1	West Wales and The Valleys
+ess11	region	UKL11	Isle of Anglesey
+ess11	region	UKL12	Gwynedd
+ess11	region	UKL13	Conwy and Denbighshire
+ess11	region	UKL14	South West Wales
+ess11	region	UKL15	Central Valleys
+ess11	region	UKL16	Gwent Valleys
+ess11	region	UKL17	Bridgend and Neath Port Talbot
+ess11	region	UKL18	Swansea
+ess11	region	UKL2	East Wales
+ess11	region	UKL21	Monmouthshire and Newport
+ess11	region	UKL22	Cardiff and Vale of Glamorgan
+ess11	region	UKL23	Flintshire and Wrexham
+ess11	region	UKL24	Powys
+ess11	region	UKM	Scotland
+ess11	region	UKM5	North Eastern Scotland
+ess11	region	UKM50	Aberdeen City and Aberdeenshire
+ess11	region	UKM6	Highlands and Islands
+ess11	region	UKM61	Caithness & Sutherland and Ross & Cromarty
+ess11	region	UKM62	Inverness & Nairn and Moray, Badenoch & Strathspey
+ess11	region	UKM63	Lochaber, Skye & Lochalsh, Arran & Cumbrae and Argyll & Bute
+ess11	region	UKM64	Na h-Eileanan Siar (Western Isles)
+ess11	region	UKM65	Orkney Islands
+ess11	region	UKM66	Shetland Islands
+ess11	region	UKM7	Eastern Scotland
+ess11	region	UKM71	Angus and Dundee City
+ess11	region	UKM72	Clackmannanshire and Fife
+ess11	region	UKM73	East Lothian and Midlothian
+ess11	region	UKM75	Edinburgh, City of
+ess11	region	UKM76	Falkirk
+ess11	region	UKM77	Perth & Kinross and Stirling
+ess11	region	UKM78	West Lothian
+ess11	region	UKM8	West Central Scotland
+ess11	region	UKM81	East Dunbartonshire, West Dunbartonshire and Helensburgh & Lomond
+ess11	region	UKM82	Glasgow City
+ess11	region	UKM83	Inverclyde, East Renfrewshire and Renfrewshire
+ess11	region	UKM84	North Lanarkshire
+ess11	region	UKM9	Southern Scotland
+ess11	region	UKM91	Scottish Borders
+ess11	region	UKM92	Dumfries & Galloway
+ess11	region	UKM93	East Ayrshire and North Ayrshire mainland
+ess11	region	UKM94	South Ayrshire
+ess11	region	UKM95	South Lanarkshire
+ess11	region	UKN	Northern Ireland
+ess11	region	UKN0	Northern Ireland
+ess11	region	UKN06	Belfast
+ess11	region	UKN07	Armagh City, Banbridge and Craigavon
+ess11	region	UKN08	Newry, Mourne and Down
+ess11	region	UKN09	Ards and North Down
+ess11	region	UKN0A	Derry City and Strabane
+ess11	region	UKN0B	Mid Ulster
+ess11	region	UKN0C	Causeway Coast and Glens
+ess11	region	UKN0D	Antrim and Newtownabbey
+ess11	region	UKN0E	Lisburn and Castlereagh
+ess11	region	UKN0F	Mid and East Antrim
+ess11	region	UKN0G	Fermanagh and Omagh
+ess11	region	UKZ	Extra-Regio NUTS 1
+ess11	region	UKZZ	Extra-Regio NUTS 2
+ess11	region	UKZZZ	Extra-Regio NUTS 3
+ess11	region	GE	Georgia
+ess11	region	GE0	Georgia
+ess11	region	GE01	Capital
+ess11	region	GE011	Tbilisi
+ess11	region	GE02	Western Georgia
+ess11	region	GE021	Adjara
+ess11	region	GE022	Guria
+ess11	region	GE023	Imereti
+ess11	region	GE024	Racha-Lechkhumi/Kvemo Svaneti
+ess11	region	GE025	Samegrelo - Zemo Svaneti
+ess11	region	GE026	Samtskhe-Javakheti
+ess11	region	GE03	Eastern Georgia
+ess11	region	GE031	Kvemo Kartli
+ess11	region	GE032	Shida Kartli
+ess11	region	GE033	Kakheti
+ess11	region	GE034	Mtskheta-Mtianeti
+ess11	region	GEZ	Extra-region
+ess11	region	GEZZ	Extra-region
+ess11	region	GEZZZ	Extra-region
+ess11	region	GR	Greece
+ess11	region	EL3	Αττική
+ess11	region	EL30	Aττική
+ess11	region	EL301	Βόρειος Τομέας Αθηνών
+ess11	region	EL302	Δυτικός Τομέας Αθηνών
+ess11	region	EL303	Κεντρικός Τομέας Αθηνών
+ess11	region	EL304	Νότιος Τομέας Αθηνών
+ess11	region	EL305	Ανατολική Αττική
+ess11	region	EL306	Δυτική Αττική
+ess11	region	EL307	Πειραιάς, Νήσοι
+ess11	region	EL4	Νησιά Αιγαίου, Κρήτη
+ess11	region	EL41	Βόρειο Αιγαίο
+ess11	region	EL411	Λέσβος, Λήμνος
+ess11	region	EL412	Ικαρία, Σάμος
+ess11	region	EL413	Χίος
+ess11	region	EL42	Νότιο Αιγαίο
+ess11	region	EL421	Κάλυμνος, Κάρπαθος – Ηρωική Νήσος Κάσος, Κως, Ρόδος
+ess11	region	EL422	Άνδρος, Θήρα, Κέα, Μήλος, Μύκονος, Νάξος, Πάρος, Σύρος, Τήνος
+ess11	region	EL43	Κρήτη
+ess11	region	EL431	Ηράκλειο
+ess11	region	EL432	Λασίθι
+ess11	region	EL433	Ρέθυμνο
+ess11	region	EL434	Χανιά
+ess11	region	EL5	Βόρεια Ελλάδα
+ess11	region	EL51	Aνατολική Μακεδονία, Θράκη
+ess11	region	EL511	Έβρος
+ess11	region	EL512	Ξάνθη
+ess11	region	EL513	Ροδόπη
+ess11	region	EL514	Δράμα
+ess11	region	EL515	Θάσος, Καβάλα
+ess11	region	EL52	Κεντρική Μακεδονία
+ess11	region	EL521	Ημαθία
+ess11	region	EL522	Θεσσαλονίκη
+ess11	region	EL523	Κιλκίς
+ess11	region	EL524	Πέλλα
+ess11	region	EL525	Πιερία
+ess11	region	EL526	Σέρρες
+ess11	region	EL527	Χαλκιδική
+ess11	region	EL53	Δυτική Μακεδονία
+ess11	region	EL531	Γρεβενά, Κοζάνη
+ess11	region	EL532	Καστοριά
+ess11	region	EL533	Φλώρινα
+ess11	region	EL54	Ήπειρος
+ess11	region	EL541	Άρτα, Πρέβεζα
+ess11	region	EL542	Θεσπρωτία
+ess11	region	EL543	Ιωάννινα
+ess11	region	EL6	Κεντρική Ελλάδα
+ess11	region	EL61	Θεσσαλία
+ess11	region	EL611	Καρδίτσα, Τρίκαλα
+ess11	region	EL612	Λάρισα
+ess11	region	EL613	Μαγνησία, Σποράδες
+ess11	region	EL62	Ιόνια Νησιά
+ess11	region	EL621	Ζάκυνθος
+ess11	region	EL622	Κέρκυρα
+ess11	region	EL623	Ιθάκη, Κεφαλληνία
+ess11	region	EL624	Λευκάδα
+ess11	region	EL63	Δυτική Ελλάδα
+ess11	region	EL631	Αιτωλοακαρνανία
+ess11	region	EL632	Αχαΐα
+ess11	region	EL633	Ηλεία
+ess11	region	EL64	Στερεά Ελλάδα
+ess11	region	EL641	Βοιωτία
+ess11	region	EL642	Εύβοια
+ess11	region	EL643	Ευρυτανία
+ess11	region	EL644	Φθιώτιδα
+ess11	region	EL645	Φωκίδα
+ess11	region	EL65	Πελοπόννησος
+ess11	region	EL651	Αργολίδα, Αρκαδία
+ess11	region	EL652	Κορινθία
+ess11	region	EL653	Λακωνία, Μεσσηνία
+ess11	region	ELZ	Extra-Regio NUTS 1
+ess11	region	ELZZ	Extra-Regio NUTS 2
+ess11	region	ELZZZ	Extra-Regio NUTS 3
+ess11	region	GR11	Anatoliki Makedonia & Thraki
+ess11	region	GR12	Kentriki Makedonia
+ess11	region	GR13	Dytiki Makedonia
+ess11	region	GR14	Thessalia
+ess11	region	GR21	Ipeiros
+ess11	region	GR22	Ionia Nisia
+ess11	region	GR23	Dytiki Ellada
+ess11	region	GR24	Sterea Ellada
+ess11	region	GR25	Peloponnisos
+ess11	region	GR30	Attiki
+ess11	region	GR41	Voreio Aigaio
+ess11	region	GR42	Notio Aigaio
+ess11	region	GR43	Kriti
+ess11	region	HR	Croatia
+ess11	region	HR0	Hrvatska
+ess11	region	HR02	Panonska Hrvatska
+ess11	region	HR021	Bjelovarsko-bilogorska županija
+ess11	region	HR022	Virovitičko-podravska županija
+ess11	region	HR023	Požeško-slavonska županija
+ess11	region	HR024	Brodsko-posavska županija
+ess11	region	HR025	Osječko-baranjska županija
+ess11	region	HR026	Vukovarsko-srijemska županija
+ess11	region	HR027	Karlovačka županija
+ess11	region	HR028	Sisačko-moslavačka županija
+ess11	region	HR03	Jadranska Hrvatska
+ess11	region	HR031	Primorsko-goranska županija
+ess11	region	HR032	Ličko-senjska županija
+ess11	region	HR033	Zadarska županija
+ess11	region	HR034	Šibensko-kninska županija
+ess11	region	HR035	Splitsko-dalmatinska županija
+ess11	region	HR036	Istarska županija
+ess11	region	HR037	Dubrovačko-neretvanska županija
+ess11	region	HR05	Grad Zagreb
+ess11	region	HR050	Grad Zagreb
+ess11	region	HR06	Sjeverna Hrvatska
+ess11	region	HR061	Međimurska županija
+ess11	region	HR062	Varaždinska županija
+ess11	region	HR063	Koprivničko-križevačka županija
+ess11	region	HR064	Krapinsko-zagorska županija
+ess11	region	HR065	Zagrebačka županija
+ess11	region	HRZ	Extra-Regio NUTS 1
+ess11	region	HRZZ	Extra-Regio NUTS 2
+ess11	region	HRZZZ	Extra-Regio NUTS 3
+ess11	region	HR01	Sjeverozapadna Hrvatska
+ess11	region	HR041	Grad Zagreb
+ess11	region	HR042	Zagrebačka županija
+ess11	region	HR043	Krapinsko-zagorska županija
+ess11	region	HR044	Varaždinska županija
+ess11	region	HR045	Koprivničko-križevačka županija
+ess11	region	HR046	Međimurska županija
+ess11	region	HR047	Bjelovarsko-bilogorska županija
+ess11	region	HR048	Virovitičko-podravska županija
+ess11	region	HR049	Požeško-slavonska županija
+ess11	region	HR04A	Brodsko-posavska županija
+ess11	region	HR04B	Osječko-baranjska županija
+ess11	region	HR04C	Vukovarsko-srijemska županija
+ess11	region	HR04D	Karlovačka županija
+ess11	region	HR04E	Sisačko-moslavačka županija
+ess11	region	HU	Hungary
+ess11	region	HU1	Közép-Magyarország
+ess11	region	HU11	Budapest
+ess11	region	HU110	Budapest
+ess11	region	HU12	Pest
+ess11	region	HU120	Pest
+ess11	region	HU2	Dunántúl
+ess11	region	HU21	Közép-Dunántúl
+ess11	region	HU211	Fejér
+ess11	region	HU212	Komárom-Esztergom
+ess11	region	HU213	Veszprém
+ess11	region	HU22	Nyugat-Dunántúl
+ess11	region	HU221	Győr-Moson-Sopron
+ess11	region	HU222	Vas
+ess11	region	HU223	Zala
+ess11	region	HU23	Dél-Dunántúl
+ess11	region	HU231	Baranya
+ess11	region	HU232	Somogy
+ess11	region	HU233	Tolna
+ess11	region	HU3	Alföld és Észak
+ess11	region	HU31	Észak-Magyarország
+ess11	region	HU311	Borsod-Abaúj-Zemplén
+ess11	region	HU312	Heves
+ess11	region	HU313	Nógrád
+ess11	region	HU32	Észak-Alföld
+ess11	region	HU321	Hajdú-Bihar
+ess11	region	HU322	Jász-Nagykun-Szolnok
+ess11	region	HU323	Szabolcs-Szatmár-Bereg
+ess11	region	HU33	Dél-Alföld
+ess11	region	HU331	Bács-Kiskun
+ess11	region	HU332	Békés
+ess11	region	HU333	Csongrád
+ess11	region	HUZ	Extra-Regio NUTS 1
+ess11	region	HUZZ	Extra-Regio NUTS 2
+ess11	region	HUZZZ	Extra-Regio NUTS 3
+ess11	region	HU101	Budapest
+ess11	region	HU102	Pest
+ess11	region	IE	Ireland
+ess11	region	IE0	Ireland
+ess11	region	IE04	Northern and Western
+ess11	region	IE041	Border
+ess11	region	IE042	West
+ess11	region	IE05	Southern
+ess11	region	IE051	Mid-West
+ess11	region	IE052	South-East
+ess11	region	IE053	South-West
+ess11	region	IE06	Eastern and Midland
+ess11	region	IE061	Dublin
+ess11	region	IE062	Mid-East
+ess11	region	IE063	Midland
+ess11	region	IEZ	Extra-Regio NUTS 1
+ess11	region	IEZZ	Extra-Regio NUTS 2
+ess11	region	IEZZZ	Extra-Regio NUTS 3
+ess11	region	IE011	Border
+ess11	region	IE012	Midland
+ess11	region	IE013	West
+ess11	region	IE021	Dublin
+ess11	region	IE022	Mid-East
+ess11	region	IE023	Mid-West
+ess11	region	IE024	South-East (IRL)
+ess11	region	IE025	South-West (IRL)
+ess11	region	IL	Israel
+ess11	region	IS	Iceland
+ess11	region	IS0	Ísland
+ess11	region	IS00	Ísland
+ess11	region	IS001	Höfuðborgarsvæði
+ess11	region	IS002	Landsbyggð
+ess11	region	ISZ	Extra-Regio NUTS 1
+ess11	region	ISZZ	Extra-Regio NUTS 2
+ess11	region	ISZZZ	Extra-Regio NUTS 3
+ess11	region	IT	Italy
+ess11	region	ITC	Nord-Ovest
+ess11	region	ITC1	Piemonte
+ess11	region	ITC11	Torino
+ess11	region	ITC12	Vercelli
+ess11	region	ITC13	Biella
+ess11	region	ITC14	Verbano-Cusio-Ossola
+ess11	region	ITC15	Novara
+ess11	region	ITC16	Cuneo
+ess11	region	ITC17	Asti
+ess11	region	ITC18	Alessandria
+ess11	region	ITC2	Valle d’Aosta/Vallée d’Aoste
+ess11	region	ITC20	Valle d’Aosta/Vallée d’Aoste
+ess11	region	ITC3	Liguria
+ess11	region	ITC31	Imperia
+ess11	region	ITC32	Savona
+ess11	region	ITC33	Genova
+ess11	region	ITC34	La Spezia
+ess11	region	ITC4	Lombardia
+ess11	region	ITC41	Varese
+ess11	region	ITC42	Como
+ess11	region	ITC43	Lecco
+ess11	region	ITC44	Sondrio
+ess11	region	ITC46	Bergamo
+ess11	region	ITC47	Brescia
+ess11	region	ITC48	Pavia
+ess11	region	ITC49	Lodi
+ess11	region	ITC4A	Cremona
+ess11	region	ITC4B	Mantova
+ess11	region	ITC4C	Milano
+ess11	region	ITC4D	Monza e della Brianza
+ess11	region	ITF	Sud
+ess11	region	ITF1	Abruzzo
+ess11	region	ITF11	L’Aquila
+ess11	region	ITF12	Teramo
+ess11	region	ITF13	Pescara
+ess11	region	ITF14	Chieti
+ess11	region	ITF2	Molise
+ess11	region	ITF21	Isernia
+ess11	region	ITF22	Campobasso
+ess11	region	ITF3	Campania
+ess11	region	ITF31	Caserta
+ess11	region	ITF32	Benevento
+ess11	region	ITF33	Napoli
+ess11	region	ITF34	Avellino
+ess11	region	ITF35	Salerno
+ess11	region	ITF4	Puglia
+ess11	region	ITF43	Taranto
+ess11	region	ITF44	Brindisi
+ess11	region	ITF45	Lecce
+ess11	region	ITF46	Foggia
+ess11	region	ITF47	Bari
+ess11	region	ITF48	Barletta-Andria-Trani
+ess11	region	ITF5	Basilicata
+ess11	region	ITF51	Potenza
+ess11	region	ITF52	Matera
+ess11	region	ITF6	Calabria
+ess11	region	ITF61	Cosenza
+ess11	region	ITF62	Crotone
+ess11	region	ITF63	Catanzaro
+ess11	region	ITF64	Vibo Valentia
+ess11	region	ITF65	Reggio di Calabria
+ess11	region	ITG	Isole
+ess11	region	ITG1	Sicilia
+ess11	region	ITG11	Trapani
+ess11	region	ITG12	Palermo
+ess11	region	ITG13	Messina
+ess11	region	ITG14	Agrigento
+ess11	region	ITG15	Caltanissetta
+ess11	region	ITG16	Enna
+ess11	region	ITG17	Catania
+ess11	region	ITG18	Ragusa
+ess11	region	ITG19	Siracusa
+ess11	region	ITG2	Sardegna
+ess11	region	ITG2D	Sassari
+ess11	region	ITG2E	Nuoro
+ess11	region	ITG2F	Cagliari
+ess11	region	ITG2G	Oristano
+ess11	region	ITG2H	Sud Sardegna
+ess11	region	ITH	Nord-Est
+ess11	region	ITH1	Provincia Autonoma di Bolzano/Bozen
+ess11	region	ITH10	Bolzano-Bozen
+ess11	region	ITH2	Provincia Autonoma di Trento
+ess11	region	ITH20	Trento
+ess11	region	ITH3	Veneto
+ess11	region	ITH31	Verona
+ess11	region	ITH32	Vicenza
+ess11	region	ITH33	Belluno
+ess11	region	ITH34	Treviso
+ess11	region	ITH35	Venezia
+ess11	region	ITH36	Padova
+ess11	region	ITH37	Rovigo
+ess11	region	ITH4	Friuli-Venezia Giulia
+ess11	region	ITH41	Pordenone
+ess11	region	ITH42	Udine
+ess11	region	ITH43	Gorizia
+ess11	region	ITH44	Trieste
+ess11	region	ITH5	Emilia-Romagna
+ess11	region	ITH51	Piacenza
+ess11	region	ITH52	Parma
+ess11	region	ITH53	Reggio nell’Emilia
+ess11	region	ITH54	Modena
+ess11	region	ITH55	Bologna
+ess11	region	ITH56	Ferrara
+ess11	region	ITH57	Ravenna
+ess11	region	ITH58	Forlì-Cesena
+ess11	region	ITH59	Rimini
+ess11	region	ITI	Centro (IT)
+ess11	region	ITI1	Toscana
+ess11	region	ITI11	Massa-Carrara
+ess11	region	ITI12	Lucca
+ess11	region	ITI13	Pistoia
+ess11	region	ITI14	Firenze
+ess11	region	ITI15	Prato
+ess11	region	ITI16	Livorno
+ess11	region	ITI17	Pisa
+ess11	region	ITI18	Arezzo
+ess11	region	ITI19	Siena
+ess11	region	ITI1A	Grosseto
+ess11	region	ITI2	Umbria
+ess11	region	ITI21	Perugia
+ess11	region	ITI22	Terni
+ess11	region	ITI3	Marche
+ess11	region	ITI31	Pesaro e Urbino
+ess11	region	ITI32	Ancona
+ess11	region	ITI33	Macerata
+ess11	region	ITI34	Ascoli Piceno
+ess11	region	ITI35	Fermo
+ess11	region	ITI4	Lazio
+ess11	region	ITI41	Viterbo
+ess11	region	ITI42	Rieti
+ess11	region	ITI43	Roma
+ess11	region	ITI44	Latina
+ess11	region	ITI45	Frosinone
+ess11	region	ITZ	Extra-Regio NUTS 1
+ess11	region	ITZZ	Extra-Regio NUTS 2
+ess11	region	ITZZZ	Extra-Regio NUTS 3
+ess11	region	LI	Liechtenstein
+ess11	region	LI0	Liechtenstein
+ess11	region	LI00	Liechtenstein
+ess11	region	LI000	Liechtenstein
+ess11	region	LIZ	Extra-Regio NUTS 1
+ess11	region	LIZZ	Extra-Regio NUTS 2
+ess11	region	LIZZZ	Extra-Regio NUTS 3
+ess11	region	LT	Lithuania
+ess11	region	LT0	Lietuva
+ess11	region	LT01	Sostinės regionas
+ess11	region	LT011	Vilniaus apskritis
+ess11	region	LT02	Vidurio ir vakarų Lietuvos regionas
+ess11	region	LT021	Alytaus apskritis
+ess11	region	LT022	Kauno apskritis
+ess11	region	LT023	Klaipėdos apskritis
+ess11	region	LT024	Marijampolės apskritis
+ess11	region	LT025	Panevėžio apskritis
+ess11	region	LT026	Šiaulių apskritis
+ess11	region	LT027	Tauragės apskritis
+ess11	region	LT028	Telšių apskritis
+ess11	region	LT029	Utenos apskritis
+ess11	region	LTZ	Extra-Regio NUTS 1
+ess11	region	LTZZ	Extra-Regio NUTS 2
+ess11	region	LTZZZ	Extra-Regio NUTS 3
+ess11	region	LT001	Alytaus apskritis
+ess11	region	LT002	Kauno apskritis
+ess11	region	LT003	Klaipedos apskritis
+ess11	region	LT004	Marijampoles apskritis
+ess11	region	LT005	Panevežio apskritis
+ess11	region	LT006	Šiauliu apskritis
+ess11	region	LT007	Taurages apskritis
+ess11	region	LT008	Telšiu apskritis
+ess11	region	LT009	Utenos apskritis
+ess11	region	LT00A	Vilniaus apskritis
+ess11	region	LV	Latvia
+ess11	region	LV0	Latvija
+ess11	region	LV00	Latvija
+ess11	region	LV003	Kurzeme
+ess11	region	LV005	Latgale
+ess11	region	LV006	Rīga
+ess11	region	LV007	Pierīga
+ess11	region	LV008	Vidzeme
+ess11	region	LV009	Zemgale
+ess11	region	LVZ	Extra-Regio NUTS 1
+ess11	region	LVZZ	Extra-Regio NUTS 2
+ess11	region	LVZZZ	Extra-Regio NUTS 3
+ess11	region	LU	Luxembourg
+ess11	region	LU0	Luxembourg
+ess11	region	LU00	Luxembourg
+ess11	region	LU000	Luxembourg
+ess11	region	LUZ	Extra-Regio NUTS 1
+ess11	region	LUZZ	Extra-Regio NUTS 2
+ess11	region	LUZZZ	Extra-Regio NUTS 3
+ess11	region	ME	Montenegro
+ess11	region	ME0	Црна Гора
+ess11	region	ME00	Црна Гора
+ess11	region	ME000	Црна Гора
+ess11	region	MEZ	Extra-Regio NUTS 1
+ess11	region	MEZZ	Extra-Regio NUTS 2
+ess11	region	MEZZZ	Extra-Regio NUTS 3
+ess11	region	MK	North Macedonia
+ess11	region	MK0	Северна Македонија
+ess11	region	MK00	Северна Македонија
+ess11	region	MK001	Вардарски
+ess11	region	MK002	Источен
+ess11	region	MK003	Југозападен
+ess11	region	MK004	Југоисточен
+ess11	region	MK005	Пелагониски
+ess11	region	MK006	Полошки
+ess11	region	MK007	Североисточен
+ess11	region	MK008	Скопски
+ess11	region	MKZ	Extra-Regio NUTS 1
+ess11	region	MKZZ	Extra-Regio NUTS 2
+ess11	region	MKZZZ	Extra-Regio NUTS 3
+ess11	region	MT	Malta
+ess11	region	MT0	Malta
+ess11	region	MT00	Malta
+ess11	region	MT001	Malta
+ess11	region	MT002	Gozo and Comino/Għawdex u Kemmuna
+ess11	region	MTZ	Extra-Regio NUTS 1
+ess11	region	MTZZ	Extra-Regio NUTS 2
+ess11	region	MTZZZ	Extra-Regio NUTS 3
+ess11	region	NL	Netherlands
+ess11	region	NL1	Noord-Nederland
+ess11	region	NL11	Groningen
+ess11	region	NL111	Oost-Groningen
+ess11	region	NL112	Delfzijl en omgeving
+ess11	region	NL113	Overig Groningen
+ess11	region	NL12	Friesland (NL)
+ess11	region	NL124	Noord-Friesland
+ess11	region	NL125	Zuidwest-Friesland
+ess11	region	NL126	Zuidoost-Friesland
+ess11	region	NL13	Drenthe
+ess11	region	NL131	Noord-Drenthe
+ess11	region	NL132	Zuidoost-Drenthe
+ess11	region	NL133	Zuidwest-Drenthe
+ess11	region	NL2	Oost-Nederland
+ess11	region	NL21	Overijssel
+ess11	region	NL211	Noord-Overijssel
+ess11	region	NL212	Zuidwest-Overijssel
+ess11	region	NL213	Twente
+ess11	region	NL22	Gelderland
+ess11	region	NL221	Veluwe
+ess11	region	NL224	Zuidwest-Gelderland
+ess11	region	NL225	Achterhoek
+ess11	region	NL226	Arnhem/Nijmegen
+ess11	region	NL23	Flevoland
+ess11	region	NL230	Flevoland
+ess11	region	NL3	West-Nederland
+ess11	region	NL31	Utrecht
+ess11	region	NL310	Utrecht
+ess11	region	NL32	Noord-Holland
+ess11	region	NL321	Kop van Noord-Holland
+ess11	region	NL323	IJmond
+ess11	region	NL324	Agglomeratie Haarlem
+ess11	region	NL325	Zaanstreek
+ess11	region	NL327	Het Gooi en Vechtstreek
+ess11	region	NL328	Alkmaar en omgeving
+ess11	region	NL329	Groot-Amsterdam
+ess11	region	NL33	Zuid-Holland
+ess11	region	NL332	Agglomeratie ’s-Gravenhage
+ess11	region	NL333	Delft en Westland
+ess11	region	NL337	Agglomeratie Leiden en Bollenstreek
+ess11	region	NL33A	Zuidoost-Zuid-Holland
+ess11	region	NL33B	Oost-Zuid-Holland
+ess11	region	NL33C	Groot-Rijnmond
+ess11	region	NL34	Zeeland
+ess11	region	NL341	Zeeuwsch-Vlaanderen
+ess11	region	NL342	Overig Zeeland
+ess11	region	NL4	Zuid-Nederland
+ess11	region	NL41	Noord-Brabant
+ess11	region	NL411	West-Noord-Brabant
+ess11	region	NL412	Midden-Noord-Brabant
+ess11	region	NL413	Noordoost-Noord-Brabant
+ess11	region	NL414	Zuidoost-Noord-Brabant
+ess11	region	NL42	Limburg (NL)
+ess11	region	NL421	Noord-Limburg
+ess11	region	NL422	Midden-Limburg
+ess11	region	NL423	Zuid-Limburg
+ess11	region	NLZ	Extra-Regio NUTS 1
+ess11	region	NLZZ	Extra-Regio NUTS 2
+ess11	region	NLZZZ	Extra-Regio NUTS 3
+ess11	region	NO	Norway
+ess11	region	NO0	Norge
+ess11	region	NO02	Innlandet
+ess11	region	NO020	Innlandet
+ess11	region	NO06	Trøndelag
+ess11	region	NO060	Trøndelag
+ess11	region	NO07	Nord-Norge
+ess11	region	NO071	Nordland
+ess11	region	NO074	Troms og Finnmark
+ess11	region	NO08	Oslo og Viken
+ess11	region	NO081	Oslo
+ess11	region	NO082	Viken
+ess11	region	NO09	Agder og Sør-Østlandet
+ess11	region	NO091	Vestfold og Telemark
+ess11	region	NO092	Agder
+ess11	region	NO0A	Vestlandet
+ess11	region	NO0A1	Rogaland
+ess11	region	NO0A2	Vestland
+ess11	region	NO0A3	Møre og Romsdal
+ess11	region	NO0B	Svalbard og Jan Mayen
+ess11	region	NO0B1	Jan Mayen
+ess11	region	NO0B2	Svalbard
+ess11	region	NOZ	Extra-Regio NUTS 1
+ess11	region	NOZZ	Extra-Regio NUTS 2
+ess11	region	NOZZZ	Extra-Regio NUTS 3
+ess11	region	PL	Poland
+ess11	region	PL2	Makroregion południowy
+ess11	region	PL21	Małopolskie
+ess11	region	PL213	Miasto Kraków
+ess11	region	PL214	Krakowski
+ess11	region	PL217	Tarnowski
+ess11	region	PL218	Nowosądecki
+ess11	region	PL219	Nowotarski
+ess11	region	PL21A	Oświęcimski
+ess11	region	PL22	Śląskie
+ess11	region	PL224	Częstochowski
+ess11	region	PL225	Bielski
+ess11	region	PL227	Rybnicki
+ess11	region	PL228	Bytomski
+ess11	region	PL229	Gliwicki
+ess11	region	PL22A	Katowicki
+ess11	region	PL22B	Sosnowiecki
+ess11	region	PL22C	Tyski
+ess11	region	PL4	Makroregion północno-zachodni
+ess11	region	PL41	Wielkopolskie
+ess11	region	PL411	Pilski
+ess11	region	PL414	Koniński
+ess11	region	PL415	Miasto Poznań
+ess11	region	PL416	Kaliski
+ess11	region	PL417	Leszczyński
+ess11	region	PL418	Poznański
+ess11	region	PL42	Zachodniopomorskie
+ess11	region	PL424	Miasto Szczecin
+ess11	region	PL426	Koszaliński
+ess11	region	PL427	Szczecinecko-pyrzycki
+ess11	region	PL428	Szczeciński
+ess11	region	PL43	Lubuskie
+ess11	region	PL431	Gorzowski
+ess11	region	PL432	Zielonogórski
+ess11	region	PL5	Makroregion południowo-zachodni
+ess11	region	PL51	Dolnośląskie
+ess11	region	PL514	Miasto Wrocław
+ess11	region	PL515	Jeleniogórski
+ess11	region	PL516	Legnicko-głogowski
+ess11	region	PL517	Wałbrzyski
+ess11	region	PL518	Wrocławski
+ess11	region	PL52	Opolskie
+ess11	region	PL523	Nyski
+ess11	region	PL524	Opolski
+ess11	region	PL6	Makroregion północny
+ess11	region	PL61	Kujawsko-pomorskie
+ess11	region	PL613	Bydgosko-toruński
+ess11	region	PL616	Grudziądzki
+ess11	region	PL617	Inowrocławski
+ess11	region	PL618	Świecki
+ess11	region	PL619	Włocławski
+ess11	region	PL62	Warmińsko-mazurskie
+ess11	region	PL621	Elbląski
+ess11	region	PL622	Olsztyński
+ess11	region	PL623	Ełcki
+ess11	region	PL63	Pomorskie
+ess11	region	PL633	Trójmiejski
+ess11	region	PL634	Gdański
+ess11	region	PL636	Słupski
+ess11	region	PL637	Chojnicki
+ess11	region	PL638	Starogardzki
+ess11	region	PL7	Makroregion centralny
+ess11	region	PL71	Łódzkie
+ess11	region	PL711	Miasto Łódź
+ess11	region	PL712	Łódzki
+ess11	region	PL713	Piotrkowski
+ess11	region	PL714	Sieradzki
+ess11	region	PL715	Skierniewicki
+ess11	region	PL72	Świętokrzyskie
+ess11	region	PL721	Kielecki
+ess11	region	PL722	Sandomiersko-jędrzejowski
+ess11	region	PL8	Makroregion wschodni
+ess11	region	PL81	Lubelskie
+ess11	region	PL811	Bialski
+ess11	region	PL812	Chełmsko-zamojski
+ess11	region	PL814	Lubelski
+ess11	region	PL815	Puławski
+ess11	region	PL82	Podkarpackie
+ess11	region	PL821	Krośnieński
+ess11	region	PL822	Przemyski
+ess11	region	PL823	Rzeszowski
+ess11	region	PL824	Tarnobrzeski
+ess11	region	PL84	Podlaskie
+ess11	region	PL841	Białostocki
+ess11	region	PL842	Łomżyński
+ess11	region	PL843	Suwalski
+ess11	region	PL9	Makroregion województwo mazowieckie
+ess11	region	PL91	Warszawski stołeczny
+ess11	region	PL911	Miasto Warszawa
+ess11	region	PL912	Warszawski wschodni
+ess11	region	PL913	Warszawski zachodni
+ess11	region	PL92	Mazowiecki regionalny
+ess11	region	PL921	Radomski
+ess11	region	PL922	Ciechanowski
+ess11	region	PL923	Płocki
+ess11	region	PL924	Ostrołęcki
+ess11	region	PL925	Siedlecki
+ess11	region	PL926	Żyrardowski
+ess11	region	PLZ	Extra-Regio NUTS 1
+ess11	region	PLZZ	Extra-Regio NUTS 2
+ess11	region	PLZZZ	Extra-Regio NUTS 3
+ess11	region	PL11	Lodzkie
+ess11	region	PL12	Mazowieckie
+ess11	region	PL31	Lubelskie
+ess11	region	PL32	Podkarpackie
+ess11	region	PL33	Swietokrzyskie
+ess11	region	PL34	Podlaskie
+ess11	region	PT	Portugal
+ess11	region	PT1	Continente
+ess11	region	PT11	Norte
+ess11	region	PT111	Alto Minho
+ess11	region	PT112	Cávado
+ess11	region	PT119	Ave
+ess11	region	PT11A	Área Metropolitana do Porto
+ess11	region	PT11B	Alto Tâmega
+ess11	region	PT11C	Tâmega e Sousa
+ess11	region	PT11D	Douro
+ess11	region	PT11E	Terras de Trás-os-Montes
+ess11	region	PT15	Algarve
+ess11	region	PT150	Algarve
+ess11	region	PT16	Centro (PT)
+ess11	region	PT16B	Oeste
+ess11	region	PT16D	Região de Aveiro
+ess11	region	PT16E	Região de Coimbra
+ess11	region	PT16F	Região de Leiria
+ess11	region	PT16G	Viseu Dão Lafões
+ess11	region	PT16H	Beira Baixa
+ess11	region	PT16I	Médio Tejo
+ess11	region	PT16J	Beiras e Serra da Estrela
+ess11	region	PT17	Área Metropolitana de Lisboa
+ess11	region	PT170	Área Metropolitana de Lisboa
+ess11	region	PT18	Alentejo
+ess11	region	PT181	Alentejo Litoral
+ess11	region	PT184	Baixo Alentejo
+ess11	region	PT185	Lezíria do Tejo
+ess11	region	PT186	Alto Alentejo
+ess11	region	PT187	Alentejo Central
+ess11	region	PT2	Região Autónoma dos Açores
+ess11	region	PT20	Região Autónoma dos Açores
+ess11	region	PT200	Região Autónoma dos Açores
+ess11	region	PT3	Região Autónoma da Madeira
+ess11	region	PT30	Região Autónoma da Madeira
+ess11	region	PT300	Região Autónoma da Madeira
+ess11	region	PTZ	Extra-Regio NUTS 1
+ess11	region	PTZZ	Extra-Regio NUTS 2
+ess11	region	PTZZZ	Extra-Regio NUTS 3
+ess11	region	RO	Romania
+ess11	region	RO1	Macroregiunea Unu
+ess11	region	RO11	Nord-Vest
+ess11	region	RO111	Bihor
+ess11	region	RO112	Bistriţa-Năsăud
+ess11	region	RO113	Cluj
+ess11	region	RO114	Maramureş
+ess11	region	RO115	Satu Mare
+ess11	region	RO116	Sălaj
+ess11	region	RO12	Centru
+ess11	region	RO121	Alba
+ess11	region	RO122	Braşov
+ess11	region	RO123	Covasna
+ess11	region	RO124	Harghita
+ess11	region	RO125	Mureş
+ess11	region	RO126	Sibiu
+ess11	region	RO2	Macroregiunea Doi
+ess11	region	RO21	Nord-Est
+ess11	region	RO211	Bacău
+ess11	region	RO212	Botoşani
+ess11	region	RO213	Iaşi
+ess11	region	RO214	Neamţ
+ess11	region	RO215	Suceava
+ess11	region	RO216	Vaslui
+ess11	region	RO22	Sud-Est
+ess11	region	RO221	Brăila
+ess11	region	RO222	Buzău
+ess11	region	RO223	Constanţa
+ess11	region	RO224	Galaţi
+ess11	region	RO225	Tulcea
+ess11	region	RO226	Vrancea
+ess11	region	RO3	Macroregiunea Trei
+ess11	region	RO31	Sud-Muntenia
+ess11	region	RO311	Argeş
+ess11	region	RO312	Călăraşi
+ess11	region	RO313	Dâmboviţa
+ess11	region	RO314	Giurgiu
+ess11	region	RO315	Ialomiţa
+ess11	region	RO316	Prahova
+ess11	region	RO317	Teleorman
+ess11	region	RO32	Bucureşti-Ilfov
+ess11	region	RO321	Bucureşti
+ess11	region	RO322	Ilfov
+ess11	region	RO4	Macroregiunea Patru
+ess11	region	RO41	Sud-Vest Oltenia
+ess11	region	RO411	Dolj
+ess11	region	RO412	Gorj
+ess11	region	RO413	Mehedinţi
+ess11	region	RO414	Olt
+ess11	region	RO415	Vâlcea
+ess11	region	RO42	Vest
+ess11	region	RO421	Arad
+ess11	region	RO422	Caraş-Severin
+ess11	region	RO423	Hunedoara
+ess11	region	RO424	Timiş
+ess11	region	ROZ	Extra-Regio NUTS 1
+ess11	region	ROZZ	Extra-Regio NUTS 2
+ess11	region	ROZZZ	Extra-Regio NUTS 3
+ess11	region	RS	Serbia
+ess11	region	RS1	Србија - север
+ess11	region	RS11	Београдски регион
+ess11	region	RS110	Београдска област
+ess11	region	RS12	Регион Војводине
+ess11	region	RS121	Западнобачка област
+ess11	region	RS122	Јужнобанатска област
+ess11	region	RS123	Јужнобачка област
+ess11	region	RS124	Севернобанатска област
+ess11	region	RS125	Севернобачка област
+ess11	region	RS126	Средњобанатска област
+ess11	region	RS127	Сремска област
+ess11	region	RS2	Србија - југ
+ess11	region	RS21	Регион Шумадије и Западне Србије
+ess11	region	RS211	Златиборска област
+ess11	region	RS212	Колубарска област
+ess11	region	RS213	Мачванска област
+ess11	region	RS214	Моравичка област
+ess11	region	RS215	Поморавска област
+ess11	region	RS216	Расинска област
+ess11	region	RS217	Рашка област
+ess11	region	RS218	Шумадијска област
+ess11	region	RS22	Регион Јужне и Источне Србије
+ess11	region	RS221	Борска област
+ess11	region	RS222	Браничевска област
+ess11	region	RS223	Зајечарска област
+ess11	region	RS224	Јабланичка област
+ess11	region	RS225	Нишавска област
+ess11	region	RS226	Пиротска област
+ess11	region	RS227	Подунавска област
+ess11	region	RS228	Пчињска област
+ess11	region	RS229	Топличка област
+ess11	region	RSZ	Extra-Regio NUTS 1
+ess11	region	RSZZ	Extra-Regio NUTS 2
+ess11	region	RSZZZ	Extra-Regio NUTS 3
+ess11	region	RU	Russian Federation
+ess11	region	RU01	North and North West
+ess11	region	RU02	Center
+ess11	region	RU03	Volgo-Vyatsky
+ess11	region	RU04	Central-Chernozhem
+ess11	region	RU05	Volga
+ess11	region	RU06	North Caucasus
+ess11	region	RU07	Ural
+ess11	region	RU08	West Siberia
+ess11	region	RU09	East Siberia
+ess11	region	RU10	Far East
+ess11	region	RU11	Central FO
+ess11	region	RU12	North-Western FO
+ess11	region	RU13	Volga FO
+ess11	region	RU14	South FO
+ess11	region	RU15	North Caucasian FO
+ess11	region	RU16	Ural FO
+ess11	region	RU17	Siberian FO
+ess11	region	RU18	Far East FO
+ess11	region	SE	Sweden
+ess11	region	SE1	Östra Sverige
+ess11	region	SE11	Stockholm
+ess11	region	SE110	Stockholms län
+ess11	region	SE12	Östra Mellansverige
+ess11	region	SE121	Uppsala län
+ess11	region	SE122	Södermanlands län
+ess11	region	SE123	Östergötlands län
+ess11	region	SE124	Örebro län
+ess11	region	SE125	Västmanlands län
+ess11	region	SE2	Södra Sverige
+ess11	region	SE21	Småland med öarna
+ess11	region	SE211	Jönköpings län
+ess11	region	SE212	Kronobergs län
+ess11	region	SE213	Kalmar län
+ess11	region	SE214	Gotlands län
+ess11	region	SE22	Sydsverige
+ess11	region	SE221	Blekinge län
+ess11	region	SE224	Skåne län
+ess11	region	SE23	Västsverige
+ess11	region	SE231	Hallands län
+ess11	region	SE232	Västra Götalands län
+ess11	region	SE3	Norra Sverige
+ess11	region	SE31	Norra Mellansverige
+ess11	region	SE311	Värmlands län
+ess11	region	SE312	Dalarnas län
+ess11	region	SE313	Gävleborgs län
+ess11	region	SE32	Mellersta Norrland
+ess11	region	SE321	Västernorrlands län
+ess11	region	SE322	Jämtlands län
+ess11	region	SE33	Övre Norrland
+ess11	region	SE331	Västerbottens län
+ess11	region	SE332	Norrbottens län
+ess11	region	SEZ	Extra-Regio NUTS 1
+ess11	region	SEZZ	Extra-Regio NUTS 2
+ess11	region	SEZZZ	Extra-Regio NUTS 3
+ess11	region	SI	Slovenia
+ess11	region	SI0	Slovenija
+ess11	region	SI03	Vzhodna Slovenija
+ess11	region	SI031	Pomurska
+ess11	region	SI032	Podravska
+ess11	region	SI033	Koroška
+ess11	region	SI034	Savinjska
+ess11	region	SI035	Zasavska
+ess11	region	SI036	Posavska
+ess11	region	SI037	Jugovzhodna Slovenija
+ess11	region	SI038	Primorsko-notranjska
+ess11	region	SI04	Zahodna Slovenija
+ess11	region	SI041	Osrednjeslovenska
+ess11	region	SI042	Gorenjska
+ess11	region	SI043	Goriška
+ess11	region	SI044	Obalno-kraška
+ess11	region	SIZ	Extra-Regio NUTS 1
+ess11	region	SIZZ	Extra-Regio NUTS 2
+ess11	region	SIZZZ	Extra-Regio NUTS 3
+ess11	region	SI011	Pomurska
+ess11	region	SI012	Podravska
+ess11	region	SI013	Koroška
+ess11	region	SI014	Savinjska
+ess11	region	SI015	Zasavska
+ess11	region	SI016	Spodnjeposavska
+ess11	region	SI017	Jugovzhodna Slovenija
+ess11	region	SI018	Notranjsko-kraška
+ess11	region	SI021	Osrednjeslovenska
+ess11	region	SI022	Gorenjska
+ess11	region	SI023	Goriška
+ess11	region	SI024	Obalno-kraška
+ess11	region	SK	Slovakia
+ess11	region	SK0	Slovensko
+ess11	region	SK01	Bratislavský kraj
+ess11	region	SK010	Bratislavský kraj
+ess11	region	SK02	Západné Slovensko
+ess11	region	SK021	Trnavský kraj
+ess11	region	SK022	Trenčiansky kraj
+ess11	region	SK023	Nitriansky kraj
+ess11	region	SK03	Stredné Slovensko
+ess11	region	SK031	Žilinský kraj
+ess11	region	SK032	Banskobystrický kraj
+ess11	region	SK04	Východné Slovensko
+ess11	region	SK041	Prešovský kraj
+ess11	region	SK042	Košický kraj
+ess11	region	SKZ	Extra-Regio NUTS 1
+ess11	region	SKZZ	Extra-Regio NUTS 2
+ess11	region	SKZZZ	Extra-Regio NUTS 3
+ess11	region	TR	Turkey
+ess11	region	TR1	İstanbul
+ess11	region	TR10	İstanbul
+ess11	region	TR100	İstanbul
+ess11	region	TR2	Batı Marmara
+ess11	region	TR21	Tekirdağ, Edirne, Kırklareli
+ess11	region	TR211	Tekirdağ
+ess11	region	TR212	Edirne
+ess11	region	TR213	Kırklareli
+ess11	region	TR22	Balıkesir, Çanakkale
+ess11	region	TR221	Balıkesir
+ess11	region	TR222	Çanakkale
+ess11	region	TR3	Ege
+ess11	region	TR31	İzmir
+ess11	region	TR310	İzmir
+ess11	region	TR32	Aydın, Denizli, Muğla
+ess11	region	TR321	Aydın
+ess11	region	TR322	Denizli
+ess11	region	TR323	Muğla
+ess11	region	TR33	Manisa, Afyonkarahisar, Kütahya, Uşak
+ess11	region	TR331	Manisa
+ess11	region	TR332	Afyonkarahisar
+ess11	region	TR333	Kütahya
+ess11	region	TR334	Uşak
+ess11	region	TR4	Doğu Marmara
+ess11	region	TR41	Bursa, Eskişehir, Bilecik
+ess11	region	TR411	Bursa
+ess11	region	TR412	Eskişehir
+ess11	region	TR413	Bilecik
+ess11	region	TR42	Kocaeli, Sakarya, Düzce, Bolu, Yalova
+ess11	region	TR421	Kocaeli
+ess11	region	TR422	Sakarya
+ess11	region	TR423	Düzce
+ess11	region	TR424	Bolu
+ess11	region	TR425	Yalova
+ess11	region	TR5	Batı Anadolu
+ess11	region	TR51	Ankara
+ess11	region	TR510	Ankara
+ess11	region	TR52	Konya, Karaman
+ess11	region	TR521	Konya
+ess11	region	TR522	Karaman
+ess11	region	TR6	Akdeniz
+ess11	region	TR61	Antalya, Isparta, Burdur
+ess11	region	TR611	Antalya
+ess11	region	TR612	Isparta
+ess11	region	TR613	Burdur
+ess11	region	TR62	Adana, Mersin
+ess11	region	TR621	Adana
+ess11	region	TR622	Mersin
+ess11	region	TR63	Hatay, Kahramanmaraş, Osmaniye
+ess11	region	TR631	Hatay
+ess11	region	TR632	Kahramanmaraş
+ess11	region	TR633	Osmaniye
+ess11	region	TR7	Orta Anadolu
+ess11	region	TR71	Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir
+ess11	region	TR711	Kırıkkale
+ess11	region	TR712	Aksaray
+ess11	region	TR713	Niğde
+ess11	region	TR714	Nevşehir
+ess11	region	TR715	Kırşehir
+ess11	region	TR72	Kayseri, Sivas, Yozgat
+ess11	region	TR721	Kayseri
+ess11	region	TR722	Sivas
+ess11	region	TR723	Yozgat
+ess11	region	TR8	Batı Karadeniz
+ess11	region	TR81	Zonguldak, Karabük, Bartın
+ess11	region	TR811	Zonguldak
+ess11	region	TR812	Karabük
+ess11	region	TR813	Bartın
+ess11	region	TR82	Kastamonu, Çankırı, Sinop
+ess11	region	TR821	Kastamonu
+ess11	region	TR822	Çankırı
+ess11	region	TR823	Sinop
+ess11	region	TR83	Samsun, Tokat, Çorum, Amasya
+ess11	region	TR831	Samsun
+ess11	region	TR832	Tokat
+ess11	region	TR833	Çorum
+ess11	region	TR834	Amasya
+ess11	region	TR9	Doğu Karadeniz
+ess11	region	TR90	Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane
+ess11	region	TR901	Trabzon
+ess11	region	TR902	Ordu
+ess11	region	TR903	Giresun
+ess11	region	TR904	Rize
+ess11	region	TR905	Artvin
+ess11	region	TR906	Gümüşhane
+ess11	region	TRA	Kuzeydoğu Anadolu
+ess11	region	TRA1	Erzurum, Erzincan, Bayburt
+ess11	region	TRA11	Erzurum
+ess11	region	TRA12	Erzincan
+ess11	region	TRA13	Bayburt
+ess11	region	TRA2	Ağrı, Kars, Iğdır, Ardahan
+ess11	region	TRA21	Ağrı
+ess11	region	TRA22	Kars
+ess11	region	TRA23	Iğdır
+ess11	region	TRA24	Ardahan
+ess11	region	TRB	Ortadoğu Anadolu
+ess11	region	TRB1	Malatya, Elazığ, Bingöl, Tunceli
+ess11	region	TRB11	Malatya
+ess11	region	TRB12	Elazığ
+ess11	region	TRB13	Bingöl
+ess11	region	TRB14	Tunceli
+ess11	region	TRB2	Van, Muş, Bitlis, Hakkari
+ess11	region	TRB21	Van
+ess11	region	TRB22	Muş
+ess11	region	TRB23	Bitlis
+ess11	region	TRB24	Hakkari
+ess11	region	TRC	Güneydoğu Anadolu
+ess11	region	TRC1	Gaziantep, Adıyaman, Kilis
+ess11	region	TRC11	Gaziantep
+ess11	region	TRC12	Adıyaman
+ess11	region	TRC13	Kilis
+ess11	region	TRC2	Şanlıurfa, Diyarbakır
+ess11	region	TRC21	Şanlıurfa
+ess11	region	TRC22	Diyarbakır
+ess11	region	TRC3	Mardin, Batman, Şırnak, Siirt
+ess11	region	TRC31	Mardin
+ess11	region	TRC32	Batman
+ess11	region	TRC33	Şırnak
+ess11	region	TRC34	Siirt
+ess11	region	TRZ	Extra-Regio NUTS 1
+ess11	region	TRZZ	Extra-Regio NUTS 2
+ess11	region	TRZZZ	Extra-Regio NUTS 3
+ess11	region	UA	Ukraine
+ess11	region	UA11	Полтавська Область
+ess11	region	UA12	Сумська Область
+ess11	region	UA13	Харківська Область
+ess11	region	UA14	Чернігівська Область
+ess11	region	UA21	Донецька Область
+ess11	region	UA22	Луганська Область
+ess11	region	UA31	Дніпропетровська Область
+ess11	region	UA32	Запорізька Область
+ess11	region	UA33	Кіровоградська Область
+ess11	region	UA41	Миколаївська Область
+ess11	region	UA42	Одеська Область
+ess11	region	UA43	Херсонська Область
+ess11	region	UA44	Автономна Республіка Крим
+ess11	region	UA51	Вінницька Область
+ess11	region	UA52	Тернопільська Область
+ess11	region	UA53	Хмельницька Область
+ess11	region	UA61	Київська Область
+ess11	region	UA62	Черкаська Область
+ess11	region	UA63	М. Київ
+ess11	region	UA71	Закарпатська Область
+ess11	region	UA72	Івано-Франківська Область
+ess11	region	UA73	Львівська Область
+ess11	region	UA74	Чернівецька Область
+ess11	region	UA81	Волинська Область
+ess11	region	UA82	Житомирська Область
+ess11	region	UA83	Рівненська Область
+ess11	region	XK	Kosovo
+ess11	region	XK0	Kosovo
+ess11	region	XK00	Kosovo
+ess11	region	XK001	Prishtinë
+ess11	region	XK002	Mitrovicë
+ess11	region	XK003	Pejë
+ess11	region	XK004	Prizren
+ess11	region	XK005	Ferizaj
+ess11	region	XK006	Gjilan
+ess11	region	XK007	Gjakovë
+ess11	region	EU	Europe
+ess11	region	99999	Not available*
+ess11	anctrya1	10000	European
+ess11	anctrya1	11000	West European
+ess11	anctrya1	11010	Austrian nfs
+ess11	anctrya1	11018	Austrian city or region nec
+ess11	anctrya1	11019	Austrian nec
+ess11	anctrya1	11020	Belgian nfs
+ess11	anctrya1	11021	Flemish
+ess11	anctrya1	11022	Walloon
+ess11	anctrya1	11023	Brussels/Bruxellois
+ess11	anctrya1	11028	Belgian city or region nec
+ess11	anctrya1	11029	Belgian nec
+ess11	anctrya1	11030	British nfs
+ess11	anctrya1	11031	English
+ess11	anctrya1	11032	Northern Irish
+ess11	anctrya1	11033	Scottish
+ess11	anctrya1	11034	Ulster
+ess11	anctrya1	11035	Welsh
+ess11	anctrya1	11038	British city or region nec
+ess11	anctrya1	11039	British nec
+ess11	anctrya1	11040	Dutch nfs
+ess11	anctrya1	11048	Dutch city or region nec
+ess11	anctrya1	11049	Dutch nec
+ess11	anctrya1	11050	French nfs
+ess11	anctrya1	11051	Breton
+ess11	anctrya1	11052	Corse
+ess11	anctrya1	11058	French city or region nec
+ess11	anctrya1	11059	French nec
+ess11	anctrya1	11060	Frisian
+ess11	anctrya1	11070	German nfs
+ess11	anctrya1	11077	German diaspora/ethnic Germans
+ess11	anctrya1	11078	German city or region nec
+ess11	anctrya1	11079	German nec
+ess11	anctrya1	11080	Irish nfs
+ess11	anctrya1	11081	Irish traveller
+ess11	anctrya1	11088	Irish city or region nec
+ess11	anctrya1	11089	Irish nec
+ess11	anctrya1	11090	Luxembourgish nfs
+ess11	anctrya1	11098	Luxembourgish city or region nec
+ess11	anctrya1	11099	Luxembourgish nec
+ess11	anctrya1	11100	Swiss nfs
+ess11	anctrya1	11101	Swiss language region nec
+ess11	anctrya1	11102	Swiss Canton
+ess11	anctrya1	11108	Swiss city or region nec
+ess11	anctrya1	11109	Swiss nec
+ess11	anctrya1	11110	Yeniche
+ess11	anctrya1	11990	West European nec
+ess11	anctrya1	12000	North European (Nordic)
+ess11	anctrya1	12010	Danish nfs
+ess11	anctrya1	12011	Faroese
+ess11	anctrya1	12012	Greenlander
+ess11	anctrya1	12018	Danish city or region nec
+ess11	anctrya1	12019	Danish nec
+ess11	anctrya1	12020	Finnish nfs
+ess11	anctrya1	12021	Swedish-speaking Finnish
+ess11	anctrya1	12022	Ingrian
+ess11	anctrya1	12028	Finnish city or region nec
+ess11	anctrya1	12029	Finnish nec
+ess11	anctrya1	12030	Icelandic nfs
+ess11	anctrya1	12038	Icelandic city or region nec
+ess11	anctrya1	12039	Icelandic nec
+ess11	anctrya1	12040	Norwegian nfs
+ess11	anctrya1	12048	Norwegian city or region nec
+ess11	anctrya1	12049	Norwegian nec
+ess11	anctrya1	12050	Sami
+ess11	anctrya1	12060	Swedish nfs
+ess11	anctrya1	12068	Swedish city or region nec
+ess11	anctrya1	12069	Swedish nec
+ess11	anctrya1	12990	North European nec
+ess11	anctrya1	13000	South European
+ess11	anctrya1	13010	Basque
+ess11	anctrya1	13020	Greek Cypriot nfs
+ess11	anctrya1	13028	Greek Cypriot city or region nec
+ess11	anctrya1	13029	Greek Cypriot nec
+ess11	anctrya1	13030	Greek nfs
+ess11	anctrya1	13031	Greek Muslim
+ess11	anctrya1	13038	Greek city or region nec
+ess11	anctrya1	13039	Greek nec
+ess11	anctrya1	13040	Italian nfs
+ess11	anctrya1	13041	Ladin
+ess11	anctrya1	13042	Sicilian
+ess11	anctrya1	13043	South Tyrolian
+ess11	anctrya1	13047	Italian diaspora/ethnic Italian
+ess11	anctrya1	13048	Italian city or region nec
+ess11	anctrya1	13049	Italian nec
+ess11	anctrya1	13050	Maltese
+ess11	anctrya1	13060	Portuguese nfs
+ess11	anctrya1	13068	Portuguese city or region nec
+ess11	anctrya1	13069	Portuguese nec
+ess11	anctrya1	13070	Spanish nfs
+ess11	anctrya1	13071	Andalusian
+ess11	anctrya1	13072	Balearic
+ess11	anctrya1	13073	Canarian
+ess11	anctrya1	13074	Catalan
+ess11	anctrya1	13075	Galician
+ess11	anctrya1	13076	Navarran
+ess11	anctrya1	13077	Valencian
+ess11	anctrya1	13078	Spanish city or region nec
+ess11	anctrya1	13079	Spanish nec
+ess11	anctrya1	13990	South European nec
+ess11	anctrya1	14000	South-East European
+ess11	anctrya1	14010	Albanian nfs
+ess11	anctrya1	14018	Albanian city or region nec
+ess11	anctrya1	14019	Albanian nec
+ess11	anctrya1	14020	Bosniak/Bosnian
+ess11	anctrya1	14030	Bulgarian nfs
+ess11	anctrya1	14031	Bulgarian Muslim
+ess11	anctrya1	14038	Bulgarian city or region nec
+ess11	anctrya1	14039	Bulgarian nec
+ess11	anctrya1	14040	Croatian nfs
+ess11	anctrya1	14048	Croatian city or region nec
+ess11	anctrya1	14049	Croatian nec
+ess11	anctrya1	14050	Kosovar nfs
+ess11	anctrya1	14058	Kosovar city or region nec
+ess11	anctrya1	14059	Kosovar nec
+ess11	anctrya1	14060	Macedonian nfs
+ess11	anctrya1	14061	Macedonian Muslim
+ess11	anctrya1	14068	Macedonian city or region nec
+ess11	anctrya1	14069	Macedonian nec
+ess11	anctrya1	14070	Moldovan
+ess11	anctrya1	14080	Montenegrin nfs
+ess11	anctrya1	14081	Montenegrin Muslim
+ess11	anctrya1	14088	Montenegrin city or region nec
+ess11	anctrya1	14089	Montenegrin nec
+ess11	anctrya1	14090	Romanian nfs
+ess11	anctrya1	14098	Romanian city or region nec
+ess11	anctrya1	14099	Romanian nec
+ess11	anctrya1	14100	Roma/Sinti
+ess11	anctrya1	14110	Serbian nfs
+ess11	anctrya1	14111	Bosnian Serb
+ess11	anctrya1	14117	Non-migrant Serbs living outside of Serbia
+ess11	anctrya1	14119	Serbian nec
+ess11	anctrya1	14120	Slovene nfs
+ess11	anctrya1	14128	Slovenian city or region nec
+ess11	anctrya1	14129	Slovene nec
+ess11	anctrya1	14130	Vlach
+ess11	anctrya1	14140	Ashkali/Balkan Egyptian
+ess11	anctrya1	14150	Gorani
+ess11	anctrya1	14160	Yugoslav
+ess11	anctrya1	14170	Bunjevac
+ess11	anctrya1	14990	South-East European nec
+ess11	anctrya1	15000	East European
+ess11	anctrya1	15010	Belarusian
+ess11	anctrya1	15020	Czech nfs
+ess11	anctrya1	15028	Czech city or region nec
+ess11	anctrya1	15029	Czech nec
+ess11	anctrya1	15030	Estonian nfs
+ess11	anctrya1	15038	Estonian city or region nec
+ess11	anctrya1	15039	Estonian nec
+ess11	anctrya1	15040	Hungarian nfs
+ess11	anctrya1	15047	Hungarian diaspora/ethnic Hungarian
+ess11	anctrya1	15048	Hungarian city or region nec
+ess11	anctrya1	15049	Hungarian nec
+ess11	anctrya1	15050	Latvian nfs
+ess11	anctrya1	15051	Latgalian
+ess11	anctrya1	15058	Latvian city or region nec
+ess11	anctrya1	15059	Latvian nec
+ess11	anctrya1	15060	Lithuanian nfs
+ess11	anctrya1	15068	Lithuanian city or region nec
+ess11	anctrya1	15069	Lithuanian nec
+ess11	anctrya1	15080	Moravian
+ess11	anctrya1	15090	Polish nfs
+ess11	anctrya1	15091	Lemko
+ess11	anctrya1	15092	Karaim
+ess11	anctrya1	15093	Kashubian
+ess11	anctrya1	15098	Polish city or region nec
+ess11	anctrya1	15099	Polish nec
+ess11	anctrya1	15100	Ruthenian/Rusyn
+ess11	anctrya1	15110	Russian nfs
+ess11	anctrya1	15111	Estonian Russian
+ess11	anctrya1	15112	Latvian Russian
+ess11	anctrya1	15113	Ukrainian Russian
+ess11	anctrya1	15117	Russian diaspora/ethnic Russian
+ess11	anctrya1	15118	Russian city or region nec
+ess11	anctrya1	15119	Russian nec
+ess11	anctrya1	15120	Silesian
+ess11	anctrya1	15130	Slovak nfs
+ess11	anctrya1	15138	Slovak city or region nec
+ess11	anctrya1	15139	Slovak nec
+ess11	anctrya1	15140	Ukrainian nfs
+ess11	anctrya1	15148	Ukrainian city or region nec
+ess11	anctrya1	15149	Ukrainian nec
+ess11	anctrya1	15150	Sorbian/Wendish
+ess11	anctrya1	15990	East European nec
+ess11	anctrya1	20000	North African, Middle Eastern and Central Asian
+ess11	anctrya1	21000	Arab
+ess11	anctrya1	21010	Algerian
+ess11	anctrya1	21020	Arab Israeli
+ess11	anctrya1	21030	Bahraini
+ess11	anctrya1	21040	Bedouin
+ess11	anctrya1	21050	Egyptian
+ess11	anctrya1	21060	Emirati
+ess11	anctrya1	21070	Iraqi
+ess11	anctrya1	21080	Jordanian
+ess11	anctrya1	21090	Kuwaiti
+ess11	anctrya1	21100	Lebanese
+ess11	anctrya1	21110	Libyan
+ess11	anctrya1	21120	Mauritanian
+ess11	anctrya1	21130	Moroccan
+ess11	anctrya1	21140	Omani
+ess11	anctrya1	21150	Palestinian
+ess11	anctrya1	21160	Qatari
+ess11	anctrya1	21170	Sahrawi/Sahraoui
+ess11	anctrya1	21180	Saudi Arabian
+ess11	anctrya1	21190	Syrian
+ess11	anctrya1	21200	Tunisian
+ess11	anctrya1	21210	Yemeni
+ess11	anctrya1	21220	Muslim nfs
+ess11	anctrya1	21990	Arab nec
+ess11	anctrya1	22000	Jewish
+ess11	anctrya1	22010	Jewish Israeli nfs
+ess11	anctrya1	22011	Ashkenazi
+ess11	anctrya1	22012	Sephardi
+ess11	anctrya1	22013	Mizrahi
+ess11	anctrya1	22990	Jewish nec
+ess11	anctrya1	23000	Turkish
+ess11	anctrya1	23001	Turkish Cypriot
+ess11	anctrya1	23007	Turkish diaspora/ethnic Turk
+ess11	anctrya1	23008	Turkish city or region nec
+ess11	anctrya1	23009	Turkish nec
+ess11	anctrya1	24000	Iranian and Central Asian
+ess11	anctrya1	24010	Afghan
+ess11	anctrya1	24020	Azeri/Azerbaijani
+ess11	anctrya1	24030	Hazara
+ess11	anctrya1	24040	Iranian
+ess11	anctrya1	24050	Kazakh
+ess11	anctrya1	24060	Kyrgyz
+ess11	anctrya1	24070	Pathan
+ess11	anctrya1	24080	Tajik
+ess11	anctrya1	24090	Tatar
+ess11	anctrya1	24100	Turkmen
+ess11	anctrya1	24110	Uighur
+ess11	anctrya1	24120	Uzbek
+ess11	anctrya1	24130	Bashkir
+ess11	anctrya1	24140	Chuvash
+ess11	anctrya1	24150	Mordva
+ess11	anctrya1	24160	Avar
+ess11	anctrya1	24170	Chechen
+ess11	anctrya1	24990	Iranian and Central Asian nec
+ess11	anctrya1	25000	Christian Caucasus
+ess11	anctrya1	25010	Armenian
+ess11	anctrya1	25060	Georgian nfs
+ess11	anctrya1	25068	Georgian city or region nec
+ess11	anctrya1	25069	Georgian nec
+ess11	anctrya1	25130	Ossetian
+ess11	anctrya1	25990	Christian Caucasus nec
+ess11	anctrya1	29000	Other North African and Middle Eastern
+ess11	anctrya1	29010	Assyrian/Chaldean
+ess11	anctrya1	29020	Berber
+ess11	anctrya1	29030	Coptic
+ess11	anctrya1	29040	Druze
+ess11	anctrya1	29050	Israeli nfs
+ess11	anctrya1	29058	Israeli city or region nec
+ess11	anctrya1	29059	Israeli nec
+ess11	anctrya1	29060	Kurdish
+ess11	anctrya1	29070	Mandaean
+ess11	anctrya1	29080	Maronite
+ess11	anctrya1	29090	Yazidi
+ess11	anctrya1	29990	Other North African and Middle Eastern nec
+ess11	anctrya1	30000	Sub-Saharan African
+ess11	anctrya1	31000	West and Central African
+ess11	anctrya1	31010	Akan
+ess11	anctrya1	31020	Angolan
+ess11	anctrya1	31030	Beninese
+ess11	anctrya1	31040	Bissau-Guinean
+ess11	anctrya1	31050	Burkinabe
+ess11	anctrya1	31060	Burundian
+ess11	anctrya1	31070	Cabo Verdean
+ess11	anctrya1	31080	Cameroonian
+ess11	anctrya1	31090	Central African
+ess11	anctrya1	31100	Chadian
+ess11	anctrya1	31110	Congolese
+ess11	anctrya1	31120	Ghanaian
+ess11	anctrya1	31130	Guinean
+ess11	anctrya1	31140	Ivorian
+ess11	anctrya1	31150	Liberian
+ess11	anctrya1	31160	Malian
+ess11	anctrya1	31170	Nigerian
+ess11	anctrya1	31180	Rwandan
+ess11	anctrya1	31190	Senegalese
+ess11	anctrya1	31200	Sierra Leonean
+ess11	anctrya1	31210	Yoruban
+ess11	anctrya1	31990	West and Central African nec
+ess11	anctrya1	32000	Africa's Horn
+ess11	anctrya1	32010	Afar
+ess11	anctrya1	32020	Amhara
+ess11	anctrya1	32030	Djiboutian
+ess11	anctrya1	32040	Eritrean
+ess11	anctrya1	32050	Ethiopian
+ess11	anctrya1	32060	Fur
+ess11	anctrya1	32070	Nubian
+ess11	anctrya1	32080	Oromo
+ess11	anctrya1	32090	Somali
+ess11	anctrya1	32100	Sudanese
+ess11	anctrya1	32110	Tigre
+ess11	anctrya1	32120	Tigray-Tigrinya
+ess11	anctrya1	32990	Africa's Horn nec
+ess11	anctrya1	33000	East and South African
+ess11	anctrya1	33010	Comoran
+ess11	anctrya1	33020	Dinka
+ess11	anctrya1	33030	Kenyan
+ess11	anctrya1	33040	Malawian
+ess11	anctrya1	33050	Masai
+ess11	anctrya1	33060	Motswana
+ess11	anctrya1	33070	Mozambican
+ess11	anctrya1	33080	Nuer
+ess11	anctrya1	33090	Seychellois
+ess11	anctrya1	33100	South African nfs
+ess11	anctrya1	33101	Afrikaaner
+ess11	anctrya1	33102	British South African
+ess11	anctrya1	33109	South African nec
+ess11	anctrya1	33110	Tanzanian
+ess11	anctrya1	33120	Ugandan
+ess11	anctrya1	33130	Zambian
+ess11	anctrya1	33140	Zimbabwean
+ess11	anctrya1	33150	Zulu
+ess11	anctrya1	33160	Malagasy
+ess11	anctrya1	33990	East and South African nec
+ess11	anctrya1	40000	South and South-East Asian
+ess11	anctrya1	41000	South Asian
+ess11	anctrya1	41010	Bangladeshi
+ess11	anctrya1	41020	Bhutanese
+ess11	anctrya1	41030	Indian nfs
+ess11	anctrya1	41031	Bengali
+ess11	anctrya1	41032	Gujerati
+ess11	anctrya1	41033	Malayali
+ess11	anctrya1	41034	Punjabi
+ess11	anctrya1	41035	Sikh
+ess11	anctrya1	41036	Telegu
+ess11	anctrya1	41037	Indian diaspora
+ess11	anctrya1	41038	Indian city or region nec
+ess11	anctrya1	41039	Indian nec
+ess11	anctrya1	41040	Kashmiri
+ess11	anctrya1	41050	Maldivian
+ess11	anctrya1	41060	Mauritian
+ess11	anctrya1	41070	Nepalese
+ess11	anctrya1	41080	Pakistani nfs
+ess11	anctrya1	41081	Sindhi
+ess11	anctrya1	41088	Pakistani city or region nec
+ess11	anctrya1	41089	Pakistani nec
+ess11	anctrya1	41090	Parsi
+ess11	anctrya1	41100	Rohingya
+ess11	anctrya1	41110	Sri Lankan nfs
+ess11	anctrya1	41111	Sinhalese
+ess11	anctrya1	41112	Burgher
+ess11	anctrya1	41118	Sri Lankan city or region nec
+ess11	anctrya1	41119	Sri Lankan nec
+ess11	anctrya1	41120	Tamil
+ess11	anctrya1	41990	South Asian nec
+ess11	anctrya1	42000	Mainland and Buddhist South-East Asian
+ess11	anctrya1	42010	Balinese
+ess11	anctrya1	42020	Burmese/Bamar
+ess11	anctrya1	42030	Hmong
+ess11	anctrya1	42040	Karen
+ess11	anctrya1	42050	Khmer
+ess11	anctrya1	42060	Lao
+ess11	anctrya1	42070	Mon
+ess11	anctrya1	42080	Thai
+ess11	anctrya1	42090	Vietnamese
+ess11	anctrya1	42990	Mainland and Buddhist South-East Asian nec
+ess11	anctrya1	43000	Maritime and Muslim South-East Asian
+ess11	anctrya1	43010	Bruneian
+ess11	anctrya1	43020	Indonesian nfs
+ess11	anctrya1	43021	Acehnese
+ess11	anctrya1	43022	Javanese
+ess11	anctrya1	43023	Madurese
+ess11	anctrya1	43024	Moluccan
+ess11	anctrya1	43025	Sundanese
+ess11	anctrya1	43028	Indonesian city or region nec
+ess11	anctrya1	43029	Indonesian nec
+ess11	anctrya1	43030	Malay nfs
+ess11	anctrya1	43031	Kadazan
+ess11	anctrya1	43039	Malay nec
+ess11	anctrya1	43990	Maritime and Muslim South-East Asian nec
+ess11	anctrya1	44000	Maritime and Christian South-East Asian
+ess11	anctrya1	44010	Filipino
+ess11	anctrya1	44020	Timorese
+ess11	anctrya1	44990	Maritime and Christian South-East Asian nec
+ess11	anctrya1	50000	East Asian
+ess11	anctrya1	51000	Chinese Asian
+ess11	anctrya1	51010	Chinese nfs
+ess11	anctrya1	51011	Hong Kong Chinese
+ess11	anctrya1	51012	Chinese diaspora
+ess11	anctrya1	51019	Chinese nec
+ess11	anctrya1	51020	Singaporean Chinese
+ess11	anctrya1	51030	Taiwanese Chinese
+ess11	anctrya1	51990	Chinese Asian nec
+ess11	anctrya1	52000	North-East Asian
+ess11	anctrya1	52010	Japanese nfs
+ess11	anctrya1	52011	Ainu
+ess11	anctrya1	52012	Burakamin
+ess11	anctrya1	52019	Japanese nec
+ess11	anctrya1	52020	Korean
+ess11	anctrya1	52030	Mongolian
+ess11	anctrya1	52040	Tibetan
+ess11	anctrya1	52990	North-East Asian nec
+ess11	anctrya1	60000	Latin American
+ess11	anctrya1	60010	Amerindian (indigenous peoples of South and Central America nec)
+ess11	anctrya1	61000	South American
+ess11	anctrya1	61020	Argentinian
+ess11	anctrya1	61030	Aymara
+ess11	anctrya1	61040	Bolivian
+ess11	anctrya1	61050	Brazilian
+ess11	anctrya1	61060	Chilean
+ess11	anctrya1	61070	Colombian
+ess11	anctrya1	61080	Ecuadorian
+ess11	anctrya1	61090	Paraguayan
+ess11	anctrya1	61100	Peruvian
+ess11	anctrya1	61110	Quechuan
+ess11	anctrya1	61120	Uruguayan
+ess11	anctrya1	61130	Venezuelan
+ess11	anctrya1	61990	South American nec
+ess11	anctrya1	62000	Central American
+ess11	anctrya1	62010	Costa Rican
+ess11	anctrya1	62020	Cuban
+ess11	anctrya1	62030	Dominican (Dominican Republic)
+ess11	anctrya1	62050	Guatemalan
+ess11	anctrya1	62060	Honduran
+ess11	anctrya1	62070	Mayan
+ess11	anctrya1	62080	Mexican
+ess11	anctrya1	62090	Nicaraguan
+ess11	anctrya1	62100	Panamanian
+ess11	anctrya1	62110	Puerto Rican
+ess11	anctrya1	62120	Salvadorean
+ess11	anctrya1	62990	Central American nec
+ess11	anctrya1	70000	Caribbean
+ess11	anctrya1	71000	English-speaking Caribbean
+ess11	anctrya1	71010	Anguillan
+ess11	anctrya1	71020	Antiguan
+ess11	anctrya1	71030	Bahamian
+ess11	anctrya1	71040	Barbadian
+ess11	anctrya1	71050	Barbudan
+ess11	anctrya1	71060	Dominican (Dominica)
+ess11	anctrya1	71070	Guyanese
+ess11	anctrya1	71080	Jamaican
+ess11	anctrya1	71090	Trinidadian
+ess11	anctrya1	71990	English-speaking Caribbean nec
+ess11	anctrya1	72000	French or Dutch-speaking Caribbean
+ess11	anctrya1	72010	Antillais
+ess11	anctrya1	72020	Aruban
+ess11	anctrya1	72030	Curacaoan
+ess11	anctrya1	72040	Haitian
+ess11	anctrya1	72050	Surinamese
+ess11	anctrya1	72990	French or Dutch-speaking Caribbean nec
+ess11	anctrya1	80000	North American and Australasian
+ess11	anctrya1	81000	North American
+ess11	anctrya1	81010	American nfs
+ess11	anctrya1	81011	African American
+ess11	anctrya1	81012	Hispanic American
+ess11	anctrya1	81013	Asian American
+ess11	anctrya1	81019	American nec
+ess11	anctrya1	81020	Bermudan
+ess11	anctrya1	81030	Canadian nfs
+ess11	anctrya1	81031	Quebecois/French Canadian
+ess11	anctrya1	81032	Black Canadian
+ess11	anctrya1	81033	Asian Canadian
+ess11	anctrya1	81039	Canadian nec
+ess11	anctrya1	81040	Native North American Indian
+ess11	anctrya1	81990	North American nec
+ess11	anctrya1	82000	Australasian
+ess11	anctrya1	82010	Australian nfs
+ess11	anctrya1	82011	Australian Aboriginal
+ess11	anctrya1	82012	Australian South Sea Islander
+ess11	anctrya1	82013	Torres Strait Islander
+ess11	anctrya1	82019	Australian nec
+ess11	anctrya1	82020	Fijian/iTaukei
+ess11	anctrya1	82030	Maori
+ess11	anctrya1	82040	New Zealander
+ess11	anctrya1	82050	Papua New Guinean
+ess11	anctrya1	82060	Samoan
+ess11	anctrya1	82070	Tahitian (and other French Polynesian)
+ess11	anctrya1	82080	Tongan
+ess11	anctrya1	82990	Australasian nec
+ess11	anctrya1	444444	Not classifiable
+ess11	prtcleat	1	SPÖ
+ess11	prtcleat	2	ÖVP
+ess11	prtcleat	3	FPÖ
+ess11	prtcleat	4	JETZT
+ess11	prtcleat	5	Grüne
+ess11	prtcleat	6	KPÖ
+ess11	prtcleat	7	NEOS
+ess11	prtcleat	8	Other
+ess11	prtclebe	1	Groen!
+ess11	prtclebe	2	CD&V
+ess11	prtclebe	3	N-VA
+ess11	prtclebe	4	Sp.a (Vooruit)
+ess11	prtclebe	5	PVDA
+ess11	prtclebe	6	Vlaams Belang
+ess11	prtclebe	7	Open VLD
+ess11	prtclebe	8	cdH (Les Engagés)
+ess11	prtclebe	9	Ecolo
+ess11	prtclebe	10	MR
+ess11	prtclebe	11	PS
+ess11	prtclebe	12	PTB
+ess11	prtclebe	13	DéFI
+ess11	prtclebe	14	Other
+ess11	prtclfbg	1	Grazhdani za evropeysko razvitie na Balgariya – Sayuz na demokratichnite sili (GERB - SDS)
+ess11	prtclfbg	2	Balgarska sotsialisticheska partiya (BSP)
+ess11	prtclfbg	3	Dvizhenie za prava i svobodi (DPS)
+ess11	prtclfbg	4	Prodalzhavame Promyanata – Demokratichna Balgariya (PP-DB)
+ess11	prtclfbg	5	Ima takav narod
+ess11	prtclfbg	6	Vazrazhdane
+ess11	prtclfbg	7	Levitsata!
+ess11	prtclfbg	8	Bulgarski Vazhod
+ess11	prtclfbg	9	Natsionalno dvizhenie za stabilnost i vazhod (NDSV)
+ess11	prtclfbg	10	I do not support anyone
+ess11	prtclfbg	11	Other
+ess11	prtclbhr	1	Centar
+ess11	prtclbhr	2	Domovinski pokret
+ess11	prtclbhr	3	Fokus
+ess11	prtclbhr	4	GLAS - Građansko-liberalni savez
+ess11	prtclbhr	5	Hrvatska demokratska zajednica (HDZ)
+ess11	prtclbhr	6	Hrvatska demokršćanska stranka (HDS)
+ess11	prtclbhr	7	Hrvatska narodna stranka - Liberalni demokrati (HNS)
+ess11	prtclbhr	8	Hrvatska seljačka stranka (HSS)
+ess11	prtclbhr	9	Hrvatska socijalno liberalna stranka (HSLS)
+ess11	prtclbhr	10	Hrvatska stranka umirovljenika (HSU)
+ess11	prtclbhr	11	Hrvatski suverenisti
+ess11	prtclbhr	12	Istarski demokratski sabor (IDS)
+ess11	prtclbhr	13	Most nezavisnih lista (Most)
+ess11	prtclbhr	14	Možemo! - politička platforma
+ess11	prtclbhr	15	Narodna stranka – Reformista
+ess11	prtclbhr	16	Nova ljevica
+ess11	prtclbhr	17	Radnička fronta
+ess11	prtclbhr	18	Samostalna demokratska srpska stranka (SDSS)
+ess11	prtclbhr	19	Socijaldemokratska partija Hrvatske (SDP)
+ess11	prtclbhr	20	Other
+ess11	prtclccy	1	Generation Change
+ess11	prtclccy	2	Solidarity Movement (KINIMA ALLILEGII)
+ess11	prtclccy	3	Famagusta for Cyprus
+ess11	prtclccy	4	Progressive Party of Working People (AKEL)
+ess11	prtclccy	5	Awakening 2020
+ess11	prtclccy	6	Democratic Front (DIPA)
+ess11	prtclccy	7	Democratic Party (DIKO)
+ess11	prtclccy	8	Democratic Rally (DISY)
+ess11	prtclccy	9	National Popular Front (ELAM)
+ess11	prtclccy	10	Active Citizens – United Cypriot Hunters Movement
+ess11	prtclccy	11	The Cyprus Green Party
+ess11	prtclccy	12	Social Democrats (KS EDEK)
+ess11	prtclccy	13	Animal Party Cyprus
+ess11	prtclccy	14	Patriotic Coalition
+ess11	prtclccy	15	People's Breath
+ess11	prtclccy	16	Other
+ess11	prtcliee	1	Eesti Reformierakond
+ess11	prtcliee	2	Eesti Keskerakond
+ess11	prtcliee	3	Isamaa Erakond
+ess11	prtcliee	4	Sotsiaaldemokraatlik Erakond
+ess11	prtcliee	5	Erakond Eestimaa Rohelised
+ess11	prtcliee	6	Eesti Konservatiivne Rahvaerakond
+ess11	prtcliee	10	Üksikkandidaadid
+ess11	prtcliee	11	Eesti Vabaerakond
+ess11	prtcliee	14	Eesti 200
+ess11	prtcliee	16	Eestimaa Ühendatud Vasakpartei
+ess11	prtcliee	20	Parempoolsed
+ess11	prtcliee	35	Other
+ess11	prtclgfi	1	Social Democratic Party
+ess11	prtclgfi	2	The Centre Party
+ess11	prtclgfi	3	The National Coalition Party
+ess11	prtclgfi	4	The Swedish People's Party (SPP)
+ess11	prtclgfi	5	Christian Democrats
+ess11	prtclgfi	6	Green League
+ess11	prtclgfi	7	Left Alliance
+ess11	prtclgfi	8	True Finns
+ess11	prtclgfi	9	The Liberal Party - Freedom to Choose
+ess11	prtclgfi	10	Pirate Party
+ess11	prtclgfi	11	Animal Justice Party
+ess11	prtclgfi	12	Feminist Party
+ess11	prtclgfi	13	Citizens' Union
+ess11	prtclgfi	14	Finnish Reform Movement
+ess11	prtclgfi	15	Finnish People First
+ess11	prtclgfi	16	Movement Now
+ess11	prtclgfi	17	Open Party
+ess11	prtclgfi	18	Communist Party
+ess11	prtclgfi	19	Crystal Party
+ess11	prtclgfi	20	Power Belongs to the People
+ess11	prtclgfi	21	Freedom Alliance
+ess11	prtclgfi	22	Blue-and-Black Movement
+ess11	prtclgfi	23	För Åland
+ess11	prtclgfi	24	Other
+ess11	prtclgfr	1	PCF (Parti Communiste Français)
+ess11	prtclgfr	2	FI (La France Insoumise)
+ess11	prtclgfr	3	PS (Parti Socialiste)
+ess11	prtclgfr	4	EELV (Europe Ecologie Les Verts)
+ess11	prtclgfr	5	Renaissance (ex La République en Marche !)
+ess11	prtclgfr	6	Horizons
+ess11	prtclgfr	7	MODEM (Mouvement Démocrate)
+ess11	prtclgfr	8	LR (Les Républicains)
+ess11	prtclgfr	9	Le Rassemblement National (RN, ex Front National)
+ess11	prtclgfr	10	Reconquête !
+ess11	prtclgfr	31	Autre
+ess11	prtclgde	1	Christian Democratic Union/Christian Social Union (CDU/CSU)
+ess11	prtclgde	2	Social Democratic Party (SPD)
+ess11	prtclgde	3	The Left (Die Linke)
+ess11	prtclgde	4	Alliance 90/The Greens (Bündnis 90/Die Grünen)
+ess11	prtclgde	5	Free Democratic Party (FDP)
+ess11	prtclgde	6	Alternative for Germany (AFD)
+ess11	prtclgde	7	Free Voters (Freie Wähler)
+ess11	prtclgde	8	Grassroots Democratic Party of Germany (dieBasis)
+ess11	prtclgde	9	Party for Labour, Rule of Law, Animal Protection, Promotion of Elites and Grassroots Democratic Initiative (Die PARTEI)
+ess11	prtclgde	55	Other
+ess11	prtclegr	1	ΝΔ
+ess11	prtclegr	2	ΣΥΡΙΖΑ
+ess11	prtclegr	3	ΚΙΝΑ.ΑΛ
+ess11	prtclegr	4	ΚΚΕ
+ess11	prtclegr	5	Ελληνική Λύση
+ess11	prtclegr	6	Σπαρτιάτες
+ess11	prtclegr	7	Νίκη
+ess11	prtclegr	8	Πλεύση Ελευθερίας
+ess11	prtclegr	9	Ανταρσία
+ess11	prtclegr	10	Νεά Αριστερά
+ess11	prtclegr	11	ΜέΡΑ25
+ess11	prtclegr	12	ΛΑΟΣ
+ess11	prtclegr	13	Οικολόγοι Πράσινοι
+ess11	prtclihu	1	Jobbik (Jobbik Magyarországért Mozgalom)
+ess11	prtclihu	2	Momentum Mozgalom
+ess11	prtclihu	3	MSZP (Magyar Szocialista Párt)
+ess11	prtclihu	4	LMP (Lehet Más A Politika)
+ess11	prtclihu	5	Párbeszéd (Párbeszéd Magyarországért Párt)
+ess11	prtclihu	6	NÉP (Normális Élet Pártja)
+ess11	prtclihu	7	MKKP (Magyar Kétfarkú Kutya Párt)
+ess11	prtclihu	8	MEMO (Megoldás Mozgalom)
+ess11	prtclihu	9	Mi Hazánk Mozgalom
+ess11	prtclihu	10	Fidesz (Fidesz Magyar Polgári Párt)
+ess11	prtclihu	11	KDNP (Kereszténydemokrata Néppárt)
+ess11	prtclihu	12	DK (Demokratikus Koalíció)
+ess11	prtclihu	55	Other
+ess11	prtcleis	1	Ábyrga framtíð
+ess11	prtcleis	2	Flokk fólksins
+ess11	prtcleis	3	Framsóknarflokkinn
+ess11	prtcleis	4	Frjálslynda lýðræðisflokkinn
+ess11	prtcleis	5	Miðflokkinn
+ess11	prtcleis	6	Pírata
+ess11	prtcleis	7	Samfylkinguna
+ess11	prtcleis	8	Sjálfstæðisflokkinn
+ess11	prtcleis	9	Sósíalistaflokkurinn
+ess11	prtcleis	10	Viðreisn
+ess11	prtcleis	11	Vinstri hreyfinguna - grænt framboð
+ess11	prtclfie	1	Fianna Fáil
+ess11	prtclfie	2	Fine Gael
+ess11	prtclfie	3	Labour
+ess11	prtclfie	4	Sinn Féin
+ess11	prtclfie	5	Independent
+ess11	prtclfie	6	Green Party
+ess11	prtclfie	7	Socialist Party
+ess11	prtclfie	8	Solidarity/People Before Profit (Solidarity/PBP)
+ess11	prtclfie	9	RENUA Ireland
+ess11	prtclfie	10	Aontu
+ess11	prtclfie	11	Independents4Change
+ess11	prtclfie	12	Social Democrats
+ess11	prtclfie	13	Workers' Party
+ess11	prtclfie	14	Other
+ess11	prtclfil	1	HaLikud
+ess11	prtclfil	2	Yisrael Beiteinu
+ess11	prtclfil	3	Yesh Atid
+ess11	prtclfil	4	Ha'Zionut Ha'Datit
+ess11	prtclfil	5	HaMahane HaMamlakht
+ess11	prtclfil	6	Mifleget HaAvoda HaYisraelit (The Israeli Labor Party)
+ess11	prtclfil	7	Meretz
+ess11	prtclfil	8	Shas
+ess11	prtclfil	9	Yahadut HaTora (United Torah Judaism)
+ess11	prtclfil	10	Ra'am (led by Mansour Abbas)
+ess11	prtclfil	11	Hadash–Ta'al
+ess11	prtclfil	12	Balad
+ess11	prtclfil	13	HaBayit HaYehudi
+ess11	prtclfil	20	Other
+ess11	prtclfit	1	Fratelli d'Italia
+ess11	prtclfit	2	Partido Democratico (PD)
+ess11	prtclfit	3	Movimento 5 Stelle
+ess11	prtclfit	4	Lega
+ess11	prtclfit	5	Forza Italia
+ess11	prtclfit	6	Terzo Polo (Azione-Italia Viva)
+ess11	prtclfit	7	Alleanza Verdi e Sinistra
+ess11	prtclfit	8	+ Europa
+ess11	prtclfit	9	Italexit
+ess11	prtclfit	10	Unione Popolare
+ess11	prtclfit	11	Italia Sovrana e Popolare
+ess11	prtclfit	31	Altro
+ess11	prtclblv	1	Jaunā Vienotība
+ess11	prtclblv	2	Latvijas Krievu savienība
+ess11	prtclblv	3	Zaļo un Zemnieku savienība
+ess11	prtclblv	4	Tautas kalpi Latvijai
+ess11	prtclblv	5	Suverēnā vara
+ess11	prtclblv	6	Kristīgi Progresīvā Partija
+ess11	prtclblv	7	Sociāldemokrātiskā partija 'Saskaņa'
+ess11	prtclblv	8	Politiskā partija 'Stabilitātei!'
+ess11	prtclblv	9	Politiskā partija 'Tautas varas spēks'
+ess11	prtclblv	10	Partija 'Vienoti Latvijai'
+ess11	prtclblv	11	Nacionālā apvienība 'Visu Latvijai!' - 'Tēvzemei un Brīvībai/LNNK'
+ess11	prtclblv	12	Latvija pirmajā vietā
+ess11	prtclblv	13	Konservatīvie
+ess11	prtclblv	14	Politiskā partija 'Katram un katrai'
+ess11	prtclblv	15	Progresīvie
+ess11	prtclblv	16	Attīstībai/Par!
+ess11	prtclblv	17	Apvienība Latvijai
+ess11	prtclblv	18	Apvienotais saraksts — Latvijas Zaļā partija, Latvijas Reģionu Apvienība, Liepājas partija
+ess11	prtclblv	19	Politiskā partija 'Republika'
+ess11	prtclblv	20	Other
+ess11	prtclclt	1	Homeland Union - Lithuanian Christian Democrats (TS-LKD)
+ess11	prtclclt	2	Lithuanian Peasant and Greens Union (LVZS)
+ess11	prtclclt	3	Labour Party (DP)
+ess11	prtclclt	4	Lithuanian Social Democratic Party (LSDP)
+ess11	prtclclt	5	Freedom Party (LP)
+ess11	prtclclt	6	Liberals' Movement of the Republic of Lithuania (LRLS)
+ess11	prtclclt	7	Electoral Action of Poles in Lithuania-Christian Families Alliance (LLRA-KSS)
+ess11	prtclclt	8	Social Democratic Labour Party of Lithuania (LSDDP)
+ess11	prtclclt	9	Centre Party - Nationalists (CPT)
+ess11	prtclclt	10	National Alliance (NS)
+ess11	prtclclt	11	Party 'Freedom and Justice' (LT)
+ess11	prtclclt	12	Lithuanian Greens Party (LZP)
+ess11	prtclclt	13	Political Party 'The Way of Courage' (DK)
+ess11	prtclclt	14	Party 'Lithuania - For everyone' (LV)
+ess11	prtclclt	15	Christian Union (KS)
+ess11	prtclclt	16	Union of Intergenerational Solidarity - Cohesion for Lithuania (KSSL)
+ess11	prtclclt	17	Lithuanian People's Party (LLP)
+ess11	prtclclt	65	Other
+ess11	prtclbme	1	Demokratska partija socijalista (DPS)
+ess11	prtclbme	2	Pokret Evropa sad
+ess11	prtclbme	3	Socijaldemokrate Crne Gore (SD)
+ess11	prtclbme	4	Socijalistička narodna partija (SNP)
+ess11	prtclbme	5	Demokratski front (DF)
+ess11	prtclbme	6	Liberalna partija Crne Gore (LPCG)
+ess11	prtclbme	7	Demokratski savez DEMOS
+ess11	prtclbme	8	Ujedinjena Crna Gora (UCG)
+ess11	prtclbme	9	Demokratska Crna Gora - DEMOKRATE
+ess11	prtclbme	10	Ujedinjena reformska akcija (URA)
+ess11	prtclbme	11	Bošnjačka stranka (BS)
+ess11	prtclbme	12	Demokratski savez u Crnoj Gori (DSCG)
+ess11	prtclbme	13	Demokratska unija Albanaca (DUA)
+ess11	prtclbme	14	Albanska alternativa (AA)
+ess11	prtclbme	15	FORCA
+ess11	prtclbme	16	Demokratski savez Albanaca
+ess11	prtclbme	17	Hrvatska građanska inicijativa (HGI)
+ess11	prtclbme	18	Nova Srpska demokratija
+ess11	prtclbme	19	Radnicka partija
+ess11	prtclbme	20	Demokratska narodna partija Crne Gore
+ess11	prtclbme	21	Other
+ess11	prtclhnl	1	People's Party for Freedom and Democracy
+ess11	prtclhnl	2	Labour Party
+ess11	prtclhnl	3	Party for Freedom
+ess11	prtclhnl	4	Socialist Party
+ess11	prtclhnl	5	Christian Democratic Appeal
+ess11	prtclhnl	6	Democrats '66
+ess11	prtclhnl	7	Christian Union
+ess11	prtclhnl	8	Green Left
+ess11	prtclhnl	9	Reformed Political Party
+ess11	prtclhnl	10	Party for the Animals
+ess11	prtclhnl	11	50PLUS
+ess11	prtclhnl	12	DENK
+ess11	prtclhnl	13	Forum for Democracy
+ess11	prtclhnl	14	Artikel1/Bij1
+ess11	prtclhnl	15	Volt
+ess11	prtclhnl	16	JA21
+ess11	prtclhnl	17	BoerBurgerBeweging
+ess11	prtclhnl	18	Omtzigt/NSC
+ess11	prtclhnl	31	Other
+ess11	prtclcno	1	Rødt
+ess11	prtclcno	2	Sosialistisk Venstreparti
+ess11	prtclcno	3	Arbeiderpartiet
+ess11	prtclcno	4	Venstre
+ess11	prtclcno	5	Kristelig Folkeparti
+ess11	prtclcno	6	Senterpartiet
+ess11	prtclcno	7	Høyre
+ess11	prtclcno	8	Fremskrittspartiet
+ess11	prtclcno	9	Miljøpartiet De Grønne
+ess11	prtclcno	10	Pasientfokus
+ess11	prtclcno	11	Other
+ess11	prtcljpl	1	Platforma Obywatelska
+ess11	prtcljpl	2	Prawo i Sprawiedliwość
+ess11	prtcljpl	3	Lewica Razem
+ess11	prtcljpl	4	Konfederacja Wolność i Niepodległość
+ess11	prtcljpl	5	Nowa Lewica
+ess11	prtcljpl	6	Polskie Stronnictwo Ludowe
+ess11	prtcljpl	7	Suwerenna Polska
+ess11	prtcljpl	8	Polska 2050
+ess11	prtcljpl	9	Other
+ess11	prtclgpt	1	A - Aliança
+ess11	prtclgpt	2	ADN - Alternativa Democrática Nacional
+ess11	prtclgpt	3	B.E. - Bloco de Esquerda
+ess11	prtclgpt	4	CDS-PP - CDS-Partido Popular
+ess11	prtclgpt	5	CHEGA
+ess11	prtclgpt	6	IL - Iniciativa Liberal
+ess11	prtclgpt	7	JPP - Juntos pelo Povo
+ess11	prtclgpt	8	L - LIVRE
+ess11	prtclgpt	9	MAS - Movimento Alternativa Socialista
+ess11	prtclgpt	10	NC - Nós, Cidadãos!
+ess11	prtclgpt	11	PPV/CDC - Partido Cidadania e Democracia Cristã
+ess11	prtclgpt	12	PCTP/MRPP - Partido Comunista dos Trabalhadores Portugueses
+ess11	prtclgpt	13	PCP- Partido Comunista Português
+ess11	prtclgpt	14	MPT - Partido da Terra
+ess11	prtclgpt	15	PEV - Partido Ecologista os Verdes
+ess11	prtclgpt	16	Ergue-te (ex-PNR - Partido Nacional Renovador)
+ess11	prtclgpt	17	PAN - Pessoas-Animais-Natureza
+ess11	prtclgpt	18	PPM - Partido Popular Monárquico
+ess11	prtclgpt	19	PPD/PSD - Partido Social Democrata
+ess11	prtclgpt	20	PS - Partido Socialista
+ess11	prtclgpt	21	PTP - Partido Trabalhista Português
+ess11	prtclgpt	22	PURP - Partido Unido dos Reformados e Pensionistas
+ess11	prtclgpt	23	R.I.R. - Reagir Incluir Reciclar
+ess11	prtclgpt	24	VP – Volt Portugal
+ess11	prtclgpt	25	Other
+ess11	prtclbrs	1	Demokratska stranka
+ess11	prtclbrs	2	Demokratski savez Hrvata u Vojvodini
+ess11	prtclbrs	3	Dosta je bilo
+ess11	prtclbrs	4	Jedinstvena Srbija
+ess11	prtclbrs	5	Liberalno demokratska partija
+ess11	prtclbrs	6	Liga socijaldemokrata Vojvodine
+ess11	prtclbrs	7	Narodna seljačka stranka
+ess11	prtclbrs	8	Narodna stranka
+ess11	prtclbrs	9	Narodni pokret Srbije
+ess11	prtclbrs	10	Nova Demokratska stranka Srbije
+ess11	prtclbrs	11	Partija ujedinjenih penzionera, poljoprivrednika i proletera Srbije
+ess11	prtclbrs	12	Pokret obnove kraljevine Srbije
+ess11	prtclbrs	13	Pokret slobodnih građana
+ess11	prtclbrs	14	Pokret socijalista
+ess11	prtclbrs	15	Savez vojvođanskih Mađara
+ess11	prtclbrs	16	Socijaldemokratska stranka
+ess11	prtclbrs	17	Socijalistička partija Srbije
+ess11	prtclbrs	18	Srbija centar - SRCE
+ess11	prtclbrs	19	Srpska napredna stranka
+ess11	prtclbrs	20	Srpska radikalna stranka
+ess11	prtclbrs	21	Srpska stranka Zavetnici
+ess11	prtclbrs	22	Srpski pokret Dveri
+ess11	prtclbrs	23	Srpski pokret obnove
+ess11	prtclbrs	24	Stranka demokratske akcije Sandžaka
+ess11	prtclbrs	25	Stranka pravde i pomirenja
+ess11	prtclbrs	26	Stranka slobode i pravde
+ess11	prtclbrs	27	Zajedno (Zajedno za Srbiju, Ekološki ustanak i Skupština slobodne Srbije)
+ess11	prtclbrs	28	Zeleno-levi front
+ess11	prtclbrs	31	Other
+ess11	prtclesk	1	Obyčajní Ľudia a nezávislé osobnosti
+ess11	prtclesk	2	Smer – SD
+ess11	prtclesk	3	SME Rodina
+ess11	prtclesk	4	ĽS Naše Slovensko
+ess11	prtclesk	5	Pogresívne Slovensko - Spolu
+ess11	prtclesk	6	Sloboda a Solidarita (SaS)
+ess11	prtclesk	7	Za ľudí
+ess11	prtclesk	8	Other
+ess11	prtclgsi	1	DESUS - Demokraticna stranka upokojencev Slovenije
+ess11	prtclgsi	2	Državljansko gibanje Resni.ca
+ess11	prtclgsi	3	Gibanje svoboda
+ess11	prtclgsi	4	L - Levica
+ess11	prtclgsi	5	LMŠ - Lista Marjana Šarca
+ess11	prtclgsi	6	NSI - Nova Slovenija – Kršcanski demokrati
+ess11	prtclgsi	7	Povežimo Slovenijo (Konkretno, Zeleni Slovenije, SLS, NLS, NS)
+ess11	prtclgsi	8	SDS - Slovenska demokratska stranka
+ess11	prtclgsi	9	SNS - Slovenska nacionalna stranka
+ess11	prtclgsi	10	SD - Socialni demokrati
+ess11	prtclgsi	11	SAB - Stranka Alenke Bratušek
+ess11	prtclgsi	12	Other
+ess11	prtclhes	1	PP
+ess11	prtclhes	2	PSOE
+ess11	prtclhes	3	VOX
+ess11	prtclhes	4	SUMAR
+ess11	prtclhes	5	ERC
+ess11	prtclhes	6	Junts x Cat
+ess11	prtclhes	7	EH-Bildu
+ess11	prtclhes	8	EAJ-PNV
+ess11	prtclhes	9	BNG
+ess11	prtclhes	10	Coalición Canaria
+ess11	prtclhes	11	UPN
+ess11	prtclhes	12	PACMA
+ess11	prtclhes	13	Unidas Podemos
+ess11	prtclhes	14	Izquierda Unida
+ess11	prtclhes	16	Ciudadanos
+ess11	prtclhes	17	CUP
+ess11	prtclhes	18	Compromís
+ess11	prtclhes	19	Drago Canarias
+ess11	prtclhes	20	Alianza Catalana
+ess11	prtclhes	50	Other
+ess11	prtclese	1	Centern
+ess11	prtclese	2	Liberalerna
+ess11	prtclese	3	Kristdemokraterna
+ess11	prtclese	4	Miljöpartiet de gröna
+ess11	prtclese	5	Moderata samlingspartiet
+ess11	prtclese	6	Socialdemokraterna
+ess11	prtclese	7	Vänsterpartiet
+ess11	prtclese	8	Sverigedemokraterna
+ess11	prtclese	9	Annat parti
+ess11	prtclhch	1	Swiss People's Party
+ess11	prtclhch	2	Social Democratic Party / Socialist Party
+ess11	prtclhch	3	FDP. The Liberals
+ess11	prtclhch	4	Green Party
+ess11	prtclhch	5	The Center (Fusion of Christian Democratic People's Party and Conservative Democratic Party)
+ess11	prtclhch	6	Green Liberal Party
+ess11	prtclhch	7	Evangelical People's Party
+ess11	prtclhch	8	Federal Democratic Union
+ess11	prtclhch	9	Ticino League
+ess11	prtclhch	10	Swiss Labour Party
+ess11	prtclhch	11	Small leftist parties (Solidarity, Together on the Left, Alternative Left)
+ess11	prtclhch	12	Center Left-CSP (former Christian Social Party)
+ess11	prtclhch	13	Liberal-Democratic Party (Basel)
+ess11	prtclhch	14	Movement of the Citizens of French-speaking Switzerland
+ess11	prtclhch	15	Pirate Party Switzerland
+ess11	prtclhch	16	Other
+ess11	prtcleua	1	Sluha Narodu
+ess11	prtcleua	2	Batkivschyna
+ess11	prtcleua	3	Yevropeiska solidarnist
+ess11	prtcleua	4	Holos
+ess11	prtcleua	5	Radykal'na partiia Oleha Liashka
+ess11	prtcleua	6	Syla i Chest
+ess11	prtcleua	7	Ukrains'ka stratehiia Hroismana
+ess11	prtcleua	8	Svoboda
+ess11	prtcleua	9	Other (Write in)
+ess11	prtcldgb	1	Conservative
+ess11	prtcldgb	2	Labour
+ess11	prtcldgb	3	Liberal Democrat
+ess11	prtcldgb	4	Scottish National Party
+ess11	prtcldgb	5	Plaid Cymru
+ess11	prtcldgb	6	Green Party
+ess11	prtcldgb	7	UK Independence Party
+ess11	prtcldgb	8	Brexit Party
+ess11	prtcldgb	9	Other
+ess11	prtcldgb	10	Ulster Unionist Party (nir)
+ess11	prtcldgb	11	Democratic Unionist Party (nir)
+ess11	prtcldgb	12	Sinn Féin (nir)
+ess11	prtcldgb	13	Social Democratic and Labour Party (nir)
+ess11	prtcldgb	14	Alliance Party (nir)
+ess11	prtcldgb	15	Traditional Unionist (nir)
+ess11	prtcldgb	16	Green Party (nir)
+ess11	prtcldgb	17	Independent(s) (nir)
+ess11	prtcldgb	18	People Before Profit Alliance (nir)
+ess11	prtcldgb	19	Progressive Unionist Party
+ess11	prtcldgb	20	Aontú (nir)
+ess11	prtcldgb	21	Northern Ireland Conservatives (nir)
+ess11	prtcldgb	22	Other (nir)

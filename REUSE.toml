@@ -1,0 +1,75 @@
+version = 1
+SPDX-PackageName = "polloi"
+SPDX-PackageDownloadLocation = "https://github.com/ailabhq/polloi"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 AILAB"
+SPDX-License-Identifier = "Apache-2.0"
+
+# hot_score() in src/polloi/sim/forum.py is adapted from OASIS; NOTICE has the details.
+[[annotations]]
+path = "src/polloi/sim/forum.py"
+precedence = "aggregate"
+SPDX-FileCopyrightText = ["2026 AILAB", "2023 CAMEL-AI.org"]
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = "src/polloi/ui/static/htmx.min.js"
+precedence = "override"
+SPDX-FileCopyrightText = "Big Sky Software"
+SPDX-License-Identifier = "0BSD"
+
+[[annotations]]
+path = "src/polloi/ui/static/vega.min.js"
+precedence = "override"
+SPDX-FileCopyrightText = [
+    "2015-2023 University of Washington Interactive Data Lab",
+    "2010-2026 Mike Bostock",
+    "2001 Robert Penner",
+    "2026 Mapbox",
+    "2012-2019 Michael Bostock",
+]
+SPDX-License-Identifier = "BSD-3-Clause AND ISC AND Unlicense AND 0BSD"
+
+[[annotations]]
+path = "src/polloi/ui/static/vega-lite.min.js"
+precedence = "override"
+SPDX-FileCopyrightText = "2015 University of Washington Interactive Data Lab"
+SPDX-License-Identifier = "BSD-3-Clause AND 0BSD"
+
+[[annotations]]
+path = "src/polloi/ui/static/vega-embed.min.js"
+precedence = "override"
+SPDX-FileCopyrightText = [
+    "2015 University of Washington Interactive Data Lab",
+    "2013, 2014, 2020 Joachim Wester",
+    "2014-2022 Simon Lydell",
+    "Isaac Z. Schlueter and Contributors",
+]
+SPDX-License-Identifier = "BSD-3-Clause AND ISC AND MIT AND 0BSD"
+
+[[annotations]]
+path = "src/polloi/ui/static/vega-interpreter.js"
+precedence = "override"
+SPDX-FileCopyrightText = "2015-2023 University of Washington Interactive Data Lab"
+SPDX-License-Identifier = "BSD-3-Clause"
+
+[[annotations]]
+path = ["src/polloi/panels/labels/ess11.tsv", "src/polloi/panels/labels/ess11-lists.tsv"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 European Social Survey European Research Infrastructure (ESS ERIC)"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "src/polloi/panels/labels/ces2024.tsv"
+precedence = "override"
+SPDX-FileCopyrightText = "2025 Brian Schaffner, Marissa Shih, Stephen Ansolabehere, Jeremy Pope"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "src/polloi/panels/labels/census-states.tsv"
+precedence = "override"
+SPDX-FileCopyrightText = "US Census Bureau, a US government work in the public domain"
+SPDX-License-Identifier = "CC0-1.0"

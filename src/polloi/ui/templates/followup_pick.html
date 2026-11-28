@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}Follow up a Persona of run {{ run.id }}{% endblock %}
+{% macro fault(name) %}{% for text in faults.beside.get(name, ()) %}<p class="problem refusal">{{ text }}</p>{% endfor %}{% endmacro %}
+{% set flag = "" if replicate is none else " --replicate " ~ replicate %}
+{% block body %}
+<p class="muted">↳ run <a href="/runs/{{ run.id }}"><code>{{ run.id }}</code></a></p>
+<h1>Follow up a Persona</h1>
+{{ fault("run") }}
+{% if known %}
+{% set q = known.of %}
+{% set p = "P" ~ q.persona %}
+<h2>{{ p }} · {{ q.who }} · <code>{{ q.model }}</code>{% if known.replicate %} · Replicate {{ known.replicate }}{% endif %}</h2>
+<details class="seed"><summary>What {{ p }} knows</summary><pre class="wrap">{{ known.record }}
+
+{{ known.framing }}</pre></details>
+<form method="post" action="/runs/{{ run.id }}/followup" class="run-form">
+  <input type="hidden" name="persona" value="{{ p }}">
+  <input type="hidden" name="once" value="{{ once }}">
+  {% if known.replicate %}<input type="hidden" name="replicate" value="{{ known.replicate }}">{% endif %}
+  <div class="field"><label for="f-message">Message</label> <span class="muted">What to ask {{ p }}. It answers from its part of the run.</span>
+  <textarea name="message" id="f-message" rows="4">{{ message }}</textarea>
+  {{ fault("message") }}</div>
+  <div class="actions"><button type="submit">Send</button></div>
+</form>
+<p class="muted">Same as <code class="select">polloi followup {{ run.id }} {{ p }}{% if known.replicate %} --replicate {{ known.replicate }}{% endif %} "…"</code> · <a href="/runs/{{ run.id }}/followup{% if known.replicate %}?replicate={{ known.replicate }}{% endif %}">Pick someone else</a></p>
+{% elif not faults.beside.run %}
+{% if replicates %}
+<form method="get" action="/runs/{{ run.id }}/followup" class="run-form">
+  <div class="field"><label for="f-replicate">Replicate</label>
+  <select name="replicate" id="f-replicate">{% for r in range(1, replicates + 1) %}<option value="{{ r }}"{% if r == (replicate or 1) %} selected{% endif %}>{{ r }}</option>{% endfor %}</select>
+  {{ fault("replicate") }}</div>
+  <div class="actions"><button type="submit" class="quiet">Show</button></div>
+</form>
+{% else %}{{ fault("replicate") }}{% endif %}
+<div id="f-persona" tabindex="-1">{{ fault("persona") }}</div>
+{% if rows %}
+<table class="runs">
+<thead><tr><th>Persona</th><th>who</th><th>model</th><th>said</th></tr></thead>
+<tbody>
+{% for q in rows %}
+<tr>
+  <td><a href="{{ follow_up(run.id, q.persona, (replicate or 1) if replicates else none) }}">P{{ q.persona }}</a></td>
+  <td>{{ q.who }}</td>
+  <td><code>{{ q.model }}</code></td>
+  <td>{{ (q.said|truncate(120)) if q.said is not none else "no posts" }}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+{% elif not faults.beside %}
+<p>Nobody in run {{ run.id }} can be followed up{% if replicates %} in Replicate {{ replicate or 1 }}{% endif %}.</p>
+{% endif %}
+<p class="muted">Same as <code class="select">polloi followup {{ run.id }}{{ flag }}</code></p>
+{% endif %}
+{% endblock %}

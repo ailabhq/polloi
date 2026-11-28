@@ -1,0 +1,89 @@
+{
+  "id": "0clyS8uEPC",
+  "creatorId": "zHYMVeOGYquS3JpWYhU2spRgaXwp",
+  "creator": "forecaster-larch",
+  "createdTime": 1793725109964,
+  "closeTime": 1795207103948,
+  "question": "Who will win the 2026 Brookfield council election?",
+  "slug": "who-will-win-the-2026-brookfield-co",
+  "url": "https://manifold.markets/forecaster-larch/who-will-win-the-2026-brookfield-co",
+  "totalLiquidity": 700,
+  "outcomeType": "MULTIPLE_CHOICE",
+  "mechanism": "cpmm-multi-2",
+  "volume": 7543.373309696309,
+  "volume24Hours": 0,
+  "isResolved": true,
+  "resolution": "0h5QcuuuIE",
+  "resolutionTime": 1795207103948,
+  "resolverId": "zHYMVeOGYquS3JpWYhU2spRgaXwp",
+  "uniqueBettorCount": 10,
+  "lastUpdatedTime": 1795207230791,
+  "lastBetTime": 1794968150467,
+  "lastCommentTime": 1795207230772,
+  "token": "MANA",
+  "shouldAnswersSumToOne": true,
+  "addAnswersMode": "DISABLED",
+  "answers": [
+    {
+      "id": "pNAtzuhUsq",
+      "index": 0,
+      "contractId": "0clyS8uEPC",
+      "userId": "zHYMVeOGYquS3JpWYhU2spRgaXwp",
+      "text": "Rowan Hale (R)",
+      "createdTime": 1793725109965,
+      "color": "#f44336",
+      "p": 0.4933808373370798,
+      "totalLiquidity": 50.00000000000001,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1795207103948,
+      "resolutionProbability": 0.009999999999999959,
+      "resolverId": "zHYMVeOGYquS3JpWYhU2spRgaXwp",
+      "probChanges": {
+        "day": -0.009999999999999959,
+        "week": -0.038405065774834116,
+        "month": -0.49000000000000005
+      },
+      "volume": 3995.396436235702,
+      "pool": {
+        "YES": 3536.290218612453,
+        "NO": 36.67854001052012
+      },
+      "probability": 0.009999999999999959
+    },
+    {
+      "id": "0h5QcuuuIE",
+      "index": 1,
+      "contractId": "0clyS8uEPC",
+      "userId": "zHYMVeOGYquS3JpWYhU2spRgaXwp",
+      "text": "Jordan Pike (D)",
+      "createdTime": 1793725109965,
+      "color": "#2196f3",
+      "p": 0.50661916266292,
+      "totalLiquidity": 50.00000000000001,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1795207103948,
+      "resolutionProbability": 0.99,
+      "resolverId": "zHYMVeOGYquS3JpWYhU2spRgaXwp",
+      "probChanges": {
+        "day": 0.010000000000000009,
+        "week": 0.038405065774834046,
+        "month": 0.49
+      },
+      "volume": 3547.976873460606,
+      "pool": {
+        "YES": 36.678540010520265,
+        "NO": 3536.2902186124525
+      },
+      "probability": 0.99
+    }
+  ],
+  "groupSlugs": [
+    "2026-local-elections",
+    "local-politics",
+    "brookfield-elections",
+    "elections",
+    "brookfield-council"
+  ]
+}

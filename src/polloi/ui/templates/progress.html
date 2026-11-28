@@ -1,0 +1,19 @@
+<section id="progress" class="live" hx-get="/runs/{{ run.id }}/progress?seen={{ watch.state }}{% if starting %}&amp;starting={{ starting.pid }}{% endif %}" hx-trigger="every 2s" hx-swap="outerHTML">
+{% if watch.alive %}
+<h2>{{ watch.phase|phase }}</h2>
+{% else %}
+<h2>Starting</h2>
+<p>This run is already starting: polloi is getting going in process {{ starting.pid }}. Another Start starts nothing until it takes the run or ends.</p>
+{% endif %}
+{% if watch.batch %}<p>{{ watch.batch|batch }}</p>{% endif %}
+<progress max="{{ watch.total }}" value="{{ watch.done }}"></progress>
+<p class="num-line">{{ "{:,}".format(watch.done) }} / {{ "{:,}".format(watch.total) }} {{ watch.unit }}{% if watch.total != 1 %}s{% endif %}</p>
+{% if watch.at %}
+<table class="track">
+<thead><tr><th>track</th><th>round</th></tr></thead>
+<tbody><tr><td>{{ watch.at.track }}</td><td>{{ watch.at.round }} of {{ watch.at.rounds }}</td></tr></tbody>
+</table>
+{% endif %}
+<p class="muted">{% if watch.last_call %}last call settled {{ watch.last_call|ago }} · {% endif %}spent {{ watch.spent|money }} so far{% if watch.in_flight %} · {{ watch.cost|money }} with the estimate for {{ watch.in_flight }} call{% if watch.in_flight != 1 %}s{% endif %} in flight{% endif %}</p>
+</section>
+{% if strip %}{% include "spend.html" %}{% endif %}

@@ -1,0 +1,13 @@
+respondent,age,gender,region,income,education,lean,occupation,commute
+R01,34,woman,London,middle,ISCED 5+,left,nurse,bike 6 km
+R02,52,man,Leeds,high,ISCED 5+,centre,engineer,train then bike
+R03,23,non-binary,Glasgow,low,ISCED 3-4,left,student,bike 3 km
+R04,41,woman,Bristol,middle,ISCED 5+,,teacher,bike 9 km
+R05,67,man,Cardiff,middle,ISCED 3-4,right,retired,
+R06,29,man,Manchester,low,ISCED 3-4,no stated lean,courier,bike all day
+R07,45,woman,Brighton,high,ISCED 5+,left,architect,e-bike 12 km
+R08,38,man,Birmingham,middle,ISCED 0-2,right,electrician,van and bike
+R09,31,woman,Edinburgh,middle,ISCED 5+,centre,civil servant,bike 5 km
+R10,58,woman,Norwich,low,ISCED 3-4,centre,shop worker,bike 2 km
+R11,26,man,London,high,ISCED 5+,centre,analyst,bike 14 km
+R12,47,,Newcastle,middle,ISCED 3-4,left,paramedic,bike 7 km

@@ -1,0 +1,196 @@
+{
+  "id": "09q6Sss5Us",
+  "creatorId": "r0of3NcCHayK5oieGPDO9lZTNc3i",
+  "creator": "forecaster-heath",
+  "createdTime": 1744920448406,
+  "closeTime": 1767139140000,
+  "question": "Brookfield's 2025 park cleanliness score?",
+  "slug": "brookfield-s-2025-park-cleanliness",
+  "url": "https://manifold.markets/forecaster-heath/brookfield-s-2025-park-cleanliness",
+  "totalLiquidity": 1000,
+  "outcomeType": "MULTI_NUMERIC",
+  "mechanism": "cpmm-multi-1",
+  "volume": 4861.752841365864,
+  "volume24Hours": 0,
+  "isResolved": true,
+  "resolution": "E8nccchc6O",
+  "resolutionTime": 1794661413366,
+  "resolverId": "r0of3NcCHayK5oieGPDO9lZTNc3i",
+  "uniqueBettorCount": 12,
+  "lastUpdatedTime": 1767139140000,
+  "lastBetTime": 1765751308485,
+  "token": "MANA",
+  "shouldAnswersSumToOne": true,
+  "addAnswersMode": "DISABLED",
+  "answers": [
+    {
+      "id": "AQLOguA8hS",
+      "index": 0,
+      "contractId": "09q6Sss5Us",
+      "userId": "r0of3NcCHayK5oieGPDO9lZTNc3i",
+      "text": "Below 5",
+      "createdTime": 1744920448406,
+      "p": 0.5,
+      "totalLiquidity": 223.60679774997897,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1794661413366,
+      "resolutionProbability": 0.009400562839051413,
+      "resolverId": "r0of3NcCHayK5oieGPDO9lZTNc3i",
+      "probChanges": {
+        "day": 0,
+        "week": -0.009400562839051413,
+        "month": -0.009400562839051413
+      },
+      "midpoint": 2.5,
+      "volume": 65.127045909092,
+      "pool": {
+        "YES": 2295.3933134095996,
+        "NO": 21.782759280469357
+      },
+      "probability": 0.009400562839051413
+    },
+    {
+      "id": "6ygyss6uyN",
+      "index": 1,
+      "contractId": "09q6Sss5Us",
+      "userId": "r0of3NcCHayK5oieGPDO9lZTNc3i",
+      "text": "5 - 5.99",
+      "createdTime": 1744920448406,
+      "p": 0.5,
+      "totalLiquidity": 223.60679774997897,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1794661413366,
+      "resolutionProbability": 0.1001478711320927,
+      "resolverId": "r0of3NcCHayK5oieGPDO9lZTNc3i",
+      "probChanges": {
+        "day": 0,
+        "week": -0.1001478711320927,
+        "month": -0.1001478711320927
+      },
+      "midpoint": 5.5,
+      "volume": 343.92304494526473,
+      "pool": {
+        "YES": 670.2698978910234,
+        "NO": 74.59681563698878
+      },
+      "probability": 0.1001478711320927
+    },
+    {
+      "id": "Z6tZsLzu6u",
+      "index": 2,
+      "contractId": "09q6Sss5Us",
+      "userId": "r0of3NcCHayK5oieGPDO9lZTNc3i",
+      "text": "6 - 6.99",
+      "createdTime": 1744920448406,
+      "p": 0.5,
+      "totalLiquidity": 223.60679774997897,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1794661413366,
+      "resolutionProbability": 0.19647160279074535,
+      "resolverId": "r0of3NcCHayK5oieGPDO9lZTNc3i",
+      "probChanges": {
+        "day": 0,
+        "week": -0.19647160279074535,
+        "month": -0.19647160279074535
+      },
+      "midpoint": 6.5,
+      "volume": 25,
+      "pool": {
+        "YES": 452.20537790192145,
+        "NO": 110.56922903478679
+      },
+      "probability": 0.19647160279074535
+    },
+    {
+      "id": "E8nccchc6O",
+      "index": 3,
+      "contractId": "09q6Sss5Us",
+      "userId": "r0of3NcCHayK5oieGPDO9lZTNc3i",
+      "text": "7 - 7.99",
+      "createdTime": 1744920448406,
+      "p": 0.5,
+      "totalLiquidity": 223.60679774997897,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1794661413366,
+      "resolutionProbability": 0.6755461851427763,
+      "resolverId": "r0of3NcCHayK5oieGPDO9lZTNc3i",
+      "probChanges": {
+        "day": 0,
+        "week": 0.3244538148572237,
+        "month": 0.3244538148572237
+      },
+      "midpoint": 7.5,
+      "volume": 584.8152745072726,
+      "pool": {
+        "YES": 154.96510743251125,
+        "NO": 322.65327871808404
+      },
+      "probability": 0.6755461851427763
+    },
+    {
+      "id": "qS9PSR8ZZU",
+      "index": 4,
+      "contractId": "09q6Sss5Us",
+      "userId": "r0of3NcCHayK5oieGPDO9lZTNc3i",
+      "text": "8 - 8.99",
+      "createdTime": 1744920448406,
+      "p": 0.5,
+      "totalLiquidity": 223.60679774997897,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1794661413366,
+      "resolutionProbability": 0.009878586524530105,
+      "resolverId": "r0of3NcCHayK5oieGPDO9lZTNc3i",
+      "probChanges": {
+        "day": 0,
+        "week": -0.009878586524530105,
+        "month": -0.009878586524530105
+      },
+      "midpoint": 8.5,
+      "volume": 0,
+      "pool": {
+        "YES": 2238.6274496317237,
+        "NO": 22.335114316687815
+      },
+      "probability": 0.009878586524530105
+    },
+    {
+      "id": "A2pO0hEq5C",
+      "index": 5,
+      "contractId": "09q6Sss5Us",
+      "userId": "r0of3NcCHayK5oieGPDO9lZTNc3i",
+      "text": "9 - 10",
+      "createdTime": 1744920448406,
+      "p": 0.5,
+      "totalLiquidity": 223.60679774997897,
+      "subsidyPool": 0,
+      "isOther": false,
+      "resolutionTime": 1794661413366,
+      "resolutionProbability": 0.008555191570804055,
+      "resolverId": "r0of3NcCHayK5oieGPDO9lZTNc3i",
+      "probChanges": {
+        "day": 0,
+        "week": -0.008555191570804055,
+        "month": -0.008555191570804055
+      },
+      "midpoint": 9.5,
+      "volume": 0,
+      "pool": {
+        "YES": 2407.156930194794,
+        "NO": 20.771391915837306
+      },
+      "probability": 0.008555191570804055
+    }
+  ],
+  "groupSlugs": [
+    "brookfield",
+    "local-politics",
+    "world-default",
+    "politics-default",
+    "parks"
+  ]
+}

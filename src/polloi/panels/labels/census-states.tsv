@@ -1,0 +1,58 @@
+dataset	column	code	label
+ces2024	inputstate	1	Alabama
+ces2024	inputstate	2	Alaska
+ces2024	inputstate	4	Arizona
+ces2024	inputstate	5	Arkansas
+ces2024	inputstate	6	California
+ces2024	inputstate	8	Colorado
+ces2024	inputstate	9	Connecticut
+ces2024	inputstate	10	Delaware
+ces2024	inputstate	11	District of Columbia
+ces2024	inputstate	12	Florida
+ces2024	inputstate	13	Georgia
+ces2024	inputstate	15	Hawaii
+ces2024	inputstate	16	Idaho
+ces2024	inputstate	17	Illinois
+ces2024	inputstate	18	Indiana
+ces2024	inputstate	19	Iowa
+ces2024	inputstate	20	Kansas
+ces2024	inputstate	21	Kentucky
+ces2024	inputstate	22	Louisiana
+ces2024	inputstate	23	Maine
+ces2024	inputstate	24	Maryland
+ces2024	inputstate	25	Massachusetts
+ces2024	inputstate	26	Michigan
+ces2024	inputstate	27	Minnesota
+ces2024	inputstate	28	Mississippi
+ces2024	inputstate	29	Missouri
+ces2024	inputstate	30	Montana
+ces2024	inputstate	31	Nebraska
+ces2024	inputstate	32	Nevada
+ces2024	inputstate	33	New Hampshire
+ces2024	inputstate	34	New Jersey
+ces2024	inputstate	35	New Mexico
+ces2024	inputstate	36	New York
+ces2024	inputstate	37	North Carolina
+ces2024	inputstate	38	North Dakota
+ces2024	inputstate	39	Ohio
+ces2024	inputstate	40	Oklahoma
+ces2024	inputstate	41	Oregon
+ces2024	inputstate	42	Pennsylvania
+ces2024	inputstate	44	Rhode Island
+ces2024	inputstate	45	South Carolina
+ces2024	inputstate	46	South Dakota
+ces2024	inputstate	47	Tennessee
+ces2024	inputstate	48	Texas
+ces2024	inputstate	49	Utah
+ces2024	inputstate	50	Vermont
+ces2024	inputstate	51	Virginia
+ces2024	inputstate	53	Washington
+ces2024	inputstate	54	West Virginia
+ces2024	inputstate	55	Wisconsin
+ces2024	inputstate	56	Wyoming
+ces2024	inputstate	60	American Samoa
+ces2024	inputstate	66	Guam
+ces2024	inputstate	69	Northern Mariana Islands
+ces2024	inputstate	72	Puerto Rico
+ces2024	inputstate	74	U.S. Minor Outlying Islands
+ces2024	inputstate	78	U.S. Virgin Islands

@@ -1,0 +1,169 @@
+{% extends "base.html" %}
+{% import "models.html" as models %}
+{% block title %}New Poll{% endblock %}
+{% macro fault(name) %}{% for text in faults.beside.get(name, ()) %}<p class="problem refusal">{{ text }}</p>{% endfor %}{% endmacro %}
+{% macro checked(name, value) %}{% if typed.get(name) == value %} checked{% endif %}{% endmacro %}
+{% block body %}
+<h1>New Poll</h1>
+{% if note %}<p class="note" role="status">{{ note }}</p>{% endif %}
+{% if faults.summary %}
+<div class="summary" role="alert">
+  <p>This Poll was not planned. Fix {{ "this" if faults.summary|length == 1 else "these" }} first:</p>
+  <ul>{% for field, text in faults.summary %}<li><a href="#f-{{ field }}">{{ text }}</a></li>{% endfor %}</ul>
+</div>
+{% endif %}
+{% if not offer %}
+<p>Fix config.toml before you plan a Poll. {{ config_error }}</p>
+{% else %}
+<form method="post" action="/polls/new" class="run-form">
+  <div class="field" data-field="panel">
+    <label for="f-panel">{{ labels.panel }}</label>
+    {% if offer.panels %}
+    <select name="panel" id="f-panel">
+      <option value=""{% if not typed.get("panel") %} selected{% endif %}>Pick a Panel</option>
+      {% for p in offer.panels %}<option value="{{ p.name }}"{% if typed.get("panel") == p.name %} selected{% endif %}>{{ p.name }} · {{ p.personas }} · {{ p.source }}</option>{% endfor %}
+    </select>
+    {% else %}<p class="muted" id="f-panel" tabindex="-1">No Panels yet. <a href="/panels/new">Draw one</a>.</p>{% endif %}
+    {{ fault("panel") }}
+  </div>
+
+  <div class="field" data-field="seed_file">
+    <span class="label">{{ labels.seed_file }}</span> <span class="muted">from <a href="/seeds"><code>{{ offer.where }}</code></a></span>
+    {{ fault("seed_file") }}
+    {% set anchor = namespace(given=false) %}
+    {% if offer.seeds %}
+    <div class="seeds">
+    {% for row in offer.seeds %}{% set seed = row.opened.parsed %}{% set can = seed and seed.question %}
+      <div class="seed-row{% if not can %} off{% endif %}">
+        <label><input type="radio" name="seed_file" value="{{ row.file }}"{% if can and not anchor.given %} id="f-seed_file"{% set anchor.given = true %}{% endif %}{{ checked("seed_file", row.file) }}{% if not can %} disabled{% endif %}> <code>{{ row.file }}</code></label>
+        {% if row.opened.problem %}<p class="problem">{% if row.opened.text is not none %}Doesn't parse: {% endif %}{{ row.opened.problem }}</p>
+        {% elif can %}<p>{{ seed.question }}</p>
+        <pre class="wrap as-run">{{ seed.text }}</pre>
+        {% else %}<p class="muted">Has no question, so it can start only a Simulation.</p>{% endif %}
+      </div>
+    {% endfor %}
+    </div>
+    {% endif %}
+    {% if not anchor.given %}<p class="muted" id="f-seed_file" tabindex="-1">No Seed file here can start a Poll. <a href="/seeds/new">Write one</a>.</p>{% endif %}
+  </div>
+
+  <fieldset class="field kinds" data-field="kind">
+    <legend>Question</legend>
+    {% set kind = typed.get("kind", "one-idea") %}
+    {% for value, label in (("one-idea", "Reaction test"), ("ab", "A/B"), ("forecast", "Forecast")) %}
+    <label><input type="radio" name="kind" value="{{ value }}"{% if value == kind %} id="f-kind"{% endif %}{{ checked("kind", value) }}> {{ label }}</label>
+    {% endfor %}
+    {{ fault("kind") }}
+  </fieldset>
+
+  <div class="for-one-idea">
+    <div class="field" data-field="options">
+      <label for="f-options">{{ labels.options }}</label> <span class="muted">One per line. Left empty, it asks the 5-point favourability scale.</span>
+      <textarea name="options" id="f-options" rows="5">{{ typed.get("options", "") }}</textarea>
+      {{ fault("options") }}
+    </div>
+    <div class="field" data-field="anchors">
+      <details{% if faults.beside.anchors %} open{% endif %}>
+        <summary>optional: Anchors, real splits of questions from the same survey</summary>
+        <p class="muted">Paste one block per Anchor, up to 10, for a split question. Each gives the question, its split as percentages that add up to about 100, its source, and who answered.</p>
+<pre class="muted">- Should the council close Main Street on weekends?
+  Yes 41% · No 52% · Unsure 7%
+  source: Brookfield Residents Survey, March 2026
+  population: Brookfield residents</pre>
+        <textarea name="anchors" id="f-anchors" rows="8" spellcheck="false">{{ typed.get("anchors", "") }}</textarea>
+      </details>
+      {{ fault("anchors") }}
+    </div>
+  </div>
+
+  <div class="for-ab">
+    <div class="field" data-field="ab">
+      <div class="pair">
+        <label>Variant A<textarea name="variant_a" id="f-ab" rows="8">{{ typed.get("variant_a", "") }}</textarea></label>
+        <label>Variant B<textarea name="variant_b" rows="8">{{ typed.get("variant_b", "") }}</textarea></label>
+      </div>
+      {{ fault("ab") }}
+    </div>
+  </div>
+
+  <div class="for-forecast">
+    {% set ftype = typed.get("forecast_type", "yes-no") %}
+    <fieldset class="field kinds" data-field="forecast_type">
+      <legend>Forecast type</legend>
+      {% for value, label in forecasts %}
+      <label><input type="radio" name="forecast_type" value="{{ value }}"{% if value == ftype %} id="f-forecast_type" checked{% endif %}> {{ label }}</label>
+      {% endfor %}
+      <p class="muted">Yes/no asks the chance of yes. Multi-outcome asks which one of 2 to 12 options happens. Numeric ranges asks which of 2 to 12 ranges, lowest first, the answer falls in.</p>
+      {{ fault("forecast_type") }}
+    </fieldset>
+    <div class="for-typed">
+      <div class="field" data-field="forecast_options">
+        <label for="f-forecast_options">{{ labels.options }}</label> <span class="muted">One per line, 2 to 12. Exactly one happens. Ranges go lowest first, such as 0 to 10 on the first line.</span>
+        <textarea name="forecast_options" id="f-forecast_options" rows="6">{{ typed.get("forecast_options", "") }}</textarea>
+        {{ fault("forecast_options") }}
+      </div>
+    </div>
+    <div class="field" data-field="resolves">
+      <label for="f-resolves">{{ labels.resolves }}</label> <span class="muted">The day its answer is known.</span>
+      <input type="date" name="resolves" id="f-resolves" value="{{ typed.get('resolves', '') }}">
+      {{ fault("resolves") }}
+    </div>
+    <div class="field" data-field="voices">
+      <label><input type="checkbox" name="voices" id="f-voices" value="1"{{ checked("voices", "1") }}> {{ labels.voices }}</label> <span class="muted">Personas say why in their own words. Voices are quoted, never scored.</span>
+      {{ fault("voices") }}
+    </div>
+    <details class="field"{% if faults.beside.reference or faults.beside.shares or faults.beside.reference_source or faults.beside.reask or faults.beside.link %} open{% endif %}>
+      <summary>optional: a Manifold link, a Reference, or re-ask an earlier Forecast</summary>
+      <div class="field" data-field="link">
+        <label for="f-link">{{ labels.link }}</label> <span class="muted">A Manifold market's URL or slug, looked up when you plan the Poll. Its price becomes the Reference, its answers become the options, and its close date is the date to resolve on. Give it instead of the options and the Reference.</span>
+        <input name="link" id="f-link" value="{{ typed.get('link', '') }}" autocomplete="off" spellcheck="false">
+        {{ fault("link") }}
+      </div>
+      <div class="pair">
+        <div class="for-yes-no" data-field="reference">
+          <label for="f-reference">{{ labels.reference }}</label> <span class="muted">An outside chance of yes, such as 0.42.</span>
+          <input type="number" step="any" name="reference" id="f-reference" value="{{ typed.get('reference', '') }}">
+          {{ fault("reference") }}
+        </div>
+        <div class="for-typed" data-field="shares">
+          <label for="f-shares">{{ labels.reference }}</label> <span class="muted">An outside share per option, in the order above, such as 0.2|0.5|0.3.</span>
+          <input name="shares" id="f-shares" value="{{ typed.get('shares', '') }}" autocomplete="off" spellcheck="false">
+          {{ fault("shares") }}
+        </div>
+        <div data-field="reference_source">
+          <label for="f-reference_source">{{ labels.reference_source }}</label> <span class="muted">Where it came from, such as a market's name.</span>
+          <input name="reference_source" id="f-reference_source" value="{{ typed.get('reference_source', '') }}">
+          {{ fault("reference_source") }}
+        </div>
+      </div>
+      <div class="field" data-field="reask">
+        <label for="f-reask">{{ labels.reask }}</label> <span class="muted">The run whose question this asks again.</span>
+        <input name="reask" id="f-reask" value="{{ typed.get('reask', '') }}" autocomplete="off" spellcheck="false">
+        {{ fault("reask") }}
+      </div>
+    </details>
+  </div>
+
+  <details class="field more"{% if faults.beside.size or faults.beside.models %} open{% endif %}>
+    <summary>More: Voices to ask, models, Batch or Live</summary>
+    <div class="field" data-field="size">
+      <label for="f-size">{{ labels.size }}</label> <span class="muted">Left empty, 30, or every Expert on an Experts Panel.</span>
+      <input type="number" name="size" id="f-size" value="{{ typed.get('size', '') }}">
+      {{ fault("size") }}
+    </div>
+    <div class="field" data-field="models">
+      <span class="label">{{ labels.models }}</span>
+      {{ models.table(offer.models, typed, local) }}
+      {{ fault("models") }}
+    </div>
+    <fieldset class="field">
+      <legend>Batch or Live</legend> <span class="muted">Only Claude calls go in a Batch.</span>
+      <label><input type="radio" name="send" value="batch"{{ checked("send", "batch") }}> Batch: half price, back within a day</label>
+      <label><input type="radio" name="send" value="live"{{ checked("send", "live") }}> Live: full price, now</label>
+    </fieldset>
+  </details>
+
+  <p class="actions"><button type="submit">Plan Poll</button> <span class="muted">Next, the run's Start panel shows what it would cost.</span></p>
+</form>
+{% endif %}
+{% endblock %}

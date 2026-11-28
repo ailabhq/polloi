@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Panels{% endblock %}
+{% block body %}
+<h1>Panels</h1>
+<p class="actions"><a class="button" href="/panels/new">Draw a Panel</a>
+<span class="muted">A Panel never changes once drawn. Drawing calls no model.</span></p>
+{% if not rows %}
+<p>No Panels yet. Click <b>Draw a Panel</b> to draw one from an Audience, Records, or Experts.</p>
+{% else %}
+<table class="files panels">
+<thead><tr><th>Panel</th><th class="num">Personas</th><th>source</th><th class="num">seed</th><th>created (UTC)</th><th>runs</th><th></th></tr></thead>
+<tbody>
+{% for p, file, used in rows %}{% set experts = p.source.folders is defined %}
+<tr>
+  {# /panels/new is the draw form, so a CLI-made Panel named new is reached at /panels/new/. #}
+  <td class="file"><a href="/panels/{{ p.name|urlencode }}{{ '/' if p.name == 'new' }}"><code>{{ p.name }}</code></a></td>
+  <td class="num">{{ "{:,}".format(p.size) }}</td>
+  <td>{% if file %}Audience <a href="{{ file.href }}"><code>{{ file.name }}</code></a>{% if file.edited is sameas true %} <span class="flag">edited since</span>{% elif file.edited is not sameas false %}<div class="muted">{{ file.edited }}</div>{% endif %}
+    {% elif p.source.file is defined %}Audience <code>{{ p.source.file }}</code>
+    {% elif p.source.path is defined %}Records <code>{{ p.source.path }}</code>
+    {% else %}Experts {% for f in p.source.folders %}<code>{{ f.rstrip("/").rsplit("/", 1)[-1] }}</code>{{ ", " if not loop.last }}{% endfor %}{% endif %}</td>
+  <td class="num">{{ p.seed }}</td>
+  <td class="when">{{ p.created_at[:19]|replace("T", " ") }}</td>
+  <td>{% for run in used[:3] %}<a href="/runs/{{ run }}"><code>{{ run }}</code></a>{{ ", " if not loop.last }}{% endfor %}{% if used|length > 3 %} and {{ used|length - 3 }} more{% endif %}</td>
+  <td class="acts">
+    <a class="button" href="/polls/new?panel={{ p.name|urlencode }}">Poll this Panel</a>
+    {% if experts %}<span class="off"><button type="button" class="quiet" disabled>Simulate this Panel</button><span class="muted">an Experts Panel cannot play a Simulation</span></span>
+    {% else %}<a class="button" href="/simulations/new?panel={{ p.name|urlencode }}">Simulate this Panel</a>{% endif %}
+  </td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,35 @@
+{
+  "id": "MCgukDx7QRzehF2uoy8k",
+  "creatorId": "MJJadTts8AZlSXB9titxBzwlsNvD",
+  "creator": "forecaster-cedar",
+  "createdTime": 1679512589409,
+  "closeTime": 1704067140000,
+  "question": "Will the Brookfield bakery open a second shop by the end of 2023?",
+  "slug": "will-the-brookfield-bakery-open-a-s",
+  "url": "https://manifold.markets/forecaster-cedar/will-the-brookfield-bakery-open-a-s",
+  "pool": {
+    "NO": 4045.528754890087,
+    "YES": 4750.898294070723
+  },
+  "probability": 0.6023082439520723,
+  "p": 0.6401035431170276,
+  "totalLiquidity": 4605,
+  "outcomeType": "BINARY",
+  "mechanism": "cpmm-1",
+  "volume": 464958.9332448587,
+  "volume24Hours": 0,
+  "isResolved": true,
+  "resolution": "CANCEL",
+  "resolutionTime": 1711921782910,
+  "resolutionProbability": 0.6,
+  "resolverId": "zncjYLhiSm2HwonHYBv8iSSIHx3C",
+  "uniqueBettorCount": 1181,
+  "lastUpdatedTime": 1711991056709,
+  "lastBetTime": 1708924311706,
+  "lastCommentTime": 1711991056151,
+  "token": "MANA",
+  "groupSlugs": [
+    "new-years-resolutions-2024",
+    "resolution-pending"
+  ]
+}
