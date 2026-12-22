@@ -48,6 +48,10 @@ _Avoid_: related item, few-shot example, reference, benchmark
 A Persona's own answer in a Poll, quoted in the Report for its reasons and words, never counted.
 _Avoid_: respondent, vote, tally
 
+**Estimate view**:
+A reason or a minority's position that an Estimate gives in words beside its number. It is never counted.
+_Avoid_: minority view, Panel's view, Estimate reasoning
+
 **Simulation**:
 A run where Personas interact over rounds, seeing and reacting to each other's posts.
 _Avoid_: swarm run, sandbox, debate
